@@ -7,6 +7,17 @@ import ArticleCard from "@/components/ArticleCard";
 
 const articles = [
   {
+    category: "cultura organizzativa",
+    title: "Le persone vogliono essere viste.",
+    excerpt:
+      "Stipendio, welfare e poi la cosa che non si compra. Che cosa ci ha detto chi progetta il welfare in Edison, nella terza Venturo Conversation.",
+    date: "30 nov 2026",
+    readTime: "5 min",
+    link: "/magazine/essere-visti",
+    author: "Rosario",
+    tags: ["cultura organizzativa", "welfare"],
+  },
+  {
     category: "employer branding",
     title: "Il vero significato di EVP.",
     excerpt:
