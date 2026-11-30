@@ -16,6 +16,14 @@ export type ArticleMeta = {
 };
 
 export const ARTICLES: Record<string, ArticleMeta> = {
+  "essere-visti": {
+    title: "Essere visti, oltre lo stipendio.",
+    seoTitle: "Welfare aziendale e riconoscimento: perché non basta",
+    description: "Stipendio e welfare non bastano: le persone vogliono essere viste. Competenze riconosciute, valori condivisi e manager presenti, con Edison.",
+    enSlug: "being-seen",
+    datePublished: "2026-11-30",
+    author: "rosario",
+  },
   "il-vero-significato-di-evp": {
     title: "Il vero significato di EVP.",
     seoTitle: "EVP: cosa significa Employee Value Proposition",
