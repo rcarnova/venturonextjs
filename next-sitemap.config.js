@@ -10,7 +10,11 @@ module.exports = {
   // presente in sitemap ma bloccata da robots viene segnalata come errore
   // in Search Console ("URL inviato bloccato da robots.txt").
   // Le immagini di anteprima (opengraph-image) sono file, non pagine.
-  exclude: ["/toolkit", "/toolkit/*", "/en/toolkit", "/en/toolkit/*", "*/opengraph-image*", "/poster-valori"],
+  // Le pagine inglesi restano online (collegate con hreflang), ma fuori dalla
+  // sitemap: per ora non c'è un mercato in inglese e Google deve spendere il
+  // suo tempo sulle pagine italiane. Per rimetterle basta togliere "/en" e "/en/*"
+  // da qui e ripristinare i percorsi /en in additionalPaths.
+  exclude: ["/toolkit", "/toolkit/*", "/en", "/en/*", "*/opengraph-image*", "/poster-valori"],
   additionalPaths: async (config) => [
     await config.transform(config, "/"),
     await config.transform(config, "/chi-siamo"),
@@ -21,15 +25,6 @@ module.exports = {
     await config.transform(config, "/casi-studio"),
     await config.transform(config, "/magazine"),
     await config.transform(config, "/privacy"),
-    await config.transform(config, "/en"),
-    await config.transform(config, "/en/about"),
-    await config.transform(config, "/en/challenges"),
-    await config.transform(config, "/en/lumen"),
-    await config.transform(config, "/en/principles"),
-    await config.transform(config, "/en/evp-analysis"),
-    await config.transform(config, "/en/case-studies"),
-    await config.transform(config, "/en/magazine"),
-    await config.transform(config, "/en/privacy"),
   ],
   transform: async (config, path) => {
     const priorities = {
