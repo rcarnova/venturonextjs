@@ -8,7 +8,7 @@ import ArticleCard from "@/components/ArticleCard";
 const articles = [
   {
     category: "cultura organizzativa",
-    title: "Essere visti, oltre lo stipendio.",
+    title: "Le persone vogliono essere viste.",
     excerpt:
       "Stipendio, welfare e poi la cosa che non si compra. Che cosa ci ha detto chi progetta il welfare in Edison, nella terza Venturo Conversation.",
     date: "30 nov 2026",

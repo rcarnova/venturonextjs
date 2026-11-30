@@ -187,7 +187,7 @@ export const PAST_EPISODES = [
         "Un'iniziativa attecchisce se c'è il contesto: chi la propone ci mette la faccia, i manager sono presenti, e la si accompagna dopo.",
         "Se ai manager si chiede prossimità, servono investitura, formazione e un posto dove alzare la mano.",
       ],
-      related: { href: "/magazine/essere-visti", title: "Essere visti, oltre lo stipendio." },
+      related: { href: "/magazine/essere-visti", title: "Le persone vogliono essere viste." },
     },
 
     image: {

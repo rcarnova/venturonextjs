@@ -17,7 +17,7 @@ export type ArticleMeta = {
 
 export const ARTICLES: Record<string, ArticleMeta> = {
   "essere-visti": {
-    title: "Essere visti, oltre lo stipendio.",
+    title: "Le persone vogliono essere viste.",
     seoTitle: "Welfare aziendale e riconoscimento: perché non basta",
     description: "Stipendio e welfare non bastano: le persone vogliono essere viste. Competenze riconosciute, valori condivisi e manager presenti, con Edison.",
     enSlug: "being-seen",
