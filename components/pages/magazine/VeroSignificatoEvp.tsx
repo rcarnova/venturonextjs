@@ -2,6 +2,8 @@ import ArticleLayout from "@/components/ArticleLayout";
 
 const content = `Tutti sappiamo che EVP sta per Employee Value Proposition. Meno persone saprebbero dire che cosa significa davvero.
 
+**In breve:** l'Employee Value Proposition, o EVP, è l'insieme di ciò che un'azienda offre alle persone che lavorano per lei in cambio del loro tempo e del loro talento. Lo stipendio, ma anche come si lavora, che cosa si impara, quanto si può essere sé stessi. È la risposta a una domanda semplice: perché una persona dovrebbe scegliere di lavorare qui, e restarci?
+
 Il concetto arriva dal marketing: l'idea di employer brand nasce nel 1996 da due studiosi di marketing, Tim Ambler e Simon Barrow. Una value proposition è il valore che un prodotto crea per chi lo compra: non quello che il prodotto è, ma quello che cambia nella vita del cliente. Portata nel mondo del lavoro, la domanda diventa: che valore produce un'azienda per le persone che assume?
 
 ---
@@ -81,7 +83,27 @@ E ha una prova semplice: chi entra deve ritrovarla nei primi tre mesi. Se non la
 - Se chiedeste a tre persone che lavorano da voi da un anno che cosa vuol dire lavorare qui, darebbero la stessa risposta?
 - La vostra career page descrive come si lavora o come vorreste che si lavorasse?
 - Chi è entrato negli ultimi sei mesi ha trovato quello che si aspettava?
-- Nella vostra organizzazione, a chi appartiene l'EVP: a HR, al marketing o a nessuno?`;
+- Nella vostra organizzazione, a chi appartiene l'EVP: a HR, al marketing o a nessuno?
+
+---
+
+## Domande frequenti sull'EVP
+
+### Che cos'è l'Employee Value Proposition?
+
+È il valore che un'azienda offre alle persone che lavorano per lei: retribuzione e benefit, ma anche il modo in cui si lavora, le possibilità di crescita, la cultura, lo spazio per esprimere talento e valori. Un'EVP ben fatta descrive com'è davvero lavorare in un posto, e per questo attrae alcune persone e ne allontana altre.
+
+### Che differenza c'è tra EVP ed employer branding?
+
+L'EVP è la sostanza: che cosa l'azienda offre davvero. L'employer branding è il modo in cui quella sostanza viene raccontata e percepita, dalla career page agli annunci, dai social ai colloqui. Un employer branding senza un'EVP solida dietro è pubblicità, e si paga in turnover.
+
+### Come si costruisce un'EVP?
+
+Si parte dall'ascolto, non dallo slogan. Conversazioni con le persone che lavorano in azienda, soprattutto con chi è entrato da poco e con chi è lì da anni, per capire che cosa le tiene e che cosa le farebbe andare via. Poi si cerca ciò che distingue davvero l'azienda dalle altre, lo si scrive con le parole delle persone e lo si verifica con chi entra. È il lavoro che facciamo con [Lumen](/lumen).
+
+### Come si comunica un'EVP?
+
+Con coerenza, in ogni punto di contatto: career page, annunci, colloqui, onboarding. Funziona meglio quando a raccontarla sono le persone che la vivono, come nel caso di Randstad Professionals. Per capire che cosa comunica oggi la vostra, potete provare la nostra [analisi EVP gratuita](/analisi-evp) su career page e annunci.`;
 
 const VeroSignificatoEvp = () => {
   return (
