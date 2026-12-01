@@ -16,6 +16,14 @@ export type ArticleMeta = {
 };
 
 export const ARTICLES: Record<string, ArticleMeta> = {
+  "burnout-non-si-misura-in-ore": {
+    title: "Il burnout non si misura in ore.",
+    seoTitle: "Burnout ed engagement: cosa dice il nuovo report Gallup",
+    description: "Per Gallup l'engagement pesa sul burnout 8,6 volte più delle ore lavorate. Le due domande da cui partire, il ruolo dei manager e del feedback.",
+    enSlug: "burnout-is-not-measured-in-hours",
+    datePublished: "2026-12-01",
+    author: "rosario",
+  },
   "essere-visti": {
     title: "Le persone vogliono essere viste.",
     seoTitle: "Welfare aziendale e riconoscimento: perché non basta",
