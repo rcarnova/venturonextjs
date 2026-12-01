@@ -177,7 +177,7 @@ const VenturoConversationEpisode = ({ episode }: { episode: Episode }) => {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={episode.image.src}
-                  alt=""
+                  alt={`Venturo Conversation con ${episode.guest.name}, ${episode.guest.role}`}
                   width={episode.image.width}
                   height={episode.image.height}
                   className="block w-full h-auto"

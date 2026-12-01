@@ -67,7 +67,7 @@ const VideoFacade = ({
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={poster.src}
-            alt=""
+            alt={`Venturo Conversation: ${label}`}
             width={poster.width}
             height={poster.height}
             className="absolute inset-0 w-full h-full object-cover"

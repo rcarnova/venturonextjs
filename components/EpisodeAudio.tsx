@@ -94,7 +94,7 @@ export default function EpisodeAudio({ src, duration, title, guest, youtubeUrl, 
           style={{ border: `1px solid ${INK}` }}
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={cover.src} alt="" width={cover.width} height={cover.height} className="block w-full h-auto" />
+          <img src={cover.src} alt={`Copertina: ${title}`} width={cover.width} height={cover.height} className="block w-full h-auto" />
           <span
             aria-hidden="true"
             className="absolute inset-0 flex items-center justify-center transition-colors"
