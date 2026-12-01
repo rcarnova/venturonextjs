@@ -42,6 +42,7 @@ const COVER_OVERRIDES: Record<string, number> = {
   "/magazine/le-dimissioni-si-sentono-prima": 7,
   "/magazine/il-vero-significato-di-evp": 7,
   "/magazine/essere-visti": 7,
+  "/magazine/burnout-non-si-misura-in-ore": 7,
 };
 
 export function gradientForSlug(slug: string): string {

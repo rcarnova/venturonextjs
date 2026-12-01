@@ -8,6 +8,17 @@ import ArticleCard from "@/components/ArticleCard";
 const articles = [
   {
     category: "cultura organizzativa",
+    title: "Il burnout non si misura in ore.",
+    excerpt:
+      "Il nuovo report Gallup dice che l'engagement pesa sul burnout più delle ore lavorate. E indica due domande da cui partire.",
+    date: "1 dic 2026",
+    readTime: "5 min",
+    link: "/magazine/burnout-non-si-misura-in-ore",
+    author: "Rosario",
+    tags: ["cultura organizzativa", "engagement"],
+  },
+  {
+    category: "cultura organizzativa",
     title: "Le persone vogliono essere viste.",
     excerpt:
       "Stipendio, welfare e poi la cosa che non si compra. Che cosa ci ha detto chi progetta il welfare in Edison, nella terza Venturo Conversation.",

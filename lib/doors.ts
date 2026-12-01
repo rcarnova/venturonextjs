@@ -102,6 +102,7 @@ export const DOORS: Door[] = [
       cta: "Fai l'EX Assessment",
     },
     readings: [
+      { slug: "burnout-non-si-misura-in-ore", title: "Il burnout non si misura in ore." },
       { slug: "essere-visti", title: "Le persone vogliono essere viste." },
       { slug: "l-engagement-non-si-estrae", title: "L'engagement non si estrae. Si costruisce la cornice." },
       { slug: "i-valori-non-si-vedono", title: "I valori non si vedono. I comportamenti sì." },
