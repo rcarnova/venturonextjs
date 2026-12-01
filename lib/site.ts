@@ -68,6 +68,7 @@ export const organizationLd = {
   description:
     "Boutique di consulenza su cultura organizzativa ed engagement delle persone. Facciamo emergere la cultura reale dell'organizzazione con Lumen, un metodo fatto di conversazioni, non di survey.",
   slogan: "L'invisibile diventa strategia.",
+  address: { "@type": "PostalAddress", addressLocality: "Vercelli", addressRegion: "Piemonte", addressCountry: "IT" },
   areaServed: { "@type": "Country", name: "Italia" },
   knowsLanguage: ["it", "en"],
   knowsAbout: [
@@ -78,7 +79,7 @@ export const organizationLd = {
     "Employer branding",
     "Employee Value Proposition",
   ],
-  sameAs: ["https://www.linkedin.com/company/venturo-consulting/"],
+  sameAs: ["https://www.linkedin.com/company/venturo-consulting/", "https://www.youtube.com/@Venturo-j5p"],
   founder: (Object.keys(PEOPLE) as PersonKey[]).map((k) => ({ "@id": personId(k) })),
 };
 
