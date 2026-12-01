@@ -104,18 +104,10 @@ const VenturoConversationEpisode = ({ episode }: { episode: Episode }) => {
           },
         ]
       : []),
-    ...(episode.highlights ?? []).map((c) => ({
-      "@type": "VideoObject",
-      name: c.title,
-      description: `Un momento della Venturo Conversation con ${episode.guest.name}, ${episode.guest.role}.`,
-      thumbnailUrl: [`${SITE}${c.image.src.replace(/\.webp$/, ".jpg")}`],
-      uploadDate: withZone(c.uploadDate),
-      duration: c.duration,
-      embedUrl: `https://www.youtube.com/embed/${c.videoId}`,
-      contentUrl: `https://www.youtube.com/watch?v=${c.videoId}`,
-      publisher: { "@type": "Organization", name: "Venturo", url: SITE },
-      isPartOf: { "@type": "WebPage", "@id": pageUrl },
-    })),
+    // I clip in fondo alla pagina non si dichiarano: per Google un video conta
+    // solo se è il contenuto principale della pagina, e qui non lo sono.
+    // Dichiararli produceva "Il video non si trova su una pagina di
+    // visualizzazione" in Search Console. I clip restano indicizzati su YouTube.
   ];
 
   // i campi non noti si tolgono: meglio assenti che vuoti nei dati strutturati
