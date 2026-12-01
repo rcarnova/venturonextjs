@@ -139,6 +139,9 @@ const PrivacyEN = () => {
             <p className="text-foreground leading-relaxed">
               This website does not use profiling cookies. Only technical cookies necessary for the operation of the site are used.
             </p>
+            <p className="text-foreground leading-relaxed mt-4">
+              To understand which pages are read we use Vercel Web Analytics, which collects aggregated, anonymous statistics (pages visited, referring site, country, device type) without setting cookies and without identifying individual visitors. For this reason no consent is required.
+            </p>
           </section>
 
           <hr className="border-border my-10" />
@@ -149,7 +152,7 @@ const PrivacyEN = () => {
               This policy may be updated periodically. The latest version is always available on this page.
             </p>
             <p className="text-foreground leading-relaxed mt-4">
-              <strong>Last updated: March 9, 2026</strong>
+              <strong>Last updated: December 1, 2026</strong>
             </p>
           </section>
         </article>
