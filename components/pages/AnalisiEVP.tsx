@@ -104,6 +104,13 @@ const AnalisiEVP = () => {
           <p className="text-lg text-muted-foreground/80 mb-10 leading-relaxed max-w-xl">
             Incollate il testo della vostra career page e di un job post. In pochi secondi ricevete una lettura esterna - quella di un candidato che non vi conosce ancora.
           </p>
+          <p className="text-sm text-muted-foreground/80 -mt-6 mb-10">
+            Prima di cominciare:{" "}
+            <Link href="/magazine/il-vero-significato-di-evp" className="underline underline-offset-4 decoration-2" style={{ textDecorationColor: "#FF006E" }}>
+              che cos&apos;è un&apos;employee value proposition
+            </Link>
+            .
+          </p>
 
           {/* Example preview */}
           <div className="mb-14">
