@@ -226,7 +226,7 @@ const VenturoConversation = () => {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={NEXT_EPISODE.image.src}
-                alt=""
+                alt={`Venturo Conversation: ${NEXT_EPISODE.title}`}
                 width={NEXT_EPISODE.image.width}
                 height={NEXT_EPISODE.image.height}
                 className="block w-full h-auto"
@@ -399,7 +399,7 @@ const VenturoConversation = () => {
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={ep.image.src}
-                        alt=""
+                        alt={`Venturo Conversation con ${ep.guest.name}, ${ep.guest.role}`}
                         width={ep.image.width}
                         height={ep.image.height}
                         loading="lazy"
