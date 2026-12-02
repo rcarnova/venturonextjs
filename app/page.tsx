@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://venturoconsulting.it/og-image.png",
+        url: "https://venturoconsulting.it/og-venturo.png",
         width: 1200,
         height: 630,
         alt: "Venturo — Cultura organizzativa ed engagement delle persone",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     title: "Venturo — Cultura organizzativa ed engagement delle persone",
     description:
       "Quando l'engagement dei dipendenti cala, il problema è in una cultura che l'organizzazione non vede. La facciamo emergere con Lumen: conversazioni, non survey.",
-    images: ["https://venturoconsulting.it/og-image.png"],
+    images: ["https://venturoconsulting.it/og-venturo.png"],
   },
 };
 

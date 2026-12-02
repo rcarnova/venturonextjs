@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     "Consulenza su cultura organizzativa ed engagement delle persone. Facciamo emergere la cultura reale dell'organizzazione con Lumen: conversazioni, non survey.",
   openGraph: {
     siteName: "Venturo",
-    images: ["/og-image.png"],
+    images: ["/og-venturo.png"],
   },
   robots: {
     index: true,

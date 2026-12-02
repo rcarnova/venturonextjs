@@ -176,7 +176,7 @@ const LeadingByPurposePage = () => {
                 maxWidth: 600,
               }}
             >
-              Non è formazione. È costruzione di identità collettiva.
+              Non è formazione.<br />È costruzione di identità collettiva.
             </h2>
 
             {/* Two icon points */}
