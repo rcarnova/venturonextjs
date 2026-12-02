@@ -102,8 +102,9 @@ const PrivacyEN = () => {
               Personal data is not shared with third parties, except for the technical service providers necessary for the operation of the website:
             </p>
             <ul className="list-disc pl-6 text-foreground space-y-1 mb-3">
-              <li><strong>Lovable</strong> (website hosting) — USA, with GDPR safeguards</li>
-              <li><strong>Brevo (Sendinblue SAS)</strong> (email delivery and marketing automation service) — France, subject to European GDPR</li>
+              <li><strong>Vercel Inc.</strong> (website hosting and anonymous visit statistics) — USA, with GDPR safeguards</li>
+              <li><strong>Resend</strong> (email delivery service) — USA, with GDPR safeguards</li>
+              <li><strong>Anthropic</strong> (processing of texts entered in the site's free analysis tools) — USA, with GDPR safeguards</li>
               <li><strong>Supabase</strong> (backend infrastructure) — USA, with GDPR safeguards</li>
             </ul>
             <p className="text-foreground leading-relaxed">
