@@ -104,6 +104,7 @@ const Privacy = () => {
             <ul className="list-disc pl-6 text-foreground space-y-1 mb-3">
               <li><strong>Vercel Inc.</strong> (hosting del sito web e statistiche di visita anonime) — USA, con garanzie GDPR</li>
               <li><strong>Resend</strong> (servizio di invio email) — USA, con garanzie GDPR</li>
+              <li><strong>Anthropic</strong> (elaborazione dei testi inseriti negli strumenti di analisi gratuiti del sito) — USA, con garanzie GDPR</li>
               <li><strong>Supabase</strong> (infrastruttura backend) — USA, con garanzie GDPR</li>
             </ul>
             <p className="text-foreground leading-relaxed">
