@@ -4,32 +4,34 @@ import { join } from "node:path";
 
 /**
  * Immagini di anteprima per LinkedIn e gli altri social (og:image).
- * Stesso impianto grafico di public/og-image.png: fondo nero, barre gialle,
- * logo, etichetta in mono, titolo grande. Ogni pagina passa il suo titolo
- * dal file opengraph-image.tsx accanto alla sua page.tsx; Next le genera
- * durante la build.
+ * Somigliano alla pagina che si apre: fondo bianco, titolo in grassetto,
+ * giallo come accento. Gli articoli del magazine passano invece la loro
+ * copertina (cover), con il titolo in bianco come nelle card del magazine.
+ * Ogni pagina passa il suo titolo dal file opengraph-image.tsx accanto alla
+ * sua page.tsx; Next le genera durante la build.
  */
 
 export const ogSize = { width: 1200, height: 630 };
 export const ogContentType = "image/png";
 
-const BG = "#0A0A0A";
-const ACCENT = "#E6FF3D";
+const ACCENT = "#E1FF00";
+const INK = "#0A0A0A";
 const DIR = join(process.cwd(), "lib/og");
 
 type Weight = 300 | 500 | 700 | 400;
 type Font = { name: string; data: Buffer; weight: Weight; style: "normal" };
 
-let assets: Promise<{ fonts: Font[]; logo: string }> | undefined;
+let assets: Promise<{ fonts: Font[]; logo: string; logoBlack: string }> | undefined;
 
 function loadAssets() {
   assets ??= (async () => {
-    const [light, medium, bold, mono, logo] = await Promise.all([
+    const [light, medium, bold, mono, logo, logoBlack] = await Promise.all([
       readFile(join(DIR, "fonts/space-grotesk-latin-300-normal.woff")),
       readFile(join(DIR, "fonts/space-grotesk-latin-500-normal.woff")),
       readFile(join(DIR, "fonts/space-grotesk-latin-700-normal.woff")),
       readFile(join(DIR, "fonts/ibm-plex-mono-latin-400-normal.woff")),
       readFile(join(DIR, "logo-white.png")),
+      readFile(join(DIR, "logo-black.png")),
     ]);
     return {
       fonts: [
@@ -39,6 +41,7 @@ function loadAssets() {
         { name: "IBM Plex Mono", data: mono, weight: 400, style: "normal" },
       ],
       logo: `data:image/png;base64,${logo.toString("base64")}`,
+      logoBlack: `data:image/png;base64,${logoBlack.toString("base64")}`,
     };
   })();
   return assets;
@@ -51,7 +54,26 @@ export type OgInput = {
   title: string;
   /** righe sotto il titolo, facoltative: ogni voce dell'array va a capo */
   subtitle?: string | string[];
+  /** sfondo CSS della copertina (solo articoli): titolo bianco sopra */
+  cover?: string;
 };
+
+/** Satori non disegna i repeating-gradient: li togliamo, il resto della copertina resta. */
+function ogCover(css: string) {
+  const layers: string[] = [];
+  let depth = 0;
+  let cur = "";
+  for (const ch of css) {
+    if (ch === "(") depth++;
+    if (ch === ")") depth--;
+    if (ch === "," && depth === 0) {
+      layers.push(cur.trim());
+      cur = "";
+    } else cur += ch;
+  }
+  if (cur.trim()) layers.push(cur.trim());
+  return layers.filter((l) => !l.startsWith("repeating-")).join(", ");
+}
 
 /** Il titolo resta sempre leggibile: più è lungo, più il corpo scende. */
 function titleSize(title: string) {
@@ -62,9 +84,12 @@ function titleSize(title: string) {
   return 52;
 }
 
-export async function renderOg({ eyebrow, title, subtitle }: OgInput) {
-  const { fonts, logo } = await loadAssets();
+export async function renderOg({ eyebrow, title, subtitle, cover }: OgInput) {
+  const { fonts, logo, logoBlack } = await loadAssets();
   const size = titleSize(title);
+  const dark = Boolean(cover);
+  const fg = dark ? "#FFFFFF" : INK;
+  const muted = dark ? "#D4D4D4" : "#5C5C5C";
 
   return new ImageResponse(
     (
@@ -74,19 +99,18 @@ export async function renderOg({ eyebrow, title, subtitle }: OgInput) {
           height: "100%",
           display: "flex",
           flexDirection: "column",
-          backgroundColor: BG,
-          color: "#FFFFFF",
+          backgroundColor: dark ? INK : "#FFFFFF",
+          ...(cover ? { backgroundImage: ogCover(cover) } : {}),
+          color: fg,
           fontFamily: "Space Grotesk",
-          borderTop: `6px solid ${ACCENT}`,
-          borderBottom: `6px solid ${ACCENT}`,
-          padding: "44px 72px 40px",
+          borderBottom: `10px solid ${ACCENT}`,
+          padding: "48px 72px 40px",
         }}
       >
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
           <div style={{ display: "flex", flexDirection: "column" }}>
             {/* eslint-disable-next-line @next/next/no-img-element, jsx-a11y/alt-text */}
-            <img src={logo} width={236} height={51} />
-            <div style={{ display: "flex", marginTop: 12, width: 236, height: 4, backgroundColor: ACCENT }} />
+            <img src={dark ? logo : logoBlack} width={200} height={dark ? 43 : 44} />
           </div>
           <div
             style={{
@@ -97,7 +121,7 @@ export async function renderOg({ eyebrow, title, subtitle }: OgInput) {
               fontSize: 16,
               letterSpacing: 1.2,
               textTransform: "uppercase",
-              color: "#8C8C8C",
+              color: muted,
               textAlign: "right",
             }}
           >
@@ -105,15 +129,14 @@ export async function renderOg({ eyebrow, title, subtitle }: OgInput) {
           </div>
         </div>
 
-        <div style={{ display: "flex", height: 1, marginTop: 24, backgroundColor: "#262626" }} />
 
         <div style={{ display: "flex", flexDirection: "column", justifyContent: "center", flex: 1 }}>
           <div
             style={{
               display: "flex",
               fontSize: size,
-              fontWeight: 300,
-              lineHeight: 1.08,
+              fontWeight: 700,
+              lineHeight: 1.06,
               letterSpacing: "-0.02em",
               maxWidth: 1040,
             }}
@@ -121,7 +144,7 @@ export async function renderOg({ eyebrow, title, subtitle }: OgInput) {
             {title}
           </div>
           {subtitle ? (
-            <div style={{ display: "flex", flexDirection: "column", marginTop: 26, fontSize: 24, lineHeight: 1.35, color: "#8C8C8C", maxWidth: 940 }}>
+            <div style={{ display: "flex", flexDirection: "column", marginTop: 26, fontSize: 26, lineHeight: 1.35, color: muted, maxWidth: 940 }}>
               {(Array.isArray(subtitle) ? subtitle : [subtitle]).map((line) => (
                 <div key={line} style={{ display: "flex" }}>
                   {line}
@@ -131,12 +154,9 @@ export async function renderOg({ eyebrow, title, subtitle }: OgInput) {
           ) : null}
         </div>
 
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: 17, color: "#6B6B6B" }}>
-          <div style={{ display: "flex" }}>venturoconsulting.it</div>
-          <div style={{ display: "flex", alignItems: "center" }}>
-            <div style={{ display: "flex", width: 11, height: 11, borderRadius: 11, backgroundColor: ACCENT, marginRight: 8 }} />
-            Milano / Italia
-          </div>
+        <div style={{ display: "flex", alignItems: "center", fontFamily: "IBM Plex Mono", fontSize: 18, letterSpacing: 0.5, color: muted }}>
+          <div style={{ display: "flex", width: 11, height: 11, borderRadius: 11, backgroundColor: ACCENT, marginRight: 10 }} />
+          venturoconsulting.it
         </div>
       </div>
     ),
