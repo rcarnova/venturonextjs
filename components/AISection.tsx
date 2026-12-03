@@ -81,6 +81,12 @@ const AISection = () => {
               Parliamone <ArrowRight className="w-4 h-4" />
             </a>
             <Link
+              href="/chi-siamo-con-l-ai"
+              className="inline-flex items-center gap-2 text-base font-semibold underline underline-offset-4 decoration-2 hover:gap-3 transition-all"
+            >
+              Il workshop <span aria-hidden="true">→</span>
+            </Link>
+            <Link
               href="/magazine/ai-generazioni-identita"
               className="inline-flex items-center gap-2 text-base font-semibold underline underline-offset-4 decoration-2 hover:gap-3 transition-all"
             >

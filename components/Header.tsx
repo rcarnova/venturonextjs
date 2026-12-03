@@ -16,15 +16,21 @@ import {
 } from "@/components/ui/dropdown-menu";
 
 /**
- * Menu: prima "Per chi" (le tre porte, in lib/doors.ts), poi le pagine comuni.
+ * Menu: prima "Per chi" (le tre porte, in lib/doors.ts), poi "Come lavoriamo"
+ * (Lumen e i due workshop), poi le pagine comuni.
  * Principi e Analisi EVP sono nel footer; il tool EVP e la porta gratuita
  * della pagina Employer branding. Costo turnover resta online su
  * /simulatore-turnover, fuori dai menu.
  */
 const doorLinks = DOORS.map((d) => ({ href: `/${d.slug}`, label: d.menuLabel }));
 
-const navLinks = [
+const workLinks = [
   { href: "/lumen", label: "Lumen" },
+  { href: "/leading-by-purpose", label: "Leading by Purpose" },
+  { href: "/chi-siamo-con-l-ai", label: "Chi siamo con l'AI" },
+];
+
+const navLinks = [
   { href: "/venturo-conversation", label: "Venturo Conversation" },
   { href: "/casi-studio", label: "Casi studio" },
   { href: "/magazine", label: "Articoli" },
@@ -81,7 +87,7 @@ const Header = () => {
           />
         </Link>
 
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden xl:flex items-center gap-8 whitespace-nowrap">
           <DropdownMenu>
             <DropdownMenuTrigger
               className={`flex items-center gap-1 text-sm font-mono glow-nav outline-none ${
@@ -97,6 +103,26 @@ const Header = () => {
                 <DropdownMenuItem key={d.href} asChild>
                   <Link href={d.href} className="cursor-pointer font-mono text-sm py-2">
                     {d.label}
+                  </Link>
+                </DropdownMenuItem>
+              ))}
+            </DropdownMenuContent>
+          </DropdownMenu>
+          <DropdownMenu>
+            <DropdownMenuTrigger
+              className={`flex items-center gap-1 text-sm font-mono glow-nav outline-none ${
+                workLinks.some((w) => pathname === w.href || pathname.startsWith(w.href + "/"))
+                  ? "text-primary font-semibold"
+                  : "text-muted-foreground hover:text-foreground"
+              }`}
+            >
+              Come lavoriamo <ChevronDown className="h-3.5 w-3.5" aria-hidden="true" />
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="start" className="min-w-[240px]">
+              {workLinks.map((w) => (
+                <DropdownMenuItem key={w.href} asChild>
+                  <Link href={w.href} className="cursor-pointer font-mono text-sm py-2">
+                    {w.label}
                   </Link>
                 </DropdownMenuItem>
               ))}
@@ -150,7 +176,7 @@ const Header = () => {
             Parliamone
           </Button>
           <Sheet open={open} onOpenChange={setOpen}>
-            <SheetTrigger asChild className="md:hidden">
+            <SheetTrigger asChild className="xl:hidden">
               <Button variant="ghost" size="icon" aria-label="Apri menu">
                 <Menu className="h-5 w-5" />
               </Button>
@@ -167,6 +193,19 @@ const Header = () => {
                       className="block text-lg font-mono font-medium text-foreground hover:text-primary transition-colors py-2"
                     >
                       {d.label}
+                    </Link>
+                  ))}
+                </div>
+                <div className="pb-2 border-b border-border">
+                  <p className="text-xs font-mono uppercase tracking-widest text-muted-foreground mb-2">Come lavoriamo</p>
+                  {workLinks.map((w) => (
+                    <Link
+                      key={w.href}
+                      href={w.href}
+                      onClick={() => setOpen(false)}
+                      className="block text-lg font-mono font-medium text-foreground hover:text-primary transition-colors py-2"
+                    >
+                      {w.label}
                     </Link>
                   ))}
                 </div>
