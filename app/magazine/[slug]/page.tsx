@@ -5,6 +5,7 @@ import ResponsabilitaNonSiDelega from "@/components/pages/magazine/Responsabilit
 import VeroSignificatoEvp from "@/components/pages/magazine/VeroSignificatoEvp";
 import EssereVisti from "@/components/pages/magazine/EssereVisti";
 import BurnoutNonSiMisuraInOre from "@/components/pages/magazine/BurnoutNonSiMisuraInOre";
+import ProgettoAmbassador from "@/components/pages/magazine/ProgettoAmbassador";
 import ValoriNonSonoPoster from "@/components/pages/magazine/ValoriNonSonoPoster";
 import LaCulturaNonEMaiSbagliata from "@/components/pages/magazine/LaCulturaNonEMaiSbagliata";
 import AIAscolto from "@/components/pages/magazine/AIAscolto";
@@ -30,6 +31,7 @@ import { ARTICLES as ARTICLES_EN } from "@/lib/content/articles-en";
 import { LOGO_URL, PEOPLE, SITE_URL, WEBSITE_ID, orgRef, personLd } from "@/lib/site";
 
 const COMPONENTS: Record<string, React.ComponentType> = {
+  "progetto-ambassador": ProgettoAmbassador,
   "burnout-non-si-misura-in-ore": BurnoutNonSiMisuraInOre,
   "essere-visti": EssereVisti,
   "il-vero-significato-di-evp": VeroSignificatoEvp,

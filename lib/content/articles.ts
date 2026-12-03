@@ -16,6 +16,14 @@ export type ArticleMeta = {
 };
 
 export const ARTICLES: Record<string, ArticleMeta> = {
+  "progetto-ambassador": {
+    title: "Come fare un progetto Ambassador (e soprattutto come non farlo)",
+    seoTitle: "Progetto Ambassador: come farlo (e come non farlo)",
+    description: "Un progetto ambassador regge solo se parte dall'identità reale dell'azienda. Regole pratiche ed errori da evitare per employee ambassador credibili.",
+    enSlug: "ambassador-program",
+    datePublished: "2026-12-03",
+    author: "rosario",
+  },
   "burnout-non-si-misura-in-ore": {
     title: "Il burnout non si misura in ore.",
     seoTitle: "Burnout ed engagement: cosa dice il nuovo report Gallup",
