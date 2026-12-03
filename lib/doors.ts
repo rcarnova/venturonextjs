@@ -239,6 +239,7 @@ export const DOORS: Door[] = [
       { title: "eu.promotions: identità scoperta, non inventata", href: "/casi-studio/eupromotions" },
     ],
     readings: [
+      { slug: "progetto-ambassador", title: "Come fare un progetto Ambassador (e soprattutto come non farlo)" },
       { slug: "il-vero-significato-di-evp", title: "Employee value proposition: il vero significato dell'EVP." },
       { slug: "presenza-identita", title: "Chi è davvero presente? Identità, leadership ed employer branding." },
       { slug: "bookish-talenti-sostanza", title: "I bookish influencer e la nuova fame di sostanza dei talenti." },

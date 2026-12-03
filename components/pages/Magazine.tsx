@@ -7,6 +7,17 @@ import ArticleCard from "@/components/ArticleCard";
 
 const articles = [
   {
+    category: "employer branding",
+    title: "Come fare un progetto Ambassador (e soprattutto come non farlo)",
+    excerpt:
+      "Un programma ambassador regge solo se parte dall'identità reale dell'organizzazione. Sette regole e gli errori da evitare.",
+    date: "3 dic 2026",
+    readTime: "6 min",
+    link: "/magazine/progetto-ambassador",
+    author: "Rosario",
+    tags: ["employer branding", "comunicazione interna"],
+  },
+  {
     category: "cultura organizzativa",
     title: "Il burnout non si misura in ore.",
     excerpt:
