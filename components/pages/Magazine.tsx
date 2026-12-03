@@ -7,6 +7,17 @@ import ArticleCard from "@/components/ArticleCard";
 
 const articles = [
   {
+    category: "cultura organizzativa",
+    title: "Non è una questione di età. L'AI, il ruolo e chi siamo al lavoro.",
+    excerpt:
+      "L'AI non divide le generazioni. Mette in discussione i ruoli, e con loro l'identità delle persone. Cosa rende visibile e da dove partire.",
+    date: "3 dic 2026",
+    readTime: "6 min",
+    link: "/magazine/ai-generazioni-identita",
+    author: "Rosario",
+    tags: ["cultura organizzativa", "innovazione"],
+  },
+  {
     category: "employer branding",
     title: "Come fare un progetto Ambassador (e soprattutto come non farlo)",
     excerpt:
