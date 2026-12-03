@@ -35,7 +35,8 @@ const Index = () => {
       <Header />
       <main>
         {/*
-          Ordine: tesi, prova (loghi), sintomo e causa, poi la scelta della porta
+          Ordine: tesi, prova (loghi), sintomo e causa, il workshop sull'AI
+          (giallo, in evidenza), poi la scelta della porta
           con un invito a scriverci, poi il metodo (Lumen dentro, Venturo
           Conversation fuori), il team e il contatto. Le porte stanno in alto
           perche chi entra da Comunicazione o Employer branding sceglie prima di
@@ -49,10 +50,10 @@ const Index = () => {
           <WhyVenturoSection />
         </Suspense>
         <Suspense fallback={LazyFallback}>
+          <AISection />
           <LeversSection />
           <HowWeWorkSection />
           <DeliverSection />
-          <AISection />
           <ConversationSection />
           <TeamPreviewSection />
           <ContactSection />
