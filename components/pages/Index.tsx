@@ -12,6 +12,7 @@ const WhyVenturoSection = lazy(() => import("@/components/WhyVenturoSection"));
 const HowWeWorkSection = lazy(() => import("@/components/HowWeWorkSection"));
 const DeliverSection = lazy(() => import("@/components/DeliverSection"));
 const LeversSection = lazy(() => import("@/components/LeversSection"));
+const AISection = lazy(() => import("@/components/AISection"));
 const ConversationSection = lazy(() => import("@/components/ConversationSection"));
 
 const TeamPreviewSection = lazy(() => import("@/components/TeamPreviewSection"));
@@ -51,6 +52,7 @@ const Index = () => {
           <LeversSection />
           <HowWeWorkSection />
           <DeliverSection />
+          <AISection />
           <ConversationSection />
           <TeamPreviewSection />
           <ContactSection />
