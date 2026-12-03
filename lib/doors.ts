@@ -102,6 +102,7 @@ export const DOORS: Door[] = [
       cta: "Fai l'EX Assessment",
     },
     readings: [
+      { slug: "ai-generazioni-identita", title: "Non è una questione di età. L'AI, il ruolo e chi siamo al lavoro." },
       { slug: "burnout-non-si-misura-in-ore", title: "Il burnout non si misura in ore." },
       { slug: "essere-visti", title: "Le persone vogliono essere viste." },
       { slug: "l-engagement-non-si-estrae", title: "L'engagement non si estrae. Si costruisce la cornice." },

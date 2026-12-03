@@ -44,6 +44,7 @@ const COVER_OVERRIDES: Record<string, number> = {
   "/magazine/essere-visti": 7,
   "/magazine/burnout-non-si-misura-in-ore": 7,
   "/magazine/progetto-ambassador": 7,
+  "/magazine/ai-generazioni-identita": 7,
 };
 
 export function gradientForSlug(slug: string): string {

@@ -16,6 +16,14 @@ export type ArticleMeta = {
 };
 
 export const ARTICLES: Record<string, ArticleMeta> = {
+  "ai-generazioni-identita": {
+    title: "Non è una questione di età. L'AI, il ruolo e chi siamo al lavoro.",
+    seoTitle: "AI e generazioni al lavoro: il nodo è l'identità",
+    description: "L'AI non divide le generazioni. Mette in crisi i ruoli. Perché il bias senior/junior non regge, e cosa l'AI rende visibile dell'identità delle persone.",
+    enSlug: "ai-generations-identity",
+    datePublished: "2026-12-03",
+    author: "rosario",
+  },
   "progetto-ambassador": {
     title: "Come fare un progetto Ambassador (e soprattutto come non farlo)",
     seoTitle: "Progetto Ambassador: come farlo (e come non farlo)",
