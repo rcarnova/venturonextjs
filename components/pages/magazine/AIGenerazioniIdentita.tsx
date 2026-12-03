@@ -68,7 +68,7 @@ Qui sta il paradosso. Se il ruolo smette di essere il contenitore dell'identità
 
 ## Prima della tecnologia, l'identità
 
-Ogni ondata tecnologica è stata raccontata come una sfida di competenze. Questa lo è solo in parte. L'AI chiede alle organizzazioni di rispondere a una domanda che spesso hanno evitato: cosa sappiamo, davvero, di chi siamo e di cosa vale qui dentro?
+Ogni ondata tecnologica è stata raccontata come una sfida di competenze. Questa lo è [solo in parte](/magazine/competenze-ai-cultura). L'AI chiede alle organizzazioni di rispondere a una domanda che spesso hanno evitato: cosa sappiamo, davvero, di chi siamo e di cosa vale qui dentro?
 
 È il lavoro che facciamo con [Lumen](/lumen): conversazioni, non questionari, per far emergere la cultura reale prima di decidere come cambiarla.
 

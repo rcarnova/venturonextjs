@@ -69,7 +69,9 @@ Prima di investire in nuovi sistemi di ascolto, vale la pena fermarsi su alcune 
 
 > Se i dati che raccogli non cambiano nulla, non stai ascoltando. Stai solo misurando.
 
-Se ti accorgi che nella tua organizzazione l'ascolto si ferma ai report, è lì che vale la pena iniziare a lavorare.`;
+Se ti accorgi che nella tua organizzazione l'ascolto si ferma ai report, è lì che vale la pena iniziare a lavorare.
+
+Sullo stesso tema: [non è una questione di età. L'AI, il ruolo e chi siamo al lavoro](/magazine/ai-generazioni-identita).`;
 
 const AIAscolto = () => {
   return (

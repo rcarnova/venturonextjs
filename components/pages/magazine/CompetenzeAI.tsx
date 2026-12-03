@@ -45,7 +45,9 @@ Da quella conversazione è emerso un progetto di ridefinizione dei valori profes
 3. Chi sono i vostri «early adopter silenziosi», quelli che già usano l'AI ma non lo dichiarano? Cosa vi dice il loro silenzio sulla vostra cultura?
 4. Se doveste descrivere l'identità professionale che la vostra azienda premia, quell'identità ha spazio per l'intelligenza artificiale, o la esclude per definizione?
 
-> Le competenze si formano. La cultura si lavora. E finché le organizzazioni tratteranno l'AI come un problema tecnico, continueranno a trovare risposte tecniche a domande che sono profondamente umane.`;
+> Le competenze si formano. La cultura si lavora. E finché le organizzazioni tratteranno l'AI come un problema tecnico, continueranno a trovare risposte tecniche a domande che sono profondamente umane.
+
+E una di queste domande riguarda il ruolo: [perché l'AI mette in crisi il ruolo come fonte di identità, e perché non è una questione di età](/magazine/ai-generazioni-identita).`;
 
 const CompetenzeAI = () => {
   return (
