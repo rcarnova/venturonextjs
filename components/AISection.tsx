@@ -74,23 +74,11 @@ const AISection = () => {
 
         <AnimatedSection delay={200}>
           <div className="flex flex-wrap items-center gap-x-8 gap-y-4 mt-14 md:mt-16">
-            <a
-              href="#contact"
-              className="inline-flex items-center gap-2 bg-[#0D0D0B] text-[#E1FF04] font-semibold text-base px-8 py-4 hover:opacity-90 transition-opacity"
-            >
-              Parliamone <ArrowRight className="w-4 h-4" />
-            </a>
             <Link
               href="/chi-siamo-con-l-ai"
-              className="inline-flex items-center gap-2 text-base font-semibold underline underline-offset-4 decoration-2 hover:gap-3 transition-all"
+              className="inline-flex items-center gap-2 bg-[#0D0D0B] text-[#E1FF04] font-semibold text-base px-8 py-4 hover:opacity-90 transition-opacity"
             >
-              Il workshop <span aria-hidden="true">→</span>
-            </Link>
-            <Link
-              href="/magazine/ai-generazioni-identita"
-              className="inline-flex items-center gap-2 text-base font-semibold underline underline-offset-4 decoration-2 hover:gap-3 transition-all"
-            >
-              Leggi l&apos;articolo <span aria-hidden="true">→</span>
+              Scopri il workshop <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
         </AnimatedSection>
