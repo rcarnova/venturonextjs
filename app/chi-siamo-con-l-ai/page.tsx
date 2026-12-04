@@ -4,7 +4,7 @@ import ChiSiamoConAIPage from "@/components/pages/ChiSiamoConAI";
 export const metadata: Metadata = {
   title: "Chi siamo con l'AI — Workshop su AI, ruolo e identità",
   description:
-    "Mezza giornata con un gruppo misto per età, ruolo e sede: cosa significa agenticità e cosa le persone temono di perdere quando l'AI cambia il lavoro.",
+    "Mezza giornata con un gruppo misto: l'agenticità come leva di motivazione ed engagement, e cosa le persone temono di perdere quando l'AI cambia il lavoro.",
   alternates: {
     canonical: "https://venturoconsulting.it/chi-siamo-con-l-ai",
   },
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     "workshop intelligenza artificiale aziende",
     "AI e identità professionale",
     "agenticità",
-    "AI e generazioni al lavoro",
+    "agenticità ed engagement",
     "change management AI",
     "cultura organizzativa AI",
   ],
