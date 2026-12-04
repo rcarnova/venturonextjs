@@ -9,7 +9,7 @@ import {
   Fingerprint,
   BookOpen,
   Map,
-  GitCompare,
+  Zap,
   FileText,
   ChevronDown,
 } from "lucide-react";
@@ -35,9 +35,9 @@ const moments = [
   },
   {
     n: "04",
-    title: "Il confronto tra generazioni",
-    icon: GitCompare,
-    desc: "Mettiamo a confronto le mappe di persone con età e anzianità diverse. Di solito le differenze sono meno nette di quanto ci si aspetta, ed è un risultato che vale da solo.",
+    title: "Dove si accende l'iniziativa",
+    icon: Zap,
+    desc: "Leggiamo le mappe insieme: dove le persone prendono già iniziativa, cosa la frena e cosa le farebbe sentire più coinvolte. L'agenticità diventa una lettura concreta di motivazione ed engagement.",
   },
   {
     n: "05",
@@ -49,7 +49,7 @@ const moments = [
 
 const outcomes = [
   "La mappa delle sfide e dei punti di valore, con le parole delle persone.",
-  "Una lettura dei pattern: cosa cambia davvero tra età, ruoli e sedi, e cosa invece è comune.",
+  "Una lettura dei pattern: dove l'iniziativa nasce e dove si spegne, tra ruoli, funzioni e sedi.",
   "Le condizioni di contesto chieste dal gruppo, con le nostre raccomandazioni su 2-3 interventi possibili.",
   "Un gruppo di persone che ha già un linguaggio comune sull'agenticità.",
   "La prima bozza del manifesto di agenticità, scritta dal gruppo, da allargare poi al resto dell'organizzazione.",
@@ -58,7 +58,7 @@ const outcomes = [
 const faqs = [
   {
     q: "A chi è rivolto il workshop?",
-    a: "A organizzazioni che stanno introducendo l'AI e sentono che le resistenze hanno poco a che fare con gli strumenti. In aula 12-20 persone scelte per essere un campione misto per età, ruolo e sede, con almeno un dirigente che partecipa alla pari.",
+    a: "A organizzazioni che stanno introducendo l'AI e sentono che le resistenze hanno poco a che fare con gli strumenti. In aula 12-20 persone scelte per essere un campione misto per ruolo, sede ed esperienza, con almeno un dirigente che partecipa alla pari.",
   },
   {
     q: "Quanto dura?",
@@ -101,7 +101,7 @@ const ChiSiamoConAIPage = () => {
     <div style={{ backgroundColor: "#fff", color: INK }}>
       <SEO
         title="Chi siamo con l'AI — Workshop su AI, ruolo e identità"
-        description="Mezza giornata con un gruppo misto per età, ruolo e sede: cosa significa agenticità e cosa le persone temono di perdere quando l'AI cambia il lavoro."
+        description="Mezza giornata con un gruppo misto: l'agenticità come leva di motivazione ed engagement, e cosa le persone temono di perdere quando l'AI cambia il lavoro."
         canonical="https://venturoconsulting.it/chi-siamo-con-l-ai"
         lang="it"
       />
@@ -156,9 +156,9 @@ const ChiSiamoConAIPage = () => {
               }}
             >
               L&apos;AI non mette in crisi le attività. Mette in crisi il ruolo come fonte di
-              identità. In mezza giornata, con un gruppo misto per età, ruolo e sede, facciamo
-              emergere cosa le persone temono di perdere e dove sentono di valere, prima di
-              decidere come cambiare.
+              identità, e con lui la motivazione. In mezza giornata, con un gruppo misto,
+              facciamo emergere dove le persone sentono di poter incidere, cosa temono di perdere
+              e cosa serve perché l&apos;iniziativa diventi un&apos;abitudine.
             </p>
 
             <div
@@ -204,8 +204,8 @@ const ChiSiamoConAIPage = () => {
                 },
                 {
                   Icon: Users,
-                  title: "Non è una questione di età",
-                  body: "Senior rigidi e junior innovativi è un pregiudizio comodo. La preoccupazione attraversa tutte le età, e conta il contesto: un'abitudine a cui tutti sono allenati resta preferibile, che si abbiano 50 anni o 20.",
+                  title: "L'agenticità è una leva di engagement",
+                  body: "Scegliere, giudicare, prendere iniziativa: è lì che le persone sentono di contare. Quando l'AI si prende l'esecuzione, è su questa parte del lavoro che si gioca la motivazione. E dipende dal contesto più che dall'età.",
                 },
               ].map(({ Icon, title, body }) => (
                 <div
