@@ -47,7 +47,9 @@ Da quella conversazione è emerso un progetto di ridefinizione dei valori profes
 
 > Le competenze si formano. La cultura si lavora. E finché le organizzazioni tratteranno l'AI come un problema tecnico, continueranno a trovare risposte tecniche a domande che sono profondamente umane.
 
-E una di queste domande riguarda il ruolo: [perché l'AI mette in crisi il ruolo come fonte di identità, e perché non è una questione di età](/magazine/ai-generazioni-identita).`;
+E una di queste domande riguarda il ruolo: [perché l'AI mette in crisi il ruolo come fonte di identità, e perché non è una questione di età](/magazine/ai-generazioni-identita).
+
+Se queste domande riguardano anche voi, è da qui che parte il workshop [Chi siamo con l'AI](/chi-siamo-con-l-ai): due mezze giornate con un gruppo misto per far emergere dove le persone sentono di poter prendere iniziativa con l'AI, cosa temono di perdere e cosa le frena.`;
 
 const CompetenzeAI = () => {
   return (
