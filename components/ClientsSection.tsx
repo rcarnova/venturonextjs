@@ -1,23 +1,34 @@
 import Link from "next/link";
 
 const clients = [
-  { name: "Ricehouse", logo: "/logos/ricehouse_white.webp", scale: 0.95, invert: false, href: "/casi-studio/ricehouse" },
-  { name: "Lely", logo: "/logos/lely_white.svg", scale: 0.95, invert: false, href: "/casi-studio/lely" },
-  { name: "Randstad", logo: "/logos/randstad_blue.svg", scale: 1, invert: true, href: "/casi-studio" },
-  { name: "CVE", logo: "/logos/cve_mono.webp", scale: 0.8, invert: false, href: "/casi-studio/cve" },
-  { name: "Findomestic", logo: "/logos/findomestic_white.webp", scale: 2.4, invert: false, href: "/casi-studio/findomestic" },
-  { name: "Sambonet", logo: "/logos/sambonet_white.webp", scale: 1, invert: false, href: "/casi-studio" },
-  { name: "Ufficio Pio", logo: "/logos/ufficio_pio_white.webp", scale: 1, invert: false, href: "/casi-studio/ufficio-pio" },
-  { name: "Eu.promotions", logo: "/logos/eupromotion_white.webp", scale: 1.1, invert: false, href: "/casi-studio/eupromotions" },
-  { name: "Comune di Vercelli", logo: "/logos/comune_vercelli_white.webp", scale: 1, invert: false, href: "/casi-studio/comune-di-vercelli-violenza-di-genere" },
+  { name: "Ricehouse", logo: "/logos/carousel/ricehouse.webp", ratio: 1.83, boost: 1, href: "/casi-studio/ricehouse" },
+  { name: "Lely", logo: "/logos/carousel/lely.webp", ratio: 1.64, boost: 0.85, href: "/casi-studio/lely" },
+  { name: "Randstad", logo: "/logos/carousel/randstad.webp", ratio: 6.51, boost: 1, href: "/casi-studio" },
+  { name: "CVE", logo: "/logos/carousel/cve.webp", ratio: 3.85, boost: 0.85, href: "/casi-studio/cve" },
+  { name: "Findomestic", logo: "/logos/carousel/findomestic.webp", ratio: 3.93, boost: 1, href: "/casi-studio/findomestic" },
+  { name: "Sambonet", logo: "/logos/carousel/sambonet.webp", ratio: 4.95, boost: 0.92, href: "/casi-studio" },
+  { name: "Ufficio Pio", logo: "/logos/carousel/ufficio-pio.webp", ratio: 3.03, boost: 1.1, href: "/casi-studio/ufficio-pio" },
+  { name: "Eu.promotions", logo: "/logos/carousel/eupromotions.webp", ratio: 3.21, boost: 1.15, href: "/casi-studio/eupromotions" },
+  { name: "Comune di Vercelli", logo: "/logos/carousel/comune-vercelli.webp", ratio: 3.61, boost: 1.1, href: "/casi-studio/comune-di-vercelli-violenza-di-genere" },
 ];
+
+// Uniform optical weight: every logo file is trimmed to its ink (no padding)
+// and sized so that all logos cover roughly the same area, instead of the
+// same height. Wide wordmarks get shorter, compact marks get taller.
+// `boost` is a small manual correction for very light or very dense marks.
+const LOGO_AREA = 3200; // px² at desktop size
+const MAX_HEIGHT = 46;
+const logoSize = (ratio: number, boost: number) => {
+  const h = Math.min(MAX_HEIGHT, Math.sqrt(LOGO_AREA / ratio)) * boost;
+  return { h: Math.round(h), w: Math.round(h * ratio) };
+};
 
 // Duplicate the array 3 times for seamless infinite scroll
 const duplicatedClients = [...clients, ...clients, ...clients];
 
 const ClientsSection = () => {
   return (
-    <section className="py-12 bg-[#000000] overflow-hidden">
+    <section className="py-12 bg-[#000000] overflow-hidden [--logo-unit:0.8px] md:[--logo-unit:1px]">
       <div className="max-w-[1200px] mx-auto px-5">
         <h2 className="text-center text-section text-white opacity-90 mb-10">
           Hanno scelto Venturo
@@ -44,15 +55,18 @@ const ClientsSection = () => {
               href={client.href}
               key={`${client.name}-${index}`}
               aria-label={`Vai al caso studio ${client.name}`}
-              className="flex-shrink-0 w-[180px] h-[80px] md:w-[220px] md:h-[100px] mx-3 md:mx-4 px-8 md:px-10 flex items-center justify-center"
+              className="flex-shrink-0 w-[180px] h-[80px] md:w-[220px] md:h-[100px] mx-3 md:mx-4 px-4 md:px-6 flex items-center justify-center"
             >
               <img
                 src={client.logo}
                 alt={`Logo ${client.name} - cliente Venturo`}
-                style={{ transform: `scale(${client.scale})`, maxHeight: '40px' }}
-                className={`w-auto max-w-full object-contain opacity-70 hover:opacity-100 transition-opacity duration-300 ${client.invert ? 'invert brightness-0 invert' : ''}`}
-                width={160}
-                height={40}
+                style={{
+                  height: `calc(var(--logo-unit) * ${logoSize(client.ratio, client.boost).h})`,
+                  width: "auto",
+                }}
+                className="max-w-full object-contain opacity-70 hover:opacity-100 transition-opacity duration-300"
+                width={logoSize(client.ratio, client.boost).w}
+                height={logoSize(client.ratio, client.boost).h}
                 loading="lazy"
               />
             </Link>
