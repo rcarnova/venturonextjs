@@ -17,30 +17,35 @@ import {
 const moments = [
   {
     n: "01",
+    session: 1,
     title: "Che cosa intendiamo per agenticità",
     icon: Fingerprint,
     desc: "Due significati che si tengono: l'AI agentica, cioè agenti che eseguono compiti in autonomia, e l'agenticità delle persone, cioè scegliere, giudicare e prendere iniziativa oltre il proprio ruolo. Quando gli agenti eseguono, alle persone resta la seconda.",
   },
   {
     n: "02",
+    session: 1,
     title: "Racconti",
     icon: BookOpen,
     desc: "In piccoli gruppi misti, ognuno racconta un'attività che lo fa sentire utile e una che, se sparisse domani, non gli mancherebbe. È qui che emerge il legame tra ruolo e identità.",
   },
   {
     n: "03",
+    session: 1,
     title: "La mappa",
     icon: Map,
     desc: "Il gruppo costruisce insieme tre colonne: cosa temo di perdere, dove sento di valere, cosa farei se l'AI mi liberasse tempo.",
   },
   {
     n: "04",
+    session: 2,
     title: "Dove si accende l'iniziativa",
     icon: Zap,
-    desc: "Leggiamo le mappe insieme: dove le persone prendono già iniziativa, cosa la frena e cosa le farebbe sentire più coinvolte. L'agenticità diventa una lettura concreta di motivazione ed engagement.",
+    desc: "Riprendiamo le mappe alla luce della settimana passata: dove le persone prendono già iniziativa, cosa la frena e cosa le farebbe sentire più coinvolte. L'agenticità diventa una lettura concreta di motivazione ed engagement.",
   },
   {
     n: "05",
+    session: 2,
     title: "Il manifesto",
     icon: FileText,
     desc: "Il gruppo chiude scrivendo la prima bozza del manifesto di agenticità: cosa resta alle persone quando gli agenti eseguono, e cosa l'organizzazione deve fare perché l'AI diventi un'abitudine di tutti.",
@@ -62,7 +67,7 @@ const faqs = [
   },
   {
     q: "Quanto dura?",
-    a: "Mezza giornata, circa quattro ore, in presenza. Prima c'è un colloquio con chi lo promuove e tre domande narrative per i partecipanti. Dopo, entro due settimane, una restituzione in un incontro, non un report da leggere.",
+    a: "Due mezze giornate di circa quattro ore, in presenza, a una settimana di distanza. Nel mezzo ognuno osserva il proprio lavoro con una traccia semplice. Prima c'è un colloquio con chi lo promuove e tre domande narrative per i partecipanti. Dopo, entro due settimane, una restituzione in un incontro, non un report da leggere.",
   },
   {
     q: "È un corso sull'uso dell'AI?",
@@ -101,7 +106,7 @@ const ChiSiamoConAIPage = () => {
     <div style={{ backgroundColor: "#fff", color: INK }}>
       <SEO
         title="Chi siamo con l'AI — Workshop su AI, ruolo e identità"
-        description="Mezza giornata con un gruppo misto: l'agenticità come leva di motivazione ed engagement, e cosa le persone temono di perdere quando l'AI cambia il lavoro."
+        description="Due mezze giornate con un gruppo misto: l'agenticità come leva di motivazione ed engagement, e cosa le persone temono di perdere quando l'AI cambia il lavoro."
         canonical="https://venturoconsulting.it/chi-siamo-con-l-ai"
         lang="it"
       />
@@ -156,7 +161,7 @@ const ChiSiamoConAIPage = () => {
               }}
             >
               L&apos;AI non mette in crisi le attività. Mette in crisi il ruolo come fonte di
-              identità, e con lui la motivazione. In mezza giornata, con un gruppo misto,
+              identità, e con lui la motivazione. In due mezze giornate, con un gruppo misto,
               facciamo emergere dove le persone sentono di poter incidere, cosa temono di perdere
               e cosa serve perché l&apos;iniziativa diventi un&apos;abitudine.
             </p>
@@ -171,7 +176,7 @@ const ChiSiamoConAIPage = () => {
               }}
             >
               {[
-                { n: "½", label: "giornata" },
+                { n: "2", label: "mezze giornate" },
                 { n: "12-20", label: "persone" },
                 { n: "5", label: "momenti" },
                 { n: "2", label: "facilitatori" },
@@ -238,7 +243,7 @@ const ChiSiamoConAIPage = () => {
         <section style={{ padding: PAD, backgroundColor: ACCENT }}>
           <div style={{ maxWidth: 960, margin: "0 auto" }}>
             <span style={{ ...MONO, fontSize: 10, letterSpacing: "0.14em", textTransform: "uppercase", color: "rgba(0,0,0,0.45)", display: "block", marginBottom: 32 }}>
-              La mezza giornata, in cinque momenti
+              Due mezze giornate, in cinque momenti
             </span>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {moments.map((m) => {
@@ -249,12 +254,20 @@ const ChiSiamoConAIPage = () => {
                       <Icon size={20} style={{ color: INK }} />
                       <span style={{ ...MONO, fontSize: 10, letterSpacing: "0.1em", color: "#888" }}>{m.n}</span>
                     </div>
+                    <span style={{ ...MONO, fontSize: 9, letterSpacing: "0.12em", textTransform: "uppercase", color: "#888", display: "block", marginBottom: 8 }}>
+                      {m.session === 1 ? "Prima sessione" : "Seconda sessione"}
+                    </span>
                     <strong style={{ fontFamily: "'Space Grotesk', system-ui, sans-serif", fontSize: 18, fontWeight: 700, display: "block", marginBottom: 10 }}>{m.title}</strong>
                     <p style={{ margin: 0, fontSize: 13, lineHeight: 1.75, color: "#555" }}>{m.desc}</p>
                   </div>
                 );
               })}
             </div>
+            <p style={{ fontSize: 15, lineHeight: 1.7, color: INK, margin: "32px 0 0", maxWidth: 640 }}>
+              <strong>Tra le due sessioni passa una settimana.</strong> Ognuno annota i momenti in cui
+              ha preso un&apos;iniziativa che contava e quelli in cui si è fermato. È il materiale da cui
+              riparte la seconda sessione.
+            </p>
           </div>
         </section>
 

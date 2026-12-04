@@ -72,7 +72,7 @@ Ogni ondata tecnologica è stata raccontata come una sfida di competenze. Questa
 
 È il lavoro che facciamo con [Lumen](/lumen): conversazioni, non questionari, per far emergere la cultura reale prima di decidere come cambiarla.
 
-Per cominciare basta una mezza giornata. Nel workshop [Chi siamo con l'AI](/chi-siamo-con-l-ai) lavoriamo con un gruppo misto per età, ruolo e sede: condividiamo cosa significa agenticità, per gli strumenti e per le persone, e facciamo emergere cosa le persone temono di perdere e dove sentono di valere. Se state introducendo l'AI e sentite che le resistenze hanno poco a che fare con gli strumenti, [parliamone](/leadership).
+Per cominciare bastano due mezze giornate. Nel workshop [Chi siamo con l'AI](/chi-siamo-con-l-ai) lavoriamo con un gruppo misto per età, ruolo e sede: condividiamo cosa significa agenticità, per gli strumenti e per le persone, e facciamo emergere cosa le persone temono di perdere e dove sentono di valere. Se state introducendo l'AI e sentite che le resistenze hanno poco a che fare con gli strumenti, [parliamone](/leadership).
 
 ---
 

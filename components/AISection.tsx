@@ -3,7 +3,7 @@ import Link from "next/link";
 import AnimatedSection from "./AnimatedSection";
 
 /**
- * "Chi siamo con l'AI": il workshop di mezza giornata sull'agenticità,
+ * "Chi siamo con l'AI": il workshop in due mezze giornate sull'agenticità,
  * letta come dimensione della motivazione e dell'engagement.
  * Porta d'ingresso commerciale, un Lumen in piccolo. Sta in alto, tra la tesi
  * e le tre porte, su fondo giallo Venturo per staccare dalle sezioni scure
@@ -18,8 +18,8 @@ const POINTS = [
   },
   {
     n: "02",
-    title: "Mezza giornata",
-    text: "Racconti di momenti in cui ciascuno ha preso un'iniziativa che contava, e una mappa condivisa di cosa la rende possibile e cosa la frena.",
+    title: "Due mezze giornate",
+    text: "A una settimana di distanza. Prima racconti e una mappa condivisa, poi la lettura di dove l'iniziativa si accende e dove si spegne.",
   },
   {
     n: "03",
@@ -55,7 +55,7 @@ const AISection = () => {
                 lì che oggi si gioca l&apos;engagement.
               </p>
               <p className="m-0">
-                In mezza giornata facciamo emergere dove le persone sentono di poter incidere, cosa temono
+                In due mezze giornate facciamo emergere dove le persone sentono di poter incidere, cosa temono
                 di perdere e cosa serve perché l&apos;iniziativa diventi un&apos;abitudine, prima di
                 decidere come cambiare.
               </p>
