@@ -234,6 +234,14 @@ const ChiSiamoConAIPage = () => {
               <Link href="/magazine/ai-generazioni-identita" style={{ color: INK, textDecoration: "underline", textUnderlineOffset: 4 }}>
                 Non è una questione di età. L&apos;AI, il ruolo e chi siamo al lavoro
               </Link>
+              . Sullo stesso tema anche{" "}
+              <Link href="/magazine/competenze-ai-cultura" style={{ color: INK, textDecoration: "underline", textUnderlineOffset: 4 }}>
+                Non è (solo) un problema di competenze
+              </Link>{" "}
+              e{" "}
+              <Link href="/magazine/ai-ascolto" style={{ color: INK, textDecoration: "underline", textUnderlineOffset: 4 }}>
+                L&apos;AI ci darà più ascolto. Ma ascolto è un&apos;altra cosa
+              </Link>
               .
             </p>
           </div>
