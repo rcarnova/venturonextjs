@@ -56,7 +56,7 @@ const AREAS: Area[] = [
   {
     id: "persone",
     name: "Persone & Leadership",
-    subtitle: "Manager, sviluppo, engagement, benessere, retribuzione",
+    subtitle: "Manager, sviluppo, engagement, agenticità, benessere, retribuzione",
     color: "#7C3AED",
     weight: 0.28,
     dimensions: [
@@ -64,6 +64,7 @@ const AREAS: Area[] = [
       { id: "p2", title: "Sviluppo professionale continuo", description: "Opportunità di formazione e crescita strutturate.", peso: 3 },
       { id: "p3", title: "Benessere fisico e mentale", description: "Programmi e cultura di well-being attiva.", peso: 3 },
       { id: "p4", title: "Engagement e senso di appartenenza", description: "Livello di coinvolgimento e identificazione con l'organizzazione.", peso: 3 },
+      { id: "p9", title: "Agenticità e spazio di iniziativa", description: "Quanto le persone possono scegliere, giudicare e prendere iniziativa oltre il proprio ruolo, anche ora che l'AI cambia il lavoro.", peso: 3 },
       { id: "p5", title: "Programmi di mentoring e leadership", description: "Percorsi strutturati di sviluppo della leadership.", peso: 2 },
       { id: "p6", title: "Ascolto attivo e feedback loop", description: "Meccanismi di raccolta e attivazione del feedback.", peso: 3 },
       { id: "p7", title: "Collaborazione e fiducia tra pari", description: "Qualità della collaborazione orizzontale: fiducia reciproca, clima psicologicamente sicuro, lavoro collettivo efficace.", peso: 2 },
@@ -95,7 +96,7 @@ const AREAS: Area[] = [
       { id: "a1", title: "Spazi fisici funzionali e inclusivi", description: "Qualità degli ambienti di lavoro per produttività e benessere.", peso: 2 },
       { id: "a2", title: "Tool digitali efficaci e user-friendly", description: "Adeguatezza degli strumenti tecnologici al lavoro quotidiano.", peso: 3 },
       { id: "a3", title: "Digital Employee Experience (DEX)", description: "Esperienza complessiva nell'uso del digitale aziendale.", peso: 3 },
-      { id: "a4", title: "Supporto alla trasformazione digitale", description: "Formazione e accompagnamento al cambiamento tecnologico.", peso: 2 },
+      { id: "a4", title: "Supporto alla trasformazione digitale e all'AI", description: "Formazione e accompagnamento al cambiamento tecnologico, AI compresa, oltre l'uso degli strumenti.", peso: 2 },
       { id: "a5", title: "Flessibilità remote/hybrid", description: "Maturità del modello di lavoro ibrido e remoto.", peso: 2 },
     ],
   },
@@ -146,6 +147,7 @@ const DEMO_DIMS: Record<string, DimState> = {
   p2: { score: 1, fonte: "Dato HR oggettivo", note: "Budget formazione tagliato del 40% nel 2025." },
   p3: { score: 2, fonte: "Percezione HR / management", note: "" },
   p4: { score: 2, fonte: "Survey dipendenti esistente", note: "" },
+  p9: { score: 1, fonte: "Intervista narrativa", note: "Molti usano l'AI in autonomia ma non lo dicono: l'iniziativa resta fuori dai processi." },
   p5: { score: 1, fonte: "Assenza di dato", note: "" },
   p6: { score: 2, fonte: "Survey dipendenti esistente", note: "" },
   p7: { score: 2, fonte: "Survey dipendenti esistente", note: "Collaborazione percepita come buona nei team stabili, più frammentata nelle strutture a progetto." },
@@ -862,6 +864,19 @@ const ExAssessment = () => {
                   </button>
                 )}
               </div>
+
+              {dims.p9?.score !== null && dims.p9?.score !== undefined && dims.p9.score <= 1 && (
+                <div className="mt-8 p-5 bg-[#E1FF04] text-[#0D0D0B]">
+                  <p className="text-sm leading-relaxed m-0 mb-3">
+                    L&apos;agenticità e lo spazio di iniziativa hanno un punteggio basso. È il tema del
+                    workshop Chi siamo con l&apos;AI: due mezze giornate con un gruppo misto per far
+                    emergere dove le persone sentono di poter incidere e cosa le frena.
+                  </p>
+                  <Link href="/chi-siamo-con-l-ai" className="text-sm font-semibold underline underline-offset-4">
+                    Scopri il workshop →
+                  </Link>
+                </div>
+              )}
 
               <div className="mt-8 pt-6 border-t border-border/40">
                 <Link href="/lumen" className="inline-block text-sm text-primary font-semibold hover:underline transition-colors">
