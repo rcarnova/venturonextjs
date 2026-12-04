@@ -4,7 +4,7 @@ import ChiSiamoConAIPage from "@/components/pages/ChiSiamoConAI";
 export const metadata: Metadata = {
   title: "Chi siamo con l'AI — Workshop su AI, ruolo e identità",
   description:
-    "Mezza giornata con un gruppo misto: l'agenticità come leva di motivazione ed engagement, e cosa le persone temono di perdere quando l'AI cambia il lavoro.",
+    "Due mezze giornate con un gruppo misto: l'agenticità come leva di motivazione ed engagement, e cosa le persone temono di perdere quando l'AI cambia il lavoro.",
   alternates: {
     canonical: "https://venturoconsulting.it/chi-siamo-con-l-ai",
   },
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Chi siamo con l'AI — Workshop su AI, ruolo e identità",
     description:
-      "L'AI non mette in crisi le attività. Mette in crisi il ruolo come fonte di identità. Mezza giornata per farlo emergere, prima di decidere come cambiare.",
+      "L'AI non mette in crisi le attività. Mette in crisi il ruolo come fonte di identità. Due mezze giornate per farlo emergere, prima di decidere come cambiare.",
     url: "https://venturoconsulting.it/chi-siamo-con-l-ai",
     siteName: "Venturo",
     locale: "it_IT",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Chi siamo con l'AI — Workshop su AI, ruolo e identità",
     description:
-      "L'AI non mette in crisi le attività. Mette in crisi il ruolo come fonte di identità. Mezza giornata per farlo emergere.",
+      "L'AI non mette in crisi le attività. Mette in crisi il ruolo come fonte di identità. Due mezze giornate per farlo emergere.",
   },
 };
 
