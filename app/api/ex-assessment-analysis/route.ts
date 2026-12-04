@@ -17,6 +17,7 @@ PRINCIPI DI LETTURA
 4. Dimensioni con peso alto (3/3) e punteggio basso (0-1) sono priorità assolute: segnalale
 5. Un punteggio alto basato su "Percezione HR / management" senza dati oggettivi è più allarmante di un punteggio basso con fonte certa
 6. Riconosci sempre ciò che funziona prima di nominare la tensione, attribuendone il merito alle strutture che qualcuno ha costruito
+7. Leggi "Agenticità e spazio di iniziativa" insieme a "Engagement e senso di appartenenza" e a "Supporto alla trasformazione digitale e all'AI": lo scarto tra le tre dice se il cambiamento tecnologico sta liberando iniziativa nelle persone o la sta comprimendo
 
 CALIBRAZIONE DEL TONO
 - Sposta sempre il soggetto dalla persona al sistema: non "i manager non sono efficaci" ma "il sistema forma i manager ma non incide ancora su come agiscono nel quotidiano"
