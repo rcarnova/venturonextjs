@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Venturo//Venturo Conversation//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:venturo-conversation-2026-12-18@venturoconsulting.it
+DTSTAMP:20261210T152506Z
+DTSTART:20261218T160000Z
+DTEND:20261218T165000Z
+SUMMARY:Venturo Conversation: Cosa motiva le persone in una startup?
+DESCRIPTION:Ne parliamo con Alberto Clemenzi\, CEO & founder\, Salute360. H
+ ost: Rosario Carnovale e Massimo Benedetti\, Venturo.\n\nPartecipa su Goog
+ le Meet: https://meet.google.com/cdm-itam-zwg
+URL:https://meet.google.com/cdm-itam-zwg
+LOCATION:https://meet.google.com/cdm-itam-zwg
+SEQUENCE:1
+END:VEVENT
+END:VCALENDAR
