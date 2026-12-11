@@ -106,7 +106,7 @@ const ChiSiamoConAIPage = () => {
     <div style={{ backgroundColor: "#fff", color: INK }}>
       <SEO
         title="Chi siamo con l'AI — Workshop su AI, ruolo e identità"
-        description="Due mezze giornate con un gruppo eterogeneo: l'agenticità come leva di motivazione ed engagement, e cosa le persone temono di perdere quando l'AI cambia il lavoro."
+        description="Due mezze giornate con un gruppo eterogeneo: l'agenticità come leva di motivazione ed engagement, e cosa le persone temono di perdere se l'AI cambia il lavoro."
         canonical="https://venturoconsulting.it/chi-siamo-con-l-ai"
         lang="it"
       />
