@@ -46,9 +46,9 @@ const moments = [
   {
     n: "05",
     session: 2,
-    title: "Il manifesto",
+    title: "I principi di agenticità",
     icon: FileText,
-    desc: "Il gruppo chiude scrivendo la prima bozza del manifesto di agenticità: cosa resta alle persone quando gli agenti eseguono, e cosa l'organizzazione deve fare perché l'AI diventi un'abitudine di tutti.",
+    desc: "Il gruppo chiude scrivendo la prima bozza dei principi di agenticità: cosa resta alle persone quando gli agenti eseguono, e cosa l'organizzazione deve fare perché l'AI diventi un'abitudine di tutti.",
   },
 ];
 
@@ -57,13 +57,13 @@ const outcomes = [
   "Una lettura dei pattern: dove l'iniziativa nasce e dove si spegne, tra ruoli, funzioni e sedi.",
   "Le condizioni di contesto chieste dal gruppo, con le nostre raccomandazioni su 2-3 interventi possibili.",
   "Un gruppo di persone che ha già un linguaggio comune sull'agenticità.",
-  "La prima bozza del manifesto di agenticità, scritta dal gruppo, da allargare poi al resto dell'organizzazione.",
+  "La prima bozza dei principi di agenticità, scritta dal gruppo, da allargare poi al resto dell'organizzazione.",
 ];
 
 const faqs = [
   {
     q: "A chi è rivolto il workshop?",
-    a: "A organizzazioni che stanno introducendo l'AI e sentono che le resistenze hanno poco a che fare con gli strumenti. In aula 12-20 persone scelte per essere un campione misto per ruolo, sede ed esperienza, con almeno un dirigente che partecipa alla pari.",
+    a: "A organizzazioni che stanno introducendo l'AI e sentono che le resistenze hanno poco a che fare con gli strumenti. In aula 12-20 persone scelte per essere un campione eterogeneo per ruolo, sede ed esperienza, con almeno un dirigente che partecipa alla pari.",
   },
   {
     q: "Quanto dura?",
@@ -106,7 +106,7 @@ const ChiSiamoConAIPage = () => {
     <div style={{ backgroundColor: "#fff", color: INK }}>
       <SEO
         title="Chi siamo con l'AI — Workshop su AI, ruolo e identità"
-        description="Due mezze giornate con un gruppo misto: l'agenticità come leva di motivazione ed engagement, e cosa le persone temono di perdere quando l'AI cambia il lavoro."
+        description="Due mezze giornate con un gruppo eterogeneo: l'agenticità come leva di motivazione ed engagement, e cosa le persone temono di perdere quando l'AI cambia il lavoro."
         canonical="https://venturoconsulting.it/chi-siamo-con-l-ai"
         lang="it"
       />
@@ -161,7 +161,7 @@ const ChiSiamoConAIPage = () => {
               }}
             >
               L&apos;AI non mette in crisi le attività. Mette in crisi il ruolo come fonte di
-              identità, e con lui la motivazione. In due mezze giornate, con un gruppo misto,
+              identità, e con lui la motivazione. In due mezze giornate, con un gruppo eterogeneo,
               facciamo emergere dove le persone sentono di poter incidere, cosa temono di perdere
               e cosa serve perché l&apos;iniziativa diventi un&apos;abitudine.
             </p>

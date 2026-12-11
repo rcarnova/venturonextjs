@@ -869,7 +869,7 @@ const ExAssessment = () => {
                 <div className="mt-8 p-5 bg-[#E1FF04] text-[#0D0D0B]">
                   <p className="text-sm leading-relaxed m-0 mb-3">
                     L&apos;agenticità e lo spazio di iniziativa hanno un punteggio basso. È il tema del
-                    workshop Chi siamo con l&apos;AI: due mezze giornate con un gruppo misto per far
+                    workshop Chi siamo con l&apos;AI: due mezze giornate con un gruppo eterogeneo per far
                     emergere dove le persone sentono di poter incidere e cosa le frena.
                   </p>
                   <Link href="/chi-siamo-con-l-ai" className="text-sm font-semibold underline underline-offset-4">

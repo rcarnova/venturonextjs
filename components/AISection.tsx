@@ -13,7 +13,7 @@ import AnimatedSection from "./AnimatedSection";
 const POINTS = [
   {
     n: "01",
-    title: "Un gruppo misto",
+    title: "Un gruppo eterogeneo",
     text: "12-20 persone diverse per ruolo, sede ed esperienza, con almeno un dirigente che partecipa alla pari.",
   },
   {
@@ -24,7 +24,7 @@ const POINTS = [
   {
     n: "03",
     title: "Cosa vi resta",
-    text: "Le leve e i freni dell'agenticità con le parole delle persone, e la prima bozza del vostro manifesto di agenticità.",
+    text: "Le leve e i freni dell'agenticità con le parole delle persone, e la prima bozza dei vostri principi di agenticità.",
   },
 ];
 
