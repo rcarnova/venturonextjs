@@ -49,7 +49,7 @@ Da quella conversazione è emerso un progetto di ridefinizione dei valori profes
 
 E una di queste domande riguarda il ruolo: [perché l'AI mette in crisi il ruolo come fonte di identità, e perché non è una questione di età](/magazine/ai-generazioni-identita).
 
-Se queste domande riguardano anche voi, è da qui che parte il workshop [Chi siamo con l'AI](/chi-siamo-con-l-ai): due mezze giornate con un gruppo misto per far emergere dove le persone sentono di poter prendere iniziativa con l'AI, cosa temono di perdere e cosa le frena.`;
+Se queste domande riguardano anche voi, è da qui che parte il workshop [Chi siamo con l'AI](/chi-siamo-con-l-ai): due mezze giornate con un gruppo eterogeneo per far emergere dove le persone sentono di poter prendere iniziativa con l'AI, cosa temono di perdere e cosa le frena.`;
 
 const CompetenzeAI = () => {
   return (
