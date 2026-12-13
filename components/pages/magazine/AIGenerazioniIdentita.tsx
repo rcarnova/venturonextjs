@@ -30,6 +30,8 @@ Questa domanda colpisce tutti, in modi diversi. Il senior teme che l'esperienza 
 
 I dubbi e la confusione che vediamo nelle organizzazioni raramente sono tecnici. Sono domande di identità. E quasi nessuno le pone ad alta voce in riunione.
 
+Non è una domanda nuova. Nel 2014, quando l'AI era ancora Watson che vinceva a Jeopardy!, Kevin Kelly scriveva su Wired che avremmo passato il decennio successivo «in una crisi d'identità permanente, chiedendoci a cosa servono gli esseri umani». E che il beneficio più grande dell'AI non sarebbe stata la produttività, ma aiutarci a definire chi siamo. Oggi, nelle organizzazioni, quella domanda ha una forma più concreta: non a cosa servono gli esseri umani, ma a cosa servo io, qui.
+
 ---
 
 ## Cosa l'AI rende visibile
@@ -91,7 +93,7 @@ Per cominciare bastano due mezze giornate. Nel workshop [Chi siamo con l'AI](/ch
 - Quali attività stanno sparendo, e cosa significavano per chi le svolgeva?
 - Chi stanno cercando le persone, in questi mesi, quando hanno un dubbio?
 
-Fonti: Pew Research Center, [U.S. Workers Are More Worried Than Hopeful About Future AI Use in the Workplace](https://www.pewresearch.org/social-trends/2025/02/25/u-s-workers-are-more-worried-than-hopeful-about-future-ai-use-in-the-workplace/), 25 febbraio 2025, 5.273 lavoratori statunitensi intervistati a ottobre 2024. Gallup, [Manager Support Drives Employee AI Adoption](https://www.gallup.com/workplace/694682/manager-support-drives-employee-ai-adoption.aspx), 2025, 19.043 lavoratori statunitensi intervistati a maggio 2025. Microsoft, [2025: The year the Frontier Firm is born](https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born), Work Trend Index, 23 aprile 2025, 31.000 lavoratori in 31 paesi.`;
+Fonti: Pew Research Center, [U.S. Workers Are More Worried Than Hopeful About Future AI Use in the Workplace](https://www.pewresearch.org/social-trends/2025/02/25/u-s-workers-are-more-worried-than-hopeful-about-future-ai-use-in-the-workplace/), 25 febbraio 2025, 5.273 lavoratori statunitensi intervistati a ottobre 2024. Gallup, [Manager Support Drives Employee AI Adoption](https://www.gallup.com/workplace/694682/manager-support-drives-employee-ai-adoption.aspx), 2025, 19.043 lavoratori statunitensi intervistati a maggio 2025. Microsoft, [2025: The year the Frontier Firm is born](https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born), Work Trend Index, 23 aprile 2025, 31.000 lavoratori in 31 paesi. Kevin Kelly, [articolo su Wired](https://www.wired.com/story/brain-power/), numero di dicembre 2014.`;
 
 const AIGenerazioniIdentita = () => {
   return (
