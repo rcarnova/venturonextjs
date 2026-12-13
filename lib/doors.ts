@@ -77,9 +77,9 @@ export const DOORS: Door[] = [
       },
       {
         title: "Coaching individuale per manager",
-        text: "Per chi assume un ruolo di guida e non vuole sommarlo a quello di prima. Una sessione di allineamento, dieci incontri di coaching in circa dieci mesi e un bilancio finale.",
-        href: "/magazine/la-promozione-che-somma-i-ruoli",
-        cta: "Perché lo proponiamo",
+        text: "Per chi assume un ruolo di guida e non vuole sommarlo a quello di prima. Sessioni one-to-one e palestre: il coach accanto al manager in situazioni reali, per tre-sei mesi.",
+        href: "/coaching-manager",
+        cta: "Scopri il coaching",
       },
       {
         title: "Lumen, prima di intervenire",

@@ -64,7 +64,7 @@ Per questo i nuovi manager vanno accompagnati, non solo formati. Non per insegna
 
 ## Accompagnare, non solo formare
 
-È per questo che lavoriamo con i manager in due modi. Con il [coaching individuale](/leadership), per chi assume un ruolo di guida e non vuole sommarlo a quello di prima: una sessione di allineamento, dieci incontri in circa dieci mesi, un bilancio finale. E con [Leading by Purpose](/leading-by-purpose), il percorso di team coaching per gruppi di manager, dal board ai capi intermedi.
+È per questo che lavoriamo con i manager in due modi. Con il [coaching individuale](/coaching-manager), per chi assume un ruolo di guida e non vuole sommarlo a quello di prima: sessioni one-to-one e palestre, in cui il coach affianca il manager in situazioni reali. E con [Leading by Purpose](/leading-by-purpose), il percorso di team coaching per gruppi di manager, dal board ai capi intermedi.
 
 Quando serve capire prima cosa passa dal piano intermedio e non arriva in alto, partiamo da [Lumen](/lumen): conversazioni, non questionari.
 
