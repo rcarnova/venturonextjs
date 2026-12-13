@@ -39,6 +39,7 @@ module.exports = {
       "/comunicazione-interna": 0.9,
       "/employer-branding": 0.9,
       "/leading-by-purpose": 0.8,
+      "/coaching-manager": 0.8,
       "/ex-assessment": 0.8,
       "/en/lumen": 0.9,
       "/principi": 0.8,

@@ -27,6 +27,7 @@ const doorLinks = DOORS.map((d) => ({ href: `/${d.slug}`, label: d.menuLabel }))
 const workLinks = [
   { href: "/lumen", label: "Lumen" },
   { href: "/leading-by-purpose", label: "Leading by Purpose" },
+  { href: "/coaching-manager", label: "Coaching per manager" },
   { href: "/chi-siamo-con-l-ai", label: "Chi siamo con l'AI" },
 ];
 
