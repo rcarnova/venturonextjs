@@ -16,6 +16,14 @@ export type ArticleMeta = {
 };
 
 export const ARTICLES: Record<string, ArticleMeta> = {
+  "la-promozione-che-somma-i-ruoli": {
+    title: "La promozione che somma i ruoli.",
+    seoTitle: "Middle manager: la promozione che somma i ruoli",
+    description: "Promossi per competenza, i nuovi manager si ritrovano con due ruoli sommati. Perché succede, cosa dice la ricerca e come non disperdere l'energia iniziale.",
+    enSlug: "the-promotion-that-adds-up-roles",
+    datePublished: "2026-12-13",
+    author: "rosario",
+  },
   "ai-generazioni-identita": {
     title: "Non è una questione di età. L'AI, il ruolo e chi siamo al lavoro.",
     seoTitle: "AI e generazioni al lavoro: il nodo è l'identità",
