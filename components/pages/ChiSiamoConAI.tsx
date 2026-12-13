@@ -229,6 +229,15 @@ const ChiSiamoConAIPage = () => {
                 </div>
               ))}
             </div>
+            <p style={{ fontSize: 15, lineHeight: 1.75, color: INK, margin: "32px 0 0", paddingLeft: 20, borderLeft: `3px solid ${INK}`, maxWidth: 720 }}>
+              Nel 2014 Kevin Kelly scriveva su{" "}
+              <a href="https://www.wired.com/story/brain-power/" target="_blank" rel="noopener noreferrer" style={{ color: INK, textDecoration: "underline", textUnderlineOffset: 4 }}>
+                Wired
+              </a>{" "}
+              che avremmo passato il decennio successivo in una crisi d&apos;identità permanente,
+              chiedendoci a cosa servono gli esseri umani. Quel decennio è passato, e la domanda
+              oggi arriva in ogni organizzazione, ruolo per ruolo. Noi partiamo da lì.
+            </p>
             <p style={{ fontSize: 14, lineHeight: 1.75, color: "#555", margin: "28px 0 0" }}>
               Il ragionamento completo è nell&apos;articolo{" "}
               <Link href="/magazine/ai-generazioni-identita" style={{ color: INK, textDecoration: "underline", textUnderlineOffset: 4 }}>
