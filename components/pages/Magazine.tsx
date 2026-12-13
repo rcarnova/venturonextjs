@@ -8,6 +8,17 @@ import ArticleCard from "@/components/ArticleCard";
 const articles = [
   {
     category: "cultura organizzativa",
+    title: "La promozione che somma i ruoli.",
+    excerpt:
+      "Chi viene promosso per competenza spesso non lascia il ruolo di prima. Cosa dice la ricerca sui middle manager e perché vanno accompagnati.",
+    date: "13 dic 2026",
+    readTime: "6 min",
+    link: "/magazine/la-promozione-che-somma-i-ruoli",
+    author: "Rosario",
+    tags: ["cultura organizzativa", "leadership"],
+  },
+  {
+    category: "cultura organizzativa",
     title: "Non è una questione di età. L'AI, il ruolo e chi siamo al lavoro.",
     excerpt:
       "L'AI non divide le generazioni. Mette in discussione i ruoli, e con loro l'identità delle persone. Cosa rende visibile e da dove partire.",
