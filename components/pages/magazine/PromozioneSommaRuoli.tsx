@@ -32,7 +32,7 @@ Le raccomandazioni dell'articolo sono concrete: lavorare sui bias, offrire acces
 
 Carico alto e poco controllo, insieme, descrivono una posizione precisa: tradurre senza poter scegliere le parole. Il middle manager riceve una strategia che non ha scritto e deve renderla vera per persone che non l'hanno chiesta. Raccoglie le obiezioni che in alto non arrivano e le trattiene, perché non sa dove portarle o perché ha imparato che non serve.
 
-È il punto esatto in cui la cultura dichiarata diventa cultura vissuta. O si spezza. Ed è anche il punto dove si deposita il non detto: quello che il team pensa e non dice al capo, quello che il capo pensa e non dice ai vertici.
+È il punto esatto in cui la cultura dichiarata diventa cultura vissuta. O si spezza. Ed è anche il punto dove si deposita [il non detto](/magazine/il-costo-del-non-detto): quello che il team pensa e non dice al capo, quello che il capo pensa e non dice ai vertici.
 
 Il dato sulle emozioni positive, letto da qui, è il più importante. Quelle emozioni sono il motivo per cui si accetta il ruolo: l'entusiasmo dell'inizio, la voglia di fare la differenza. Ed è proprio l'energia che un manager userà per motivare e ingaggiare il suo team. Se il carico si somma invece di cambiare, è la prima cosa a essere soffocata.
 
@@ -50,9 +50,9 @@ Per questo i nuovi manager vanno accompagnati, non solo formati. Non per insegna
 
 ## Cosa significa sostenere chi sta in mezzo
 
-**Ascoltarli prima di formarli.** Il riflesso tipico è un percorso di leadership. Prima serve sapere cosa vedono: quali decisioni fanno fatica a sostenere, quali domande del team non sanno a chi girare. Sono anche i più esposti alla fatica, come racconta il report Gallup da cui siamo partiti in [Il burnout non si misura in ore](/magazine/burnout-non-si-misura-in-ore).
+**Ascoltarli prima di formarli.** Il riflesso tipico è un percorso di leadership. Prima serve sapere cosa vedono: quali decisioni fanno fatica a sostenere, quali domande del team non sanno a chi girare. Con [Lely](/casi-studio/lely), dove a guidare le persone erano manager tecnici senza esperienza HR, siamo partiti da lì: strumenti costruiti con loro, su comportamenti osservabili. I manager sono anche i più esposti alla fatica, come racconta il report Gallup da cui siamo partiti in [Il burnout non si misura in ore](/magazine/burnout-non-si-misura-in-ore).
 
-**Distinguere cosa decidono da cosa devono solo comunicare.** Il controllo non si restituisce con un'etichetta. Si restituisce dicendo con chiarezza dove il loro giudizio conta davvero, e rispettandolo.
+**Distinguere cosa decidono da cosa devono solo comunicare.** Il controllo non si restituisce con un'etichetta. Si restituisce dicendo con chiarezza dove il loro giudizio conta davvero, e rispettandolo. Perché [la responsabilità non si delega: si conquista](/magazine/la-responsabilita-non-si-delega), ma solo dove c'è spazio per prenderla.
 
 **Dare un canale verso l'alto che non sia una formalità.** Se le obiezioni si fermano a metà, i vertici decidono su un'organizzazione che non esiste.
 
@@ -62,9 +62,11 @@ Per questo i nuovi manager vanno accompagnati, non solo formati. Non per insegna
 
 ---
 
-## Prima della formazione, l'ascolto
+## Accompagnare, non solo formare
 
-Con [Lumen](/lumen) facciamo emergere quello che passa dal piano intermedio e non arriva in alto. Attraverso conversazioni, non questionari. È da lì che partiamo quando lavoriamo con chi [guida i team](/leadership).
+È per questo che lavoriamo con i manager in due modi. Con il [coaching individuale](/leadership), per chi assume un ruolo di guida e non vuole sommarlo a quello di prima: una sessione di allineamento, dieci incontri in circa dieci mesi, un bilancio finale. E con [Leading by Purpose](/leading-by-purpose), il percorso di team coaching per gruppi di manager, dal board ai capi intermedi.
+
+Quando serve capire prima cosa passa dal piano intermedio e non arriva in alto, partiamo da [Lumen](/lumen): conversazioni, non questionari.
 
 ---
 

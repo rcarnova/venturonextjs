@@ -59,7 +59,7 @@ Le due domande di Gallup si possono fare anche da noi, ma un questionario dice q
 - Il burnout è stabile da anni nonostante i programmi di benessere: togliere ore aiuta, ma non è la leva principale.
 - L'engagement pesa più di ogni altro fattore. Le persone coinvolte hanno il 67% di probabilità in meno di essere in burnout.
 - Le due domande più legate al burnout riguardano il talento usato bene e gli strumenti per lavorare, non il carico.
-- I manager sono i più esposti: se devono prevenire il burnout degli altri, servono tempo, strumenti e formazione anche per loro.
+- I manager sono i più esposti: se devono prevenire il burnout degli altri, servono tempo, strumenti e formazione anche per loro. Soprattutto quando la promozione [somma il ruolo nuovo a quello di prima](/magazine/la-promozione-che-somma-i-ruoli).
 - Un feedback significativo dimezza il rischio, e non costa niente.
 
 ## Domande per verificare

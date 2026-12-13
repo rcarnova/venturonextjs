@@ -76,6 +76,12 @@ export const DOORS: Door[] = [
         cta: "Scopri il percorso",
       },
       {
+        title: "Coaching individuale per manager",
+        text: "Per chi assume un ruolo di guida e non vuole sommarlo a quello di prima. Una sessione di allineamento, dieci incontri di coaching in circa dieci mesi e un bilancio finale.",
+        href: "/magazine/la-promozione-che-somma-i-ruoli",
+        cta: "Perché lo proponiamo",
+      },
+      {
         title: "Lumen, prima di intervenire",
         text: "Ascoltiamo come le persone vivono i loro team. Nelle organizzazioni grandi partiamo dai numeri, con Ingaze o con una survey su misura, per capire dove il clima si decide.",
         href: "/lumen",
@@ -93,6 +99,9 @@ export const DOORS: Door[] = [
         quote: "Il tema non è HR o non HR. È business and people together.",
         lead: "Detto da una CFO. L'engagement non è un progetto delle risorse umane: è il modo in cui l'azienda fa business.",
       },
+    ],
+    cases: [
+      { title: "Lely: strumenti per manager tecnici che guidano persone", href: "/casi-studio/lely" },
     ],
     tool: {
       eyebrow: "Strumento gratuito · EX Assessment",
