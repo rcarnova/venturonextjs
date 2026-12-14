@@ -29,6 +29,8 @@ type Episode = {
     chapters: ReadonlyArray<{ at: number; title: string; text: ReadonlyArray<string>; quote?: string }>;
     takeaways: ReadonlyArray<string>;
     related?: { href: string; title: string };
+    /** Secondi di inizio dei capitoli da mettere in evidenza in cima alla pagina */
+    moments?: ReadonlyArray<number>;
   };
   highlights?: ReadonlyArray<{
     videoId: string;
@@ -213,6 +215,60 @@ const VenturoConversationEpisode = ({ episode }: { episode: Episode }) => {
             </div>
           </div>
         </section>
+
+        {/* I momenti da non perdere: capitoli scelti a mano, ognuno con il suo punto di ascolto */}
+        {(() => {
+          const summary = episode.summary;
+          const moments = summary?.moments
+            ? summary.moments
+                .map((at) => summary.chapters.find((c) => c.at === at))
+                .filter((c): c is NonNullable<typeof c> => c !== undefined)
+            : [];
+          if (moments.length === 0) return null;
+          return (
+            <section style={{ borderTop: `1px solid ${INK}` }}>
+              <div className="container-wide py-16 md:py-24">
+                <h2 className="font-mono text-eyebrow mb-3" style={{ color: ACCENT_ON_LIGHT }}>
+                  I MOMENTI
+                </h2>
+                <p className="mb-10 max-w-[620px]" style={{ color: MUTED, fontSize: 16, lineHeight: 1.6 }}>
+                  Da dove partire, se non hai l&apos;ora intera.
+                </p>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16">
+                  {moments.map((c) => (
+                    <div key={c.at} className="pt-6" style={{ borderTop: `3px solid ${ACCENT}` }}>
+                      {episode.audio ? (
+                        <ListenFrom at={c.at} />
+                      ) : episode.videoId ? (
+                        <a
+                          href={`https://www.youtube.com/watch?v=${episode.videoId}&t=${c.at}s`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-mono text-eyebrow underline underline-offset-4 transition-colors hover:text-black"
+                          style={{ color: MUTED }}
+                          aria-label={`Guarda da ${clock(c.at)} su YouTube (si apre in una nuova scheda)`}
+                        >
+                          DAL MINUTO {clock(c.at)} ↗
+                        </a>
+                      ) : null}
+                      <h3
+                        className="font-bold mt-3 mb-4"
+                        style={{ color: INK, fontSize: "clamp(22px, 2.6vw, 28px)", lineHeight: 1.2, letterSpacing: "-0.01em" }}
+                      >
+                        {c.title}
+                      </h3>
+                      {c.text.map((p) => (
+                        <p key={p} className="mb-4" style={{ color: TEXT, fontSize: 17, lineHeight: 1.65 }}>
+                          {p}
+                        </p>
+                      ))}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </section>
+          );
+        })()}
 
         {/* La conversazione per chi legge: sintesi dalla trascrizione, a capitoli */}
         {episode.summary && (

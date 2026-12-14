@@ -314,6 +314,11 @@ export const PAST_EPISODES = [
         "Autonomia dei team e misurazione tradizionale non stanno insieme facilmente. Anche chi è più avanti lo considera un problema aperto.",
       ],
       related: { href: "/magazine/l-engagement-non-si-estrae", title: "L'engagement non si estrae. Si costruisce la cornice." },
+      /**
+       * I passaggi da non perdere, in cima alla pagina: secondi di inizio di
+       * capitoli che esistono qui sopra. Titolo e testo si prendono da li.
+       */
+      moments: [625, 2635],
     },
 
     image: {
