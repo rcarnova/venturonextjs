@@ -10,7 +10,7 @@ const LaCulturaNonEMaiSbagliata = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="La cultura non è mai sbagliata. È solo cultura."
+        title="La cultura è quello che fanno tutti."
         description="Ho visto molte aziende arrendersi sulla cultura, prima ancora che sul business."
         canonical="https://venturoconsulting.it/magazine/la-cultura-non-e-mai-sbagliata"
         alternateUrls={{
@@ -42,7 +42,7 @@ const LaCulturaNonEMaiSbagliata = () => {
                 lineHeight: 1.15,
               }}
             >
-              La cultura non è mai sbagliata. È solo cultura.
+              La cultura è quello che fanno tutti.
             </h1>
 
             {/* Author & Tags */}
@@ -122,7 +122,7 @@ const LaCulturaNonEMaiSbagliata = () => {
               </p>
 
               <p className="font-semibold">
-                E la cultura non è mai sbagliata. È solo cultura.
+                E a quel punto nessuno la chiama più sbagliata.
               </p>
 
               <p>

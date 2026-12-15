@@ -251,7 +251,7 @@ const articles = [
   },
   {
     category: "cultura organizzativa",
-    title: "La cultura non è mai sbagliata. È solo cultura.",
+    title: "La cultura è quello che fanno tutti.",
     excerpt:
       "Ho visto molte aziende arrendersi sulla cultura, prima ancora che sul business.",
     date: "15 mar 2026",

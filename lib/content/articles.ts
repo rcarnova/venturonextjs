@@ -103,7 +103,7 @@ export const ARTICLES: Record<string, ArticleMeta> = {
     author: "rosario",
   },
   "la-cultura-non-e-mai-sbagliata": {
-    title: "La cultura non è mai sbagliata. È solo cultura.",
+    title: "La cultura è quello che fanno tutti.",
     description: "Ho visto molte aziende arrendersi sulla cultura, prima ancora che sul business.",
     enSlug: "culture-is-never-wrong",
     datePublished: "2026-03-15",
