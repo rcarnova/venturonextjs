@@ -75,7 +75,7 @@ const faqs = [
   },
   {
     q: "Quanto dura?",
-    a: "Due mezze giornate di circa quattro ore, in presenza, a una settimana di distanza. Prima ci sono le conversazioni di ascolto con chi lo promuove e con 4-5 persone del gruppo, più tre domande narrative per tutti i partecipanti. Tra le due sessioni ognuno osserva il proprio lavoro con una traccia semplice. Entro due settimane dalla fine restituiamo quello che è emerso in un incontro dal vivo.",
+    a: "Due mezze giornate di circa quattro ore, in presenza, a una settimana di distanza. Prima ci sono le conversazioni di ascolto con chi lo promuove e con 4-5 persone del gruppo, più tre domande narrative per tutti i partecipanti. Tra le due sessioni ognuno osserva il proprio lavoro con una traccia semplice. Entro due settimane dalla fine restituiamo quello che è emerso in un incontro dal vivo. Dopo un mese torniamo a sentire 3-4 persone del gruppo, per capire cosa si è mosso.",
   },
   {
     q: "È un corso sull'uso dell'AI?",
@@ -311,7 +311,9 @@ const ChiSiamoConAIPage = () => {
               </p>
               <p style={{ fontSize: 15, lineHeight: 1.7, color: "rgba(255,255,255,0.6)", margin: 0 }}>
                 Entro due settimane dall&apos;ultima sessione restituiamo quello che è emerso in un
-                incontro dal vivo, con il gruppo e con chi ha promosso il workshop.
+                incontro dal vivo, con il gruppo e con chi ha promosso il workshop. Dopo un mese
+                torniamo ad ascoltare 3-4 persone del gruppo: cosa si è mosso, cosa si è fermato,
+                cosa serve adesso.
               </p>
             </div>
             <div>
