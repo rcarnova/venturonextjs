@@ -10,7 +10,7 @@ Ci è capitato in un'azienda che stava per nominare un nuovo manager alla guida 
 
 La paura principale non era diventare capo. Era non riuscire a lasciare il ruolo di prima, e ritrovarsi con due carichi sommati.
 
-Succede molto più spesso di quanto si pensi. E non è un limite della persona: è un comportamento di sistema. Colleghi, responsabili, interlocutori interni ed esterni continuano a cercarla come prima, perché è lei che sa. Le responsabilità crescono per accumulo, non per sostituzione. Nessuno lo decide e nessuno lo dice, e il rischio è bruciare proprio il talento che si voleva valorizzare.
+Succede molto più spesso di quanto si pensi. E dipende dal sistema più che dalla persona. Colleghi, responsabili, interlocutori interni ed esterni continuano a cercarla come prima, perché è lei che sa. Le responsabilità crescono per accumulo, non per sostituzione. Nessuno lo decide e nessuno lo dice, e il rischio è bruciare proprio il talento che si voleva valorizzare.
 
 Non è un'impressione nostra. Un articolo di Patricia Grabarek e Katina Sawyer su Psychology Today, uscito a dicembre, mette in fila cosa succede a chi lavora nel piano di mezzo dell'organizzazione: responsabili, capi area, direttori che hanno qualcuno sopra e qualcuno sotto.
 
@@ -34,7 +34,7 @@ Carico alto e poco controllo, insieme, descrivono una posizione precisa: tradurr
 
 È il punto esatto in cui la cultura dichiarata diventa cultura vissuta. O si spezza. Ed è anche il punto dove si deposita [il non detto](/magazine/il-costo-del-non-detto): quello che il team pensa e non dice al capo, quello che il capo pensa e non dice ai vertici.
 
-Il dato sulle emozioni positive, letto da qui, è il più importante. Quelle emozioni sono il motivo per cui si accetta il ruolo: l'entusiasmo dell'inizio, la voglia di fare la differenza. Ed è proprio l'energia che un manager userà per motivare e ingaggiare il suo team. Se il carico si somma invece di cambiare, è la prima cosa a essere soffocata.
+Il dato sulle emozioni positive, letto da qui, è il più importante. Quelle emozioni sono il motivo per cui si accetta il ruolo: l'entusiasmo dell'inizio, la voglia di fare la differenza. È la stessa energia che un manager userà per motivare e ingaggiare il suo team. Se il carico si somma invece di cambiare, è la prima cosa a essere soffocata.
 
 ---
 
@@ -44,7 +44,7 @@ Flessibilità e supporto alla cura agiscono sul carico. Sono necessari, soprattu
 
 Ma il benefit lascia intatta la posizione. Non cambia il fatto che chi sta in mezzo deve sostenere decisioni su cui non ha avuto voce, né il fatto che nessuno gli chiede cosa vede dal suo piano. Si può alleggerire un ruolo senza mai ascoltarlo. E un ruolo che non viene ascoltato smette, prima o poi, di tradurre: comunica e basta.
 
-Per questo i nuovi manager vanno accompagnati, non solo formati. Non per insegnare loro a fare i capi, ma per aiutarli a lasciare il ruolo di prima e a proteggere l'energia con cui sono arrivati. Quella energia non è un loro patrimonio privato: è quella che passerà al team.
+Per questo i nuovi manager vanno accompagnati, oltre che formati: per aiutarli a lasciare il ruolo di prima e a proteggere l'energia con cui sono arrivati. Quell'energia passerà al team.
 
 ---
 
@@ -72,7 +72,7 @@ Quando serve capire prima cosa passa dal piano intermedio e non arriva in alto, 
 
 ## In sintesi, per chi deve decidere
 
-- Chi viene promosso per competenza spesso somma il ruolo nuovo al vecchio. Non è un limite della persona: è il sistema intorno che continua a cercarla come prima.
+- Chi viene promosso per competenza spesso somma il ruolo nuovo al vecchio. Dipende dal sistema intorno, che continua a cercarla come prima.
 - La ricerca conferma: nel piano intermedio più carico, meno controllo, più problemi di salute. Per le donne il divario è più marcato.
 - Le emozioni positive del ruolo sono l'energia che motiva il team. Il carico sommato è la prima cosa che la spegne.
 - Flessibilità e benefit agiscono sul carico. Accompagnare la transizione agisce sulla posizione.

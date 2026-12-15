@@ -8,7 +8,7 @@ const copy = {
   it: {
     label: "Il nostro metodo",
     title: "Il metodo Venturo",
-    intro: "Questi libri non sono citazioni di circostanza — sono i fondamenti del nostro modo di lavorare. E il nostro approccio distintivo nasce esattamente dall'aver messo insieme mondi che raramente dialogano.",
+    intro: "Questi libri sono i fondamenti del nostro modo di lavorare. E il nostro approccio distintivo nasce esattamente dall'aver messo insieme mondi che raramente dialogano.",
     pillars: [
       { bold: "Brand strategy", rest: " (Aaker, Neumeier, Olins) ci ha insegnato che le promesse vanno mantenute dall'interno, non dichiarate dall'esterno." },
       { bold: "Organizational culture", rest: " (Schein, Laloux, Lencioni, Kotter) ci ha mostrato come funzionano davvero le organizzazioni — a tre livelli, con assunzioni invisibili che guidano tutto." },

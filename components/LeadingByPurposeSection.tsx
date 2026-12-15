@@ -175,7 +175,7 @@ const LeadingByPurposeSection = () => {
               margin: 0,
             }}
           >
-            Il perché di un'organizzazione non è un poster. È l'unica leva reale
+            Il perché di un'organizzazione, quando è vero, è l'unica leva reale
             per ispirare le persone a crescere e a dare il meglio, anche quando
             nessuno sta guardando.
           </p>

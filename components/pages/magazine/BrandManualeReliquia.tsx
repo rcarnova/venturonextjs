@@ -22,7 +22,7 @@ Esiste un pattern che vediamo ripetersi: le organizzazioni costruiscono sistemi 
 
 La svolta più importante che abbiamo osservato nelle organizzazioni che funzionano davvero non riguarda font o colori. Riguarda la risposta a una domanda molto più profonda: *chi siamo quando nessuno ci guarda?*
 
-I brand che sopravvivono al caos dei touchpoint multipli non sono quelli con il manuale più bello. Sono quelli dove le persone che lavorano dentro capiscono il perché di ogni scelta comunicativa, non solo il cosa. Sanno quando deviare dalla regola perché conoscono lo spirito. Questa è cultura organizzativa applicata al brand: non un insieme di regole, ma un sistema di valori condivisi che genera comportamenti coerenti anche in assenza di istruzioni.
+I brand che sopravvivono al caos dei touchpoint multipli raramente hanno il manuale più bello. Hanno persone, dentro, che capiscono il perché di ogni scelta comunicativa, non solo il cosa. Sanno quando deviare dalla regola perché conoscono lo spirito. Questa è cultura organizzativa applicata al brand: un sistema di valori condivisi che genera comportamenti coerenti anche in assenza di istruzioni.
 
 Quando un community manager sa rispondere a una crisi sui social in modo riconoscibile senza aspettare l'approvazione del marketing, quella è identità interiorizzata. Quando un commerciale non legge dal template ma sa comunque come posizionarsi con un cliente, quella è identità viva.
 
@@ -31,7 +31,7 @@ Quando un community manager sa rispondere a una crisi sui social in modo riconos
 - I sistemi di brand rigidi erano strumenti intelligenti per un mondo a bassa frequenza di cambiamento. Quel mondo non esiste più.
 - La coerenza non si garantisce con regole sempre più dettagliate, ma con una comprensione condivisa del perché.
 - Le organizzazioni più solide trattano l'identità come cultura, non come stile: qualcosa che si respira, non che si consulta.
-- Il vero rischio oggi non è l'incoerenza visiva: è la disconnessione tra chi crea le regole e chi le deve incarnare ogni giorno.
+- Oggi il rischio più serio, più dell'incoerenza visiva, è la disconnessione tra chi crea le regole e chi le deve incarnare ogni giorno.
 - Un brand system moderno è vivo: ha principi stabili e forme flessibili, non il contrario.
 
 ## Cosa fare
@@ -52,7 +52,7 @@ const BrandManualeReliquia = () => {
     <>
       <SEO
         title="Il manuale di brand è una reliquia. L'identità è cultura."
-        description="I brand che funzionano oggi non hanno il manuale più bello: hanno persone che capiscono il perché di ogni scelta. L'identità non è stile, è cultura organizzativa."
+        description="I brand che funzionano oggi non hanno il manuale più bello: hanno persone che capiscono il perché di ogni scelta. L'identità nasce dalla cultura organizzativa, prima che dallo stile."
         canonical="https://venturoconsulting.it/magazine/brand-manuale-reliquia"
         alternateUrls={{
           it: "https://venturoconsulting.it/magazine/brand-manuale-reliquia",

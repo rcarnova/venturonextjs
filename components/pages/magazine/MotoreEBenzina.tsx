@@ -13,13 +13,13 @@ Il pattern che vediamo ripetersi è questo: un'azienda funziona, cresce, assume.
 
 Stipendi competitivi, benefit, flessibilità, welfare aziendale: tutto questo è necessario. Ma garantisce solo che il motore parta. Che si muova al minimo sindacale. Non garantisce che le persone spingano quando la strada si impenna, che restino quando arriva un'offerta migliore, che portino idee invece di aspettare istruzioni. Il carburante di base compra presenza. Non appartenenza.
 
-L'inganno si svela alla prima salita: un anno storto, un competitor aggressivo, un'acquisizione mal gestita, una crisi reputazionale. È lì che la cultura smette di essere un concetto astratto e diventa l'unica variabile che conta. Perché alla salita, il minimo non basta. E ci si trova a chiedersi dove siano finite le persone che "fino a ieri andavano benissimo".
+L'inganno si svela alla prima salita: un anno storto, un competitor aggressivo, un'acquisizione mal gestita, una crisi reputazionale. In quel momento la cultura smette di essere un concetto astratto e diventa l'unica variabile che conta. Perché alla salita, il minimo non basta. E ci si trova a chiedersi dove siano finite le persone che "fino a ieri andavano benissimo".
 
 ## Una storia, per non restare nell'astratto
 
 Qualche mese fa siamo entrati in un'azienda manifatturiera del Nord-Est, seconda generazione, ottanta dipendenti. Crescita costante per dieci anni. L'anno prima aveva vissuto il cambio generazionale ai vertici (il fondatore aveva passato le redini al figlio) e stava attraversando la prima contrazione di fatturato della sua storia. Il nuovo CEO ci ha chiamati convinto di avere un problema di processi. "Le persone non si coordinano," ci ha detto. "Dobbiamo strutturare meglio."
 
-Abbiamo cominciato, come facciamo sempre, dalle conversazioni. Non dai questionari. Dalle storie. Quello che è emerso non riguardava la struttura: riguardava un'identità che si stava perdendo. Il fondatore aveva costruito un'azienda su un patto implicito, lavoro duro, fedeltà reciproca, orgoglio artigianale. Il figlio, giustamente, voleva modernizzare. Ma nel farlo aveva rotto quel patto senza sostituirlo con nulla. Le persone non erano disorientate dai nuovi processi. Erano disorientate perché non sapevano più chi fossero, come azienda.
+Abbiamo cominciato, come facciamo sempre, dalle conversazioni e dalle storie, prima che dai questionari. Più che la struttura, è emersa un'identità che si stava perdendo. Il fondatore aveva costruito un'azienda su un patto implicito, lavoro duro, fedeltà reciproca, orgoglio artigianale. Il figlio, giustamente, voleva modernizzare. Ma nel farlo aveva rotto quel patto senza sostituirlo con nulla. A disorientare le persone erano meno i nuovi processi e più il non sapere chi fossero, come azienda.
 
 Quella scoperta ha cambiato completamente il lavoro da fare. Non si trattava di ridisegnare i flussi. Si trattava di rendere visibile quello che c'era ancora, di decidere consapevolmente cosa tenere, cosa trasformare, cosa lasciare andare. La cultura era nel serbatoio. Andava solo illuminata.
 
@@ -40,7 +40,7 @@ Quella scoperta ha cambiato completamente il lavoro da fare. Non si trattava di 
 
 ---
 
-Il motore lo si può comprare, aggiornare, sostituire. La benzina è già lì, accumulata negli anni, nei comportamenti, nelle conversazioni che contano. Il problema non è trovarla. È smettere di fare finta di non aver bisogno di leggerla.`;
+Il motore lo si può comprare, aggiornare, sostituire. La benzina è già lì, accumulata negli anni, nei comportamenti, nelle conversazioni che contano. Trovarla è facile. Difficile è smettere di fare finta di non aver bisogno di leggerla.`;
 
 const MotoreEBenzina = () => {
   return (

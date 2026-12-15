@@ -17,10 +17,10 @@ const ResultCallout = () => {
             </div>
             <div className="text-center md:text-left">
                <h3 className="text-subtitle text-white mb-4">
-                 Il risultato? Non slide. Strumenti.
+                 Alla fine del progetto restano strumenti.
               </h3>
               <p className="text-body text-white/90">
-                I nostri progetti non finiscono con slide di sintesi. Produciamo strumenti che restano in azienda e vengono usati: playbook operativi, canvas decisionali, toolkit per manager. Non vi lasciamo con insight, vi lasciamo con ciò che serve per agire.
+                I nostri progetti non finiscono con slide di sintesi. Produciamo strumenti che restano in azienda e vengono usati: playbook operativi, canvas decisionali, toolkit per manager. Oltre agli insight, vi lasciamo ciò che serve per agire.
               </p>
             </div>
           </div>

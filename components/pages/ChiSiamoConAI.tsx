@@ -250,7 +250,7 @@ const ChiSiamoConAIPage = () => {
             <p style={{ fontSize: 14, lineHeight: 1.75, color: "#555", margin: "28px 0 0" }}>
               Il ragionamento completo è nell&apos;articolo{" "}
               <Link href="/magazine/ai-generazioni-identita" style={{ color: INK, textDecoration: "underline", textUnderlineOffset: 4 }}>
-                Non è una questione di età. L&apos;AI, il ruolo e chi siamo al lavoro
+                L&apos;età c&apos;entra poco. L&apos;AI, il ruolo e chi siamo al lavoro
               </Link>
               . Sullo stesso tema anche{" "}
               <Link href="/magazine/competenze-ai-cultura" style={{ color: INK, textDecoration: "underline", textUnderlineOffset: 4 }}>

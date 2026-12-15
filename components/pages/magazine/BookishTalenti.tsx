@@ -2,9 +2,9 @@ import { SEO } from "@/components/SEO";
 
 import ArticleLayout from "@/components/ArticleLayout";
 
-const content = `C'è un momento preciso in cui una tendenza culturale smette di essere un'eccezione e diventa un segnale. Negli ultimi due anni, i profili social più seguiti tra i Millennial e la Gen Z non appartengono a chi mostra vacanze o outfit, ma a chi legge. I "bookish influencer" — persone comuni che condividono appunti di lettura, scaffali pieni, conversazioni lente sui libri — accumulano milioni di follower su TikTok e Instagram. Vogue li ha definiti il volto di una nuova estetica: meno internet, più intelletto.
+const content = `C'è un momento preciso in cui una tendenza culturale smette di essere un'eccezione e diventa un segnale. Negli ultimi due anni, i profili social più seguiti tra i Millennial e la Gen Z appartengono sempre più a chi legge, e meno a chi mostra vacanze o outfit. I "bookish influencer" (persone comuni che condividono appunti di lettura, scaffali pieni, conversazioni lente sui libri) accumulano milioni di follower su TikTok e Instagram. Vogue li ha definiti il volto di una nuova estetica: meno internet, più intelletto.
 
-Non è nostalgia. È una risposta fisiologica a un sovraccarico. Le persone cercano profondità perché ne hanno fame. Cercano contesti in cui pensare, non solo reagire. Cercano identità costruite su ciò che si conosce, non solo su ciò che si mostra. Questo non riguarda solo il consumo culturale individuale: riguarda esattamente il modo in cui le persone scelgono dove lavorare, per chi lavorare e perché restare.
+Somiglia a nostalgia, ma è una risposta fisiologica a un sovraccarico. Le persone cercano profondità perché ne hanno fame: contesti in cui pensare oltre che reagire, identità costruite su ciò che si conosce oltre che su ciò che si mostra. E questo riguarda anche il modo in cui scelgono dove lavorare, per chi lavorare e perché restare.
 
 Il segnale che le organizzazioni stanno perdendo è questo: i talenti più interessanti oggi non cercano solo benefit o flessibilità. Cercano ambienti in cui la complessità è benvenuta. Ambienti in cui si pensa davvero.
 
@@ -20,7 +20,7 @@ Il paradosso è che molte di queste aziende hanno una cultura reale — ricca, c
 
 Qualche mese fa abbiamo lavorato con un'azienda manifatturiera del Nord-Est. Sessant'anni di storia, terza generazione alla guida, export in quaranta paesi. Quando abbiamo chiesto al team HR come raccontavano la cultura dell'azienda ai candidati, ci hanno mostrato una brochure. Bella grafica, frasi rassicuranti, nessuna voce vera.
 
-Abbiamo fatto una cosa semplice: abbiamo chiesto a venti persone — dall'operaio con trent'anni di anzianità al neolaureato entrato sei mesi prima — di raccontarci un momento in cui avevano capito davvero dove lavoravano. Non i valori. Un momento. Una scena. Quello che è emerso era potente, specifico, irripetibile: storie di decisioni prese controcorrente, di errori ammessi pubblicamente dal fondatore, di rituali informali che nessuno aveva mai scritto da nessuna parte.
+Abbiamo fatto una cosa semplice: abbiamo chiesto a venti persone, dall'operaio con trent'anni di anzianità al neolaureato entrato sei mesi prima, di raccontarci un momento in cui avevano capito davvero dove lavoravano. Volevamo una scena precisa, non l'elenco dei valori. Quello che è emerso era potente, specifico, irripetibile: storie di decisioni prese controcorrente, di errori ammessi pubblicamente dal fondatore, di rituali informali che nessuno aveva mai scritto da nessuna parte.
 
 Quella non era una brochure. Era un'identità. E quando l'abbiamo restituita all'organizzazione — in forma di linguaggio, di domande, di narrazioni da usare nei processi di selezione e nei momenti interni — qualcosa si è spostato. Le persone si sono riconosciute. E chi era fuori ha capito se voleva davvero entrare.
 

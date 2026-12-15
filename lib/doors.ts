@@ -56,7 +56,7 @@ export const DOORS: Door[] = [
     menuLabel: "Leadership e manager",
     homeLabel: "Se guidate persone",
     homeText:
-      "Il clima di un team lo fa chi lo guida. Lavoriamo con i manager, a ogni livello, perché è lì che l'engagement si decide.",
+      "Il clima di un team lo fa chi lo guida. Lavoriamo con i manager, a ogni livello, perché l'engagement si decide nel rapporto con loro.",
     eyebrow: "Leadership ed engagement dei team",
     serviceName: "Percorsi di leadership ed engagement dei dipendenti",
     title: "Il clima di un team lo fa chi lo guida.",
@@ -92,12 +92,12 @@ export const DOORS: Door[] = [
       {
         videoId: "sf6iapyW5ww",
         quote: "Io non vedo i tuoi valori, ma vedo i tuoi comportamenti. E quando il comportamento non è coerente con il valore, c'è una distonia.",
-        lead: "Per chi guida un team, i valori si giocano nei comportamenti di ogni giorno. È lì che le persone decidono se crederci.",
+        lead: "Per chi guida un team, i valori si giocano nei comportamenti di ogni giorno. Da quei comportamenti le persone decidono se crederci.",
       },
       {
         videoId: "Q8vjrjqGZkY",
         quote: "Il tema non è HR o non HR. È business and people together.",
-        lead: "Detto da una CFO. L'engagement non è un progetto delle risorse umane: è il modo in cui l'azienda fa business.",
+        lead: "Detto da una CFO. L'engagement è il modo in cui l'azienda fa business, e riguarda tutti, non solo le risorse umane.",
       },
     ],
     cases: [
@@ -112,14 +112,14 @@ export const DOORS: Door[] = [
     },
     readings: [
       { slug: "la-promozione-che-somma-i-ruoli", title: "La promozione che somma i ruoli." },
-      { slug: "ai-generazioni-identita", title: "Non è una questione di età. L'AI, il ruolo e chi siamo al lavoro." },
+      { slug: "ai-generazioni-identita", title: "L'età c'entra poco. L'AI, il ruolo e chi siamo al lavoro." },
       { slug: "burnout-non-si-misura-in-ore", title: "Il burnout non si misura in ore." },
       { slug: "essere-visti", title: "Le persone vogliono essere viste." },
       { slug: "l-engagement-non-si-estrae", title: "L'engagement non si estrae. Si costruisce la cornice." },
       { slug: "i-valori-non-si-vedono", title: "I valori non si vedono. I comportamenti sì." },
       { slug: "il-costo-del-non-detto", title: "Il costo del non detto. Perché il 70% dei dipendenti non c'è davvero." },
       { slug: "la-responsabilita-non-si-delega", title: "La responsabilità non si delega. Si conquista." },
-      { slug: "i-valori-non-sono-poster", title: "I valori non sono poster. Sono promesse." },
+      { slug: "i-valori-non-sono-poster", title: "I valori sono promesse." },
     ],
     seoTitle: "Leadership ed engagement dei team: percorsi per manager",
     seoDescription:
@@ -145,7 +145,7 @@ export const DOORS: Door[] = [
     offers: [
       {
         title: "Lumen, per sapere cosa raccontare",
-        text: "Ascoltiamo come le persone raccontano l'organizzazione, con le loro parole e le loro metafore. È da lì che nasce cosa dire, e come dirlo.",
+        text: "Ascoltiamo come le persone raccontano l'organizzazione, con le loro parole e le loro metafore. Da lì nasce cosa dire, e come dirlo.",
         href: "/lumen",
         cta: "Come funziona Lumen",
       },
@@ -171,7 +171,7 @@ export const DOORS: Door[] = [
       },
     ],
     readings: [
-      { slug: "linguaggio-opaco-e-competenza", title: "Le buzzword non sono un problema stilistico. Sono un problema cognitivo." },
+      { slug: "linguaggio-opaco-e-competenza", title: "Le buzzword sono un problema cognitivo." },
       { slug: "identita-dichiarata-vissuta", title: "L'identità dichiarata e l'identità vissuta: il cortocircuito silenzioso." },
       { slug: "brand-manuale-reliquia", title: "Il manuale di brand è una reliquia. L'identità è cultura." },
     ],

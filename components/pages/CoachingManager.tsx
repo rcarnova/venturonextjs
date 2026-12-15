@@ -98,7 +98,7 @@ const CoachingManagerPage = () => {
             <span style={EYEBROW("#888")}>Il passaggio</span>
             <h2 style={H2}>La competenza non basta.</h2>
             <p style={P}>
-              La maggior parte dei manager cresce dentro l&apos;organizzazione. Viene scelta perché è brava nel suo lavoro. Ma il passaggio a manager non è una questione tecnica: è riconoscersi nel ruolo, prima ancora di essere riconosciuti dagli altri.
+              La maggior parte dei manager cresce dentro l&apos;organizzazione. Viene scelta perché è brava nel suo lavoro. Ma per diventare manager la competenza tecnica serve poco: bisogna riconoscersi nel ruolo, prima ancora di essere riconosciuti dagli altri.
             </p>
             <p style={{ ...P, marginBottom: 32 }}>Succede su tre fronti, insieme.</p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4" style={{ marginBottom: 32 }}>
@@ -172,7 +172,7 @@ const CoachingManagerPage = () => {
               Il responsabile diretto è l&apos;ossatura
             </span>
             <p style={{ ...SERIF_ITALIC, fontSize: "clamp(18px, 2vw, 24px)", lineHeight: 1.65, color: "rgba(255,255,255,0.88)", margin: 0 }}>
-              Patto e result check coinvolgono chi sta sopra il manager. Non è un adempimento: è il modo per far crescere anche la cultura manageriale intorno alla persona, non solo la persona. Un manager non cambia da solo se il sistema che lo circonda resta uguale.
+              Patto e result check coinvolgono chi sta sopra il manager. Servono a far crescere anche la cultura manageriale intorno alla persona, oltre alla persona stessa. Un manager non cambia da solo se il sistema che lo circonda resta uguale.
             </p>
           </div>
         </section>

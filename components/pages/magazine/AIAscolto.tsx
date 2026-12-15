@@ -6,9 +6,9 @@ const content = `Negli ultimi anni gli strumenti per ascoltare le organizzazioni
 
 È una buona notizia. Più dati, più velocità, più consapevolezza.
 
-**Il punto è cosa ci facciamo dopo.**
+**Resta da capire cosa ci facciamo dopo.**
 
-## Il problema non è la tecnologia. È il comportamento.
+## Il problema sta nel comportamento
 
 Avere dati migliori non cambia automaticamente il modo in cui un'organizzazione reagisce a quello che sente. E qui c'è un pattern che si ripete da anni, indipendentemente dagli strumenti usati.
 
@@ -24,7 +24,7 @@ La risposta più frequente? Aspettare che passasse.
 
 Nel breve funziona. Nel medio periodo lascia tracce: i più capaci trovano alternative e se ne vanno, chi resta porta dentro una frustrazione che si trasforma lentamente in disinteresse. E dopo qualche anno ci si chiede perché l'engagement è basso.
 
-## Il punto in cui cambia tutto
+## Cosa propongo di solito
 
 In quei contesti ho quasi sempre proposto la stessa cosa:
 
@@ -69,9 +69,9 @@ Prima di investire in nuovi sistemi di ascolto, vale la pena fermarsi su alcune 
 
 > Se i dati che raccogli non cambiano nulla, non stai ascoltando. Stai solo misurando.
 
-Se ti accorgi che nella tua organizzazione l'ascolto si ferma ai report, è lì che vale la pena iniziare a lavorare.
+Se ti accorgi che nella tua organizzazione l'ascolto si ferma ai report, da lì vale la pena iniziare a lavorare.
 
-Sullo stesso tema: [non è una questione di età. L'AI, il ruolo e chi siamo al lavoro](/magazine/ai-generazioni-identita).
+Sullo stesso tema: [l'età c'entra poco. L'AI, il ruolo e chi siamo al lavoro](/magazine/ai-generazioni-identita).
 
 E se l'AI è proprio il cambiamento di cui la vostra organizzazione fatica a parlare, il workshop [Chi siamo con l'AI](/chi-siamo-con-l-ai) parte da una conversazione, non da un report.`;
 

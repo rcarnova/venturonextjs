@@ -10,8 +10,8 @@ const LaCulturaNonEMaiSbagliata = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="La cultura non è mai sbagliata. È solo cultura."
-        description="Ho visto molte aziende arrendersi. Non parlo di business. Parlo di cultura."
+        title="La cultura è quello che fanno tutti."
+        description="Ho visto molte aziende arrendersi sulla cultura, prima ancora che sul business."
         canonical="https://venturoconsulting.it/magazine/la-cultura-non-e-mai-sbagliata"
         alternateUrls={{
           it: "https://venturoconsulting.it/magazine/la-cultura-non-e-mai-sbagliata",
@@ -42,7 +42,7 @@ const LaCulturaNonEMaiSbagliata = () => {
                 lineHeight: 1.15,
               }}
             >
-              La cultura non è mai sbagliata. È solo cultura.
+              La cultura è quello che fanno tutti.
             </h1>
 
             {/* Author & Tags */}
@@ -90,7 +90,7 @@ const LaCulturaNonEMaiSbagliata = () => {
             >
               <p>Ho visto molte aziende arrendersi.</p>
 
-              <p>Non parlo di business. Parlo di cultura.</p>
+              <p>Parlo di cultura, prima ancora che di business.</p>
 
               <p>
                 Aziende in cui si accettano cose oggettivamente sbagliate. Situazioni
@@ -122,18 +122,18 @@ const LaCulturaNonEMaiSbagliata = () => {
               </p>
 
               <p className="font-semibold">
-                E la cultura non è mai sbagliata. È solo cultura.
+                E a quel punto nessuno la chiama più sbagliata.
               </p>
 
               <p>
-                Il problema non è che le persone siano passive o cieche. Il problema è
-                che i sistemi sociali funzionano così: tra il bene e il male vince
-                quello che fanno tutti. Non per cattiveria — per gravità. È la forza più
+                Le persone non sono passive né cieche. I sistemi sociali
+                funzionano così: tra il bene e il male vince quello che fanno
+                tutti. Per gravità, senza cattiveria. È la forza più
                 potente nelle organizzazioni, e la meno presidiata.
               </p>
 
               <p>
-                Allora la domanda non è come convincere le persone a cambiare. È come
+                Allora la domanda utile è come
                 creare le condizioni perché qualcuno possa dire quello che tutti pensano,
                 senza dover essere un eroe per farlo.
               </p>

@@ -19,7 +19,7 @@ const articles = [
   },
   {
     category: "cultura organizzativa",
-    title: "Non è una questione di età. L'AI, il ruolo e chi siamo al lavoro.",
+    title: "L'età c'entra poco. L'AI, il ruolo e chi siamo al lavoro.",
     excerpt:
       "L'AI non divide le generazioni. Mette in discussione i ruoli, e con loro l'identità delle persone. Cosa rende visibile e da dove partire.",
     date: "3 dic 2026",
@@ -130,7 +130,7 @@ const articles = [
   },
   {
     category: "cultura organizzativa",
-    title: "Le buzzword non sono un problema stilistico. Sono un problema cognitivo.",
+    title: "Le buzzword sono un problema cognitivo.",
     excerpt:
       "Una ricerca di Cornell conferma ciò che chi lavora nelle organizzazioni sente da anni: chi usa linguaggio aziendale opaco tende ad essere meno competente. Il problema non è stilistico.",
     date: "14 mag 2026",
@@ -143,7 +143,7 @@ const articles = [
     category: "cultura organizzativa",
     title: "L'identità dichiarata e l'identità vissuta: il cortocircuito silenzioso.",
     excerpt:
-      "Il 72% dei dipendenti non capisce la strategia della propria azienda. Non è un problema di comunicazione: è la distanza tra ciò che un'organizzazione dichiara di essere e ciò che le persone vivono ogni giorno.",
+      "Il 72% dei dipendenti non capisce la strategia della propria azienda. Dietro c'è la distanza tra ciò che un'organizzazione dichiara di essere e ciò che le persone vivono ogni giorno.",
     date: "27 apr 2026",
     readTime: "6 min",
     link: "/magazine/identita-dichiarata-vissuta",
@@ -163,7 +163,7 @@ const articles = [
   },
   {
     category: "cultura organizzativa",
-    title: "Il remote working non è un problema ambientale. È uno specchio.",
+    title: "Il remote working è uno specchio.",
     excerpt:
       "La Banca d'Italia misura le emissioni del lavoro ibrido. Il risultato è chiaro. La domanda interessante è un'altra: il remote non crea problemi, li rivela.",
     date: "21 apr 2026",
@@ -187,7 +187,7 @@ const articles = [
     category: "cultura organizzativa",
     title: "Trasparenza salariale: lo specchio che le aziende non possono più evitare.",
     excerpt:
-      "La Direttiva UE 2023/970 non è solo compliance. È un'occasione per capire come pensa davvero la vostra organizzazione.",
+      "Oltre alla compliance, la Direttiva UE 2023/970 offre un'occasione per capire come pensa davvero la vostra organizzazione.",
     date: "17 apr 2026",
     readTime: "5 min",
     link: "/magazine/trasparenza-salariale",
@@ -209,7 +209,7 @@ const articles = [
     category: "cultura organizzativa",
     title: "La vicinanza nasce dall'intenzionalità, non dalla tecnologia.",
     excerpt:
-      "Non è remoto vs ufficio. È presenti vs altrove. La qualità dell'attenzione che porti in una stanza vale più di dove quella stanza si trova.",
+      "La differenza vera è tra presenti e altrove, più che tra remoto e ufficio. La qualità dell'attenzione che porti in una stanza vale più di dove quella stanza si trova.",
     date: "12 apr 2026",
     readTime: "4 min",
     link: "/magazine/presenza-intenzionalita",
@@ -218,7 +218,7 @@ const articles = [
   },
   {
     category: "cultura organizzativa",
-    title: "Non è (solo) un problema di competenze. L'AI e la cultura organizzativa.",
+    title: "Le competenze non bastano. L'AI e la cultura organizzativa.",
     excerpt:
       "I progetti AI non si arenano nei datacenter, ma nelle riunioni e nelle conversazioni che non avvengono. L'adozione è prima di tutto una questione di identità.",
     date: "5 apr 2026",
@@ -251,9 +251,9 @@ const articles = [
   },
   {
     category: "cultura organizzativa",
-    title: "La cultura non è mai sbagliata. È solo cultura.",
+    title: "La cultura è quello che fanno tutti.",
     excerpt:
-      "Ho visto molte aziende arrendersi. Non parlo di business. Parlo di cultura.",
+      "Ho visto molte aziende arrendersi sulla cultura, prima ancora che sul business.",
     date: "15 mar 2026",
     readTime: "4 min",
     link: "/magazine/la-cultura-non-e-mai-sbagliata",
@@ -273,7 +273,7 @@ const articles = [
   },
   {
     category: "Cultura",
-    title: "I valori non sono poster. Sono promesse.",
+    title: "I valori sono promesse.",
     excerpt:
       "Le aziende fanno promesse continuamente. Ma come ci hanno insegnato da bambini: le promesse vanno mantenute.",
     date: "1 mar 2026",

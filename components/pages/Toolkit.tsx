@@ -159,7 +159,7 @@ const Toolkit = () => {
             <div className="prose prose-lg max-w-none text-foreground/80 space-y-4">
               <p>
                 Questo strumento accompagna chi vuole fare un primo benchmark sulla propria cultura
-                organizzativa. Non è una survey aziendale: è un esercizio di riflessione individuale per chi
+                organizzativa: un esercizio di riflessione individuale, diverso da una survey aziendale, per chi
                 guida o presidia l'identità di un'organizzazione.
               </p>
               <p>

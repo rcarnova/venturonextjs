@@ -115,10 +115,10 @@ const ResponsabilitaNonSiDelega = () => {
                 Il risultato è un'organizzazione in cui le persone imparano che stare in ombra è più sicuro che esporsi. E quando questa diventa la regola non scritta — quando tutti sanno che così si fa — è diventata cultura.
               </p>
 
-              <p className="font-semibold">E la cultura non è mai sbagliata. È solo cultura.</p>
+              <p className="font-semibold">E a quel punto nessuno la chiama più sbagliata.</p>
 
               <p>
-                Uscirne non è una questione di job description più chiare o di matrice RACI compilata meglio. È una questione di creare le condizioni perché qualcuno possa di nuovo pretendere responsabilità senza sentirsi in pericolo.
+                Job description più chiare e matrici RACI compilate meglio aiutano poco. Per uscirne bisogna creare le condizioni perché qualcuno possa di nuovo pretendere responsabilità senza sentirsi in pericolo.
               </p>
 
               <p>Quella è la domanda che vale la pena fare.</p>
