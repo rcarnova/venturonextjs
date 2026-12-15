@@ -24,7 +24,7 @@ const POINTS = [
   {
     n: "03",
     title: "Cosa vi resta",
-    text: "Le leve e i freni dell'agenticità con le parole delle persone, e la prima bozza dei vostri principi di agenticità.",
+    text: "Le leve e i freni dell'agenticità con le parole delle persone, e la prima bozza dei vostri principi.",
   },
 ];
 
