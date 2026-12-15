@@ -54,7 +54,7 @@ const moments = [
   {
     n: "05",
     session: 2,
-    title: "I principi di agenticità",
+    title: "I principi",
     icon: FileText,
     desc: "Il gruppo chiude scrivendo la prima bozza dei principi: cosa resta alle persone mentre gli agenti AI eseguono, e cosa deve fare l'organizzazione perché usare l'AI diventi un'abitudine di tutti.",
   },
@@ -65,7 +65,7 @@ const outcomes = [
   "Una lettura dei pattern: dove l'iniziativa nasce e dove si spegne, tra ruoli, funzioni e sedi.",
   "Le condizioni di contesto chieste dal gruppo, con le nostre raccomandazioni su 2-3 interventi possibili.",
   "Un gruppo di persone che sa dire cosa le motiva nel lavoro con l'AI, e può portarlo nel resto dell'organizzazione.",
-  "La prima bozza dei principi di agenticità, scritta dal gruppo, da allargare poi al resto dell'organizzazione.",
+  "La prima bozza dei principi, scritta dal gruppo, da allargare poi al resto dell'organizzazione.",
 ];
 
 const faqs = [
