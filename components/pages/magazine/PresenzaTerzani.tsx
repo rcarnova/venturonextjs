@@ -10,7 +10,7 @@ Eppure quelle lettere li facevano sentire vicini. Il telefono, no. Quando si sal
 
 La vicinanza nasce dall'intenzionalità, non dalla tecnologia.
 
-Quest'immagine mi torna spesso quando lavoro con le organizzazioni. Perché il problema che vedo non è mai il mezzo — remoto, ibrido, in presenza. È la qualità dell'attenzione che ci portiamo.
+Quest'immagine mi torna spesso quando lavoro con le organizzazioni. Il problema che vedo riguarda quasi sempre la qualità dell'attenzione che ci portiamo, molto più del mezzo: remoto, ibrido, in presenza.
 
 ## Presenti, ma altrove
 
@@ -41,7 +41,7 @@ Dove questi segnali mancano, la presenza è solo formale.
 
 ## La domanda che conta
 
-Perché la domanda che conta non è dove siamo. È come siamo, quando siamo lì.
+Perché la domanda che conta è come siamo, quando siamo lì. Dove siamo viene dopo.
 
 > Nella tua organizzazione, la presenza è una competenza che si allena — o è ancora un dato per scontato?`;
 
@@ -50,7 +50,7 @@ const PresenzaTerzani = () => {
     <>
       <SEO
         title="La vicinanza nasce dall'intenzionalità, non dalla tecnologia."
-        description="Non è remoto vs ufficio: è presenti vs altrove. La qualità dell'attenzione che portiamo in una stanza vale più di dove quella stanza si trova."
+        description="La differenza vera è tra presenti e altrove, più che tra remoto e ufficio. La qualità dell'attenzione che portiamo in una stanza vale più di dove quella stanza si trova."
         canonical="https://venturoconsulting.it/magazine/presenza-intenzionalita"
         alternateUrls={{
           it: "https://venturoconsulting.it/magazine/presenza-intenzionalita",
@@ -61,7 +61,7 @@ const PresenzaTerzani = () => {
       <ArticleLayout
         category="Cultura organizzativa"
         title="La vicinanza nasce dall'intenzionalità, non dalla tecnologia."
-        subtitle="Non è remoto vs ufficio. È presenti vs altrove. La qualità dell'attenzione che porti in una stanza vale più di dove quella stanza si trova."
+        subtitle="La differenza vera è tra presenti e altrove, più che tra remoto e ufficio. La qualità dell'attenzione che porti in una stanza vale più di dove quella stanza si trova."
         date="12 apr 2026"
         readTime="4 min"
         content={content}

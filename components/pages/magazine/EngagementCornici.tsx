@@ -20,7 +20,7 @@ La prospettiva di Matteo sposta la domanda. Invece di chiedersi come ottenere pi
 
 In Reale Group il change management è nato come pronto intervento. Arrivava alla fine dei progetti, quando qualcosa si inceppava e le persone opponevano resistenza. Poi l'azienda ha cambiato regola: ogni iniziativa rilevante dedica una quota di tempo e budget ad ascolto, supporto e apprendimento, che può arrivare anche al 10%.
 
-Sembra un dettaglio organizzativo. È una presa di posizione. Dice che il lato umano di un progetto non è un costo imprevisto da coprire quando le cose vanno male, ma una parte del lavoro da pianificare dal primo giorno. E dice che ascoltare costa meno prima che dopo.
+Sembra un dettaglio organizzativo, ed è una presa di posizione. Dice che il lato umano di un progetto va pianificato dal primo giorno come parte del lavoro, invece di diventare un costo imprevisto da coprire quando le cose vanno male. E dice che ascoltare costa meno prima che dopo.
 
 Vale la pena guardare i propri progetti con questa lente. Quanto del budget dell'ultima riorganizzazione è andato a capire come l'avrebbero vissuta le persone? Spesso la risposta è zero, e la voce compare dopo, sotto forma di consulenza per gestire le resistenze.
 

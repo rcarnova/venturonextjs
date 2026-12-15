@@ -14,13 +14,13 @@ const LumenValori = () => (
       <AnimatedSection delay={100}>
         <div className="space-y-4 text-foreground leading-relaxed mb-10">
           <p>
-            La cultura organizzativa non è un elemento decorativo — è la promessa di brand interna.
+            La cultura organizzativa è la promessa di brand rivolta all'interno.
             I valori dichiarati sono impegni concreti verso clienti, candidati e collaboratori.
             E come ogni promessa, possono essere mantenute o tradite.
           </p>
           <p>
             Se un'organizzazione dichiara "collaborazione" come valore ma la cultura reale premia
-            l'individualismo, quella non è una tensione evolutiva sana — è una promessa tradita.
+            l'individualismo, quella è una promessa tradita.
             I candidati arrivano attratti dalla promessa e se ne vanno delusi dopo 18 mesi.
             I clienti percepiscono l'incoerenza tra ciò che l'azienda dice e come si comporta internamente.
           </p>

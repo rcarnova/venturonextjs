@@ -2,7 +2,7 @@ import { SEO } from "@/components/SEO";
 
 import ArticleLayout from "@/components/ArticleLayout";
 
-const content = `Abbiamo letto di David Larbi questo week-end. Un poeta che ha un milione di follower non perché urla, ma perché sussurra.
+const content = `Abbiamo letto di David Larbi questo week-end. Un poeta che ha un milione di follower e sussurra invece di urlare.
 
 E ci siamo fermati su una cosa che ha detto:
 
@@ -12,7 +12,7 @@ E ci siamo fermati su una cosa che ha detto:
 
 ## Non manca la strategia. Manca la presenza.
 
-Non manca il budget. Non manca la strategia. Manca la presenza.
+Budget e strategia ci sono. Manca la presenza.
 
 - Mancano leader che si mostrano per quello che sono davvero.
 - Mancano valori che escono dalla policy ed entrano nelle conversazioni di corridoio.
@@ -52,7 +52,7 @@ const PresenzaIdentita = () => {
       <ArticleLayout
         category="Cultura organizzativa"
         title="Chi è davvero presente? Identità, leadership ed employer branding."
-        subtitle="Non manca la strategia. Non manca il budget. Manca la presenza. Mancano leader che si mostrano per quello che sono davvero."
+        subtitle="Strategia e budget ci sono. Manca la presenza: mancano leader che si mostrano per quello che sono davvero."
         date="19 apr 2026"
         readTime="4 min"
         content={content}

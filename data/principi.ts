@@ -18,7 +18,7 @@ export const sezioni: Sezione[] = [
     id: "cultura-sistema",
     titolo: "La cultura è un sistema a tre livelli",
     coverImage: "/books/schein.jpg",
-    intro: "Edgar Schein ci ha insegnato che la cultura organizzativa non è ciò che si dice o si scrive — è ciò che si dà per scontato. E che per cambiarla davvero bisogna scendere dal livello visibile (artefatti) a quello invisibile (assunzioni di base).",
+    intro: "Edgar Schein ci ha insegnato che la cultura organizzativa sta in ciò che si dà per scontato, più che in ciò che si dice o si scrive. E che per cambiarla davvero bisogna scendere dal livello visibile (artefatti) a quello invisibile (assunzioni di base).",
     libri: [
       {
         titolo: "Organizational Culture and Leadership",
@@ -29,7 +29,7 @@ export const sezioni: Sezione[] = [
       {
         titolo: "Start With Why",
         autore: "Simon Sinek",
-        concetto: "\"People don't buy what you do, they buy why you do it. And what you do simply proves what you believe.\"\n\nLe organizzazioni che attraggono le persone giuste non sono quelle con le condizioni migliori: sono quelle che sanno rispondere a una domanda semplice: perché esistiamo? Quel perché non è uno slogan. È il senso che le persone cercano nel proprio lavoro ogni giorno.",
+        concetto: "\"People don't buy what you do, they buy why you do it. And what you do simply proves what you believe.\"\n\nLe organizzazioni che attraggono le persone giuste sono quelle che sanno rispondere a una domanda semplice: perché esistiamo? Quel perché è il senso che le persone cercano nel proprio lavoro ogni giorno.",
         applicazione: "Lumen non cerca solo di mappare la cultura: cerca il perché profondo che la attraversa. Nelle storie che le persone raccontano emerge sempre qualcosa di più grande del ruolo o del processo: il senso che danno al proprio lavoro, il modo in cui quel lavoro rispecchia chi sono. Quando quel perché è visibile e condiviso, la cultura smette di essere un tema HR e diventa il fondamento di tutto.",
       },
       {
@@ -50,12 +50,12 @@ export const sezioni: Sezione[] = [
     id: "brand-promessa",
     titolo: "La cultura è l'infrastruttura della promessa di brand",
     coverImage: "/books/neumeier.jpg",
-    intro: "David Aaker e Marty Neumeier ci hanno insegnato che un brand forte non è un logo o uno slogan — è una promessa mantenuta nel tempo. E quella promessa non la mantiene il marketing. La mantiene la cultura organizzativa.",
+    intro: "David Aaker e Marty Neumeier ci hanno insegnato che un brand forte è una promessa mantenuta nel tempo, ben oltre un logo o uno slogan. E quella promessa non la mantiene il marketing. La mantiene la cultura organizzativa.",
     libri: [
       {
         titolo: "The Brand Flip",
         autore: "Marty Neumeier",
-        concetto: "\"In the old model, brands were built through control and consistency. In the new model, brands are co-created with customers and employees. The role of the company is to facilitate, not dictate.\"\n\nIl brand non è più ciò che l'azienda dice di sé — è ciò che le persone (clienti e dipendenti) dicono dell'azienda. E i dipendenti parlano della cultura vissuta, non di quella dichiarata.",
+        concetto: "\"In the old model, brands were built through control and consistency. In the new model, brands are co-created with customers and employees. The role of the company is to facilitate, not dictate.\"\n\nOggi il brand è ciò che le persone (clienti e dipendenti) dicono dell'azienda, più di ciò che l'azienda dice di sé. E i dipendenti parlano della cultura vissuta, non di quella dichiarata.",
         applicazione: "Usiamo le storie che le persone raccontano spontaneamente sulla propria organizzazione come specchio della brand perception interna. Quelle storie sono il brand reale — non le slide del CEO.",
       },
       {
@@ -82,19 +82,19 @@ export const sezioni: Sezione[] = [
     id: "narrazione-rivelazione",
     titolo: "Le storie rivelano la cultura meglio dei numeri",
     coverImage: "/books/heath.jpg",
-    intro: "Chip e Dan Heath, Seth Godin, Dave Gray ci hanno mostrato che le narrazioni non sono decorazioni — sono il modo in cui gli esseri umani danno senso alla realtà. E nelle storie che le persone raccontano spontaneamente, la cultura si rivela da sola.",
+    intro: "Chip e Dan Heath, Seth Godin, Dave Gray ci hanno mostrato che le narrazioni sono il modo in cui gli esseri umani danno senso alla realtà. E nelle storie che le persone raccontano spontaneamente, la cultura si rivela da sola.",
     libri: [
       {
         titolo: "Made to Stick",
         autore: "Chip & Dan Heath",
-        concetto: "\"Stories are the original form of instruction. They're memorable because they're concrete, emotional, and unexpected. A story well told becomes part of who we are.\"\n\nLe idee che attecchiscono non sono quelle più vere o più intelligenti — sono quelle raccontate meglio. E in un'organizzazione, le storie che circolano spontaneamente rivelano i valori reali più di qualsiasi documento ufficiale.",
+        concetto: "\"Stories are the original form of instruction. They're memorable because they're concrete, emotional, and unexpected. A story well told becomes part of who we are.\"\n\nAttecchiscono le idee raccontate meglio, anche quando non sono le più vere o le più intelligenti. E in un'organizzazione, le storie che circolano spontaneamente rivelano i valori reali più di qualsiasi documento ufficiale.",
         applicazione: "Invece di chiedere \"quali sono i vostri valori?\", chiediamo \"raccontami l'ultima volta che qualcuno ha fatto qualcosa che ti ha fatto pensare: ecco, questo è proprio da noi\". Le storie che emergono mostrano i valori vissuti, non quelli dichiarati.",
       },
       {
         titolo: "Permission Marketing",
         autore: "Seth Godin",
         concetto: "\"Permission marketing is about building relationships, not interrupting strangers. Trust is built slowly, through consistent delivery on promises over time.\"\n\nLa stessa logica vale per la cultura interna: non puoi imporre valori dall'alto. Devi guadagnare il \"permesso\" delle persone a cambiare, attraverso coerenza, trasparenza, e coinvolgimento reale.",
-        applicazione: "I nostri workshop non sono sessioni dove il consulente dice cosa fare. Sono spazi dove le persone si ascoltano tra loro, riconoscono pattern, e decidono collettivamente cosa cambiare. Il cambiamento culturale è sempre un atto di consenso, mai di imposizione.",
+        applicazione: "Nei nostri workshop il consulente non dice cosa fare: sono spazi dove le persone si ascoltano tra loro, riconoscono pattern, e decidono collettivamente cosa cambiare. Il cambiamento culturale è sempre un atto di consenso, mai di imposizione.",
       },
       {
         titolo: "Liminal Thinking",
@@ -108,7 +108,7 @@ export const sezioni: Sezione[] = [
     id: "innovazione-cambiamento",
     titolo: "Il cambiamento culturale segue le stesse regole dell'innovazione",
     coverImage: "/books/brown.jpg",
-    intro: "Tim Brown, Tom Kelley, John Kotter ci hanno mostrato che l'innovazione e il cambiamento organizzativo non sono atti di genio improvviso — sono processi strutturati che richiedono empatia, prototipazione, e persistenza.",
+    intro: "Tim Brown, Tom Kelley, John Kotter ci hanno mostrato che l'innovazione e il cambiamento organizzativo sono processi strutturati, più che lampi di genio, e richiedono empatia, prototipazione, e persistenza.",
     libri: [
       {
         titolo: "Change by Design",
@@ -140,7 +140,7 @@ export const sezioni: Sezione[] = [
     id: "pensiero-decisione",
     titolo: "Come le persone pensano davvero",
     coverImage: "/books/kahneman.jpg",
-    intro: "Daniel Kahneman e Nassim Taleb ci hanno mostrato che gli esseri umani non sono razionali — sono narrativi, emotivi, pieni di bias. Capire come le persone pensano davvero è fondamentale per capire come funziona la cultura.",
+    intro: "Daniel Kahneman e Nassim Taleb ci hanno mostrato che gli esseri umani sono narrativi, emotivi, pieni di bias, molto meno razionali di quanto pensiamo. Capire come le persone pensano davvero è fondamentale per capire come funziona la cultura.",
     libri: [
       {
         titolo: "Thinking, Fast and Slow",

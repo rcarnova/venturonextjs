@@ -2,7 +2,7 @@ import ArticleLayout from "@/components/ArticleLayout";
 
 const content = `In quasi ogni progetto di introduzione dell'AI, prima o poi, qualcuno lo dice. «Con i giovani sarà facile, il problema saranno i senior.» Lo si dice in riunione con mezzo sorriso, come una cosa ovvia. E il piano si costruisce di conseguenza: i junior fanno da pionieri, i senior vanno convinti, formati, accompagnati.
 
-È un pregiudizio comodo, perché semplifica. Ed è proprio per questo che porta a sbagliare diagnosi.
+È un pregiudizio comodo, perché semplifica. Per questo porta a sbagliare diagnosi.
 
 ---
 
@@ -10,21 +10,21 @@ const content = `In quasi ogni progetto di introduzione dell'AI, prima o poi, qu
 
 Guardiamo i dati invece delle impressioni. Una ricerca del Pew Research Center su oltre 5.000 lavoratori statunitensi (febbraio 2025) mostra che sotto i 30 anni si usano un po' più spesso i chatbot al lavoro. Ma mostra anche altro. La preoccupazione per come l'AI verrà usata in azienda riguarda circa metà dei lavoratori in ogni fascia d'età. E il gruppo che si dice più sopraffatto è proprio quello dei più giovani: il 40% tra i 18 e i 29 anni, contro circa tre su dieci nelle fasce più anziane.
 
-Non è il ritratto di una generazione pronta e di una che frena. È il ritratto di persone che, a qualsiasi età, stanno cercando di capire dove stanno andando.
+Ne esce il ritratto di persone che, a qualsiasi età, stanno cercando di capire dove stanno andando.
 
 La stessa ricerca contiene un dato che dice molto di più: metà dei dipendenti afferma che la propria azienda non incoraggia né scoraggia l'uso dell'AI. Il contesto, semplicemente, tace. E Gallup (2025, oltre 19.000 lavoratori) trova che chi sente il proprio responsabile sostenere attivamente l'uso dell'AI ha 2,1 volte più probabilità di usarla con frequenza. Solo il 28% dei dipendenti, nelle aziende che la stanno introducendo, dice di avere questo sostegno.
 
-La variabile che pesa non è l'anno di nascita. È il contesto.
+La variabile che pesa è il contesto, molto più dell'anno di nascita.
 
-Un'abitudine, un processo a cui tutti sono allenati, resterà sempre preferibile, che tu abbia 50 anni o 20. Non per pigrizia. Perché è ciò che ci rende competenti. Chi ha cinquant'anni non difende il passato, difende ciò che lo rende bravo. Chi ne ha venticinque fa la stessa cosa, con abitudini più recenti. L'innovazione non la portano i giovani: la rende possibile un contesto in cui cambiare abitudine non costa la faccia.
+Un'abitudine, un processo a cui tutti sono allenati, resterà sempre preferibile, che tu abbia 50 anni o 20. La pigrizia c'entra poco: l'abitudine è ciò che ci rende competenti. Chi ha cinquant'anni non difende il passato, difende ciò che lo rende bravo. Chi ne ha venticinque fa la stessa cosa, con abitudini più recenti. L'innovazione la rende possibile un contesto in cui cambiare abitudine non costa la faccia, a qualsiasi età.
 
 ---
 
 ## Il ruolo è un motore di identità
 
-L'AI rompe gli schemi in un punto preciso. Non tocca solo le attività. Tocca quello che le attività significavano.
+L'AI rompe gli schemi in un punto preciso. Tocca le attività e, insieme, quello che le attività significavano.
 
-«Sono quello che scrive i contratti meglio di tutti.» «Sono quella che conosce ogni cliente.» «Sono quello a cui si chiede quando nessuno sa.» Per molte persone il ruolo non è una casella dell'organigramma. È una risposta alla domanda «chi sono, qui dentro?». Quando uno strumento fa in trenta secondi quello che richiedeva tre ore, la domanda che emerge non è «come lo uso?». È «quanto valgo, adesso?».
+«Sono quello che scrive i contratti meglio di tutti.» «Sono quella che conosce ogni cliente.» «Sono quello a cui si chiede quando nessuno sa.» Per molte persone il ruolo è una risposta alla domanda «chi sono, qui dentro?», molto più di una casella dell'organigramma. Quando uno strumento fa in trenta secondi quello che richiedeva tre ore, prima ancora di «come lo uso?» emerge un'altra domanda: «quanto valgo, adesso?».
 
 Questa domanda colpisce tutti, in modi diversi. Il senior teme che l'esperienza accumulata perda peso. Il junior rischia qualcosa di meno visibile: le attività con cui si imparava il mestiere, le prime bozze, le ricerche, le sintesi, sono proprio quelle che l'AI assorbe per prime. E con loro sparisce il modo in cui un giovane veniva visto, corretto, fatto crescere.
 
@@ -40,7 +40,7 @@ L'AI funziona come un mezzo di contrasto. Non crea i problemi, li fa vedere. In 
 
 **Le paure che nessuno nomina.** La paura di sembrare inadeguati, di diventare sostituibili, di non capire più il proprio lavoro. Restano sotto la superficie e si manifestano in altro modo: entusiasmo di facciata, uso silenzioso dello strumento senza dirlo, oppure rinvii continui.
 
-**I ruoli che si stavano già svuotando.** Quando l'AI assorbe un'attività in pochi giorni, a volte rivela che quell'attività giustificava un ruolo più di quanto creasse valore. Non è colpa di chi lo ricopre. È un'informazione sull'organizzazione, che c'era da prima.
+**I ruoli che si stavano già svuotando.** Quando l'AI assorbe un'attività in pochi giorni, a volte rivela che quell'attività giustificava un ruolo più di quanto creasse valore. Chi lo ricopre non ne ha colpa: è un'informazione sull'organizzazione, che c'era da prima.
 
 **Chi conta davvero.** Nei momenti di incertezza le persone non vanno da chi ha il titolo. Vanno da chi ha giudizio, da chi traduce, da chi rassicura. L'AI rende evidente la mappa reale dell'influenza, che raramente coincide con quella ufficiale.
 
@@ -99,7 +99,7 @@ const AIGenerazioniIdentita = () => {
   return (
     <ArticleLayout
       category="Cultura organizzativa"
-      title="Non è una questione di età. L'AI, il ruolo e chi siamo al lavoro."
+      title="L'età c'entra poco. L'AI, il ruolo e chi siamo al lavoro."
       subtitle="L'AI non divide le generazioni. Mette in discussione i ruoli, e con loro l'identità delle persone. Cosa rende visibile e da dove partire."
       date="3 dic 2026"
       readTime="6 min"

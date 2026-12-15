@@ -9,7 +9,7 @@ import AnimatedSection from "@/components/AnimatedSection";
 const signals = [
   { n: "01", text: "Il punteggio medio nasconde due aziende sotto lo stesso nome: chi sta bene e chi no." },
   { n: "02", text: "Il clima cambia da team a team, e dipende da chi gestisce le persone ogni giorno, non dai canali di comunicazione." },
-  { n: "03", text: "Nei commenti aperti la parola che torna non è motivazione. È rispetto." },
+  { n: "03", text: "Nei commenti aperti la parola che torna più spesso è rispetto, molto più di motivazione." },
   { n: "04", text: "Metà delle persone lavora su turni, in strada o in negozio, e nessun canale aziendale le raggiunge davvero." },
 ];
 
@@ -64,8 +64,8 @@ const WhyVenturoSection = () => {
 
           <AnimatedSection delay={200}>
             <p className="text-body font-medium text-foreground mt-10 md:max-w-[60%]">
-              Se vi riconoscete in uno di questi, il problema non è l&apos;engagement. È
-              quello che c&apos;è sotto.
+              Se vi riconoscete in uno di questi, il problema sta sotto
+              l&apos;engagement.
             </p>
           </AnimatedSection>
         </div>
@@ -82,7 +82,7 @@ const WhyVenturoSection = () => {
             <p className="text-body text-[rgba(255,255,255,0.65)] mb-12 md:max-w-[62%]">
               La cultura è come l&apos;acqua per chi ci nuota dentro: invisibile proprio
               perché onnipresente. Le persone ne seguono le regole ogni giorno, ma
-              faticano a nominarle. È lì che l&apos;engagement si decide, soprattutto nel
+              faticano a nominarle. In queste regole si decide l&apos;engagement, soprattutto nel
               rapporto con chi gestisce le persone ogni giorno. Il capo diretto conta più
               di qualsiasi canale.
             </p>

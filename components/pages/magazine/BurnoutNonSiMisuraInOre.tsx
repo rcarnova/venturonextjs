@@ -50,7 +50,7 @@ Il burnout di solito viene trattato come un problema individuale, da gestire con
 
 Ha anche un costo visibile. Tra le persone in burnout, il 74% sta cercando un altro lavoro, attivamente o guardandosi intorno. Tra le altre, il 45%. Ogni uscita ha un prezzo che si può [stimare con i propri numeri](/simulatore-turnover), e quasi sempre è più alto di quanto si pensi.
 
-Le due domande di Gallup si possono fare anche da noi, ma un questionario dice quante persone rispondono "no". Non dice perché. Per capirlo servono conversazioni: è lì che emerge che cosa impedisce a una persona di fare ciò che sa fare meglio, o quale strumento le manca davvero. È il lavoro che facciamo con [Lumen](/lumen).
+Le due domande di Gallup si possono fare anche da noi, ma un questionario dice quante persone rispondono "no". Non dice perché. Per capirlo servono conversazioni, dove emerge che cosa impedisce a una persona di fare ciò che sa fare meglio, o quale strumento le manca davvero. È il lavoro che facciamo con [Lumen](/lumen).
 
 ---
 

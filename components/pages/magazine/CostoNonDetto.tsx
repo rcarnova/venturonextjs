@@ -2,11 +2,11 @@ import { SEO } from "@/components/SEO";
 
 import ArticleLayout from "@/components/ArticleLayout";
 
-const content = `C'è una ricerca di Gallup che torna spesso nelle nostre conversazioni con i clienti: il 70% dei dipendenti non è pienamente coinvolto nel proprio lavoro. Non sono insoddisfatti, non stanno cercando un altro impiego. Sono semplicemente presenti senza esserci davvero. È un dato che conosciamo tutti, eppure continua a sorprenderci ogni volta che lo incontriamo dentro un'organizzazione concreta.
+const content = `C'è una ricerca di Gallup che torna spesso nelle nostre conversazioni con i clienti: il 70% dei dipendenti non è pienamente coinvolto nel proprio lavoro. Non sono insoddisfatti e non cercano un altro impiego: sono presenti senza esserci davvero. È un dato che conosciamo tutti, eppure continua a sorprenderci ogni volta che lo incontriamo dentro un'organizzazione concreta.
 
 Quello che Gallup non dice — e che noi vediamo quotidianamente — è che questo distacco non nasce dal nulla. Nasce da conversazioni che non sono mai avvenute, da aspettative mai esplicitate, da valori dichiarati nei valori aziendali e poi smentiti in una riunione di lunedì mattina. Nasce dal non detto che si accumula, strato dopo strato, fino a diventare cultura.
 
-La cultura organizzativa non è quello che scriviamo sui siti istituzionali. È quello che succede quando nessuno guarda. È la somma di tutti i silenzi strategici, di tutte le conversazioni evitate, di tutte le domande che nessuno ha mai osato fare ad alta voce.
+La cultura organizzativa è quello che succede quando nessuno guarda, lontano da quello che scriviamo sui siti istituzionali. È la somma di tutti i silenzi strategici, di tutte le conversazioni evitate, di tutte le domande che nessuno ha mai osato fare ad alta voce.
 
 ## Il pattern che si ripete
 
@@ -24,7 +24,7 @@ Il silenzio che è seguito ha durato quasi un minuto intero. Poi un direttore op
 
 Nessuno ha obiettato. Tutti annuivano. Era la prima volta che quella frase veniva pronunciata ad alta voce, in una stanza con le persone che avrebbero potuto fare qualcosa al riguardo.
 
-Da quella conversazione è partito un processo che ha ridisegnato alcuni meccanismi decisionali fondamentali. Non perché abbiamo scoperto qualcosa di nuovo — quella paura era già lì, da anni — ma perché finalmente era diventata nominabile. E le cose nominabili si possono cambiare.
+Da quella conversazione è partito un processo che ha ridisegnato alcuni meccanismi decisionali fondamentali. Non avevamo scoperto niente di nuovo, quella paura era lì da anni. Era però diventata finalmente nominabile. E le cose nominabili si possono cambiare.
 
 ## In sintesi (per chi deve decidere)
 

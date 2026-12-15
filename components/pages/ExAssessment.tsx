@@ -178,7 +178,7 @@ L'onboarding (1/4) — "strutturato solo su carta, non applicato uniformemente" 
 
 **Area prioritaria**
 
-L'Employee Journey (con tre dimensioni critiche su sei) merita attenzione immediata non perché sia la più rotta, ma perché è quella con più leverage. Un turnover al 18% è la conseguenza leggibile di tutto il resto: la lettura di chi ha scelto di andarsene. Intervenire sulla retention senza affrontare onboarding, sviluppo e riconoscimento è come ridipingere la porta di una casa senza fondamenta.
+L'Employee Journey (con tre dimensioni critiche su sei) merita attenzione immediata perché è quella con più leverage, anche se non è la più compromessa. Un turnover al 18% è la conseguenza leggibile di tutto il resto: la lettura di chi ha scelto di andarsene. Intervenire sulla retention senza affrontare onboarding, sviluppo e riconoscimento è come ridipingere la porta di una casa senza fondamenta.
 
 *Cosa sta trattenendo qui le persone che sono rimaste — e per quanto ancora quella ragione sarà sufficiente?*`;
 

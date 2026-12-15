@@ -128,7 +128,7 @@ export const PAST_EPISODES = [
           title: "La promessa passa dal capo",
           text: [
             "Puoi comunicare benissimo sui social, avere un report di sostenibilità impeccabile e la carta dei valori più bella. Se poi quei valori non si vivono ogni giorno, già dall'onboarding, la promessa si rompe. Per questo la leadership, dal vertice ai middle manager, è decisiva: un capo che chiede come stai e ascolta davvero la risposta.",
-            "Rosario porta la voce dei manager che segue come coach: sulla loro scrivania, oltre all'operatività, sono finiti benessere, ascolto, inclusione, colloqui. È facile farne il capro espiatorio. Edoardo è d'accordo: il punto non è puntare il dito, ma riconoscere che spesso manca l'investitura. Se un manager è valutato solo sui numeri e nessuno lo forma, la domanda diventa: chi me lo fa fare?",
+            "Rosario porta la voce dei manager che segue come coach: sulla loro scrivania, oltre all'operatività, sono finiti benessere, ascolto, inclusione, colloqui. È facile farne il capro espiatorio. Edoardo è d'accordo: più che puntare il dito, bisogna riconoscere che spesso manca l'investitura. Se un manager è valutato solo sui numeri e nessuno lo forma, la domanda diventa: chi me lo fa fare?",
           ],
         },
         {
@@ -143,7 +143,7 @@ export const PAST_EPISODES = [
           at: 1365,
           title: "Il contesto conta più dell'iniziativa",
           text: [
-            "Rosario lo vede spesso: iniziative belle, a volte geniali, che non attecchiscono. Non perché siano sbagliate, ma perché nessuno le accompagna, le comunica, ci dedica tempo. La sfida non è inventare iniziative, è creare il contesto in cui possono funzionare.",
+            "Rosario lo vede spesso: iniziative belle, a volte geniali, che non attecchiscono. Spesso sono giuste, ma nessuno le accompagna, le comunica, ci dedica tempo. La sfida è creare il contesto in cui possono funzionare, più che inventarne di nuove.",
             "Edoardo va oltre: conta, prima ancora di chi fa la formazione e di come la fa, chi c'è e a chi la fai. Il miglior corso del mercato produce cinismo se è lontano da quello che l'azienda fa ogni giorno, o se in aula manca il manager.",
             "Con più di 150 sedi in Italia, Edison raccontava il welfare anche attraverso consulenti esterni. Oggi ci vanno le persone del welfare, insieme ai manager locali. Meno incontri, risultati migliori. Alle persone di Cagliari o Palermo interessa soprattutto che qualcuno da Milano si sia preso una giornata per incontrarle e associare un volto a una funzione. Da lì è più facile fidarsi, scrivere, perfino dare un feedback negativo.",
           ],

@@ -2,13 +2,13 @@ import { SEO } from "@/components/SEO";
 
 import ArticleLayout from "@/components/ArticleLayout";
 
-const content = `Il remote working non è un problema ambientale. È uno specchio.
+const content = `Il remote working è uno specchio.
 
 La Banca d'Italia misura le emissioni del lavoro ibrido. Il risultato è chiaro. La domanda interessante è un'altra.
 
 La Banca d'Italia, in collaborazione con ENEA, ha pubblicato a gennaio 2026 uno studio sull'impatto ambientale del lavoro ibrido (QEF n. 999). I numeri sono netti: ogni giornata in ufficio genera 4,1 kgCO2e per gli spostamenti casa-lavoro. Una giornata da remoto genera 1,1 kgCO2e di extra consumi domestici. Bilancio positivo, quasi quattro volte migliore.
 
-È una buona notizia per chi si occupa di sostenibilità ambientale. Ma non è lì che si gioca la partita più interessante per chi si occupa di cultura organizzativa.
+È una buona notizia per chi si occupa di sostenibilità ambientale. Per chi si occupa di cultura organizzativa, però, la partita più interessante si gioca altrove.
 
 ## Il remote non crea problemi. Li rivela.
 
@@ -20,15 +20,15 @@ Se la risposta è no, il purpose aziendale non risolve nulla. Anzi, peggiora le 
 
 ## Il vecchio modello non regge.
 
-Il manager che misura l'impegno dalla presenza fisica ha perso il suo strumento principale. Non può vedere chi è in ufficio. Non può usare la prossimità come proxy della dedizione. Il micromanagement a distanza è ancora più alienante di quello in presenza — e produce gli stessi risultati: le persone imparano a sembrare presenti, non a esserlo.
+Il manager che misura l'impegno dalla presenza fisica ha perso il suo strumento principale. Non vede più chi è in ufficio e non può usare la prossimità come proxy della dedizione. Il micromanagement a distanza è ancora più alienante di quello in presenza, e produce gli stessi risultati: le persone imparano a sembrare presenti invece di esserlo.
 
 Il nuovo modello richiede qualcosa culturalmente più difficile: chiarezza feroce su cosa significa produrre valore in quel ruolo, in quel team, in quel momento specifico.
 
-Non "dare il massimo". Criteri operativi. Comportamenti osservabili. La differenza tra mediocre, bravo ed eccellente — descritta in modo che chiunque possa riconoscerla.
+Servono criteri operativi e comportamenti osservabili al posto di un generico "dare il massimo": la differenza tra mediocre, bravo ed eccellente, descritta in modo che chiunque possa riconoscerla.
 
 ## Tre condizioni che cambiano il gioco.
 
-La prima è che le aspettative siano specifiche, non generiche. Non basta dire "vogliamo persone proattive". Serve dire cosa significa proattività in quel contesto: quali decisioni ci si aspetta vengano prese autonomamente, su cosa vale la pena alzare la mano, quando aspettarsi feedback e di che tipo.
+La prima è che le aspettative siano specifiche, non generiche. Dire "vogliamo persone proattive" è poco: bisogna dire cosa significa proattività in quel contesto: quali decisioni ci si aspetta vengano prese autonomamente, su cosa vale la pena alzare la mano, quando aspettarsi feedback e di che tipo.
 
 La seconda è che il valore venga definito dal team, non imposto dall'alto. Una review trimestrale in cui ci si chiede: cosa ha creato più impatto in questi mesi? Cosa cambia, alla luce di questo? Il manager porta vincoli e contesto — non la risposta.
 
@@ -59,7 +59,7 @@ const RemoteWorkingSpecchio = () => {
   return (
     <>
       <SEO
-        title="Il remote working non è un problema ambientale. È uno specchio."
+        title="Il remote working è uno specchio."
         description="Lo studio Banca d'Italia/ENEA misura l'impatto ambientale del lavoro ibrido. Ma la partita vera per chi si occupa di cultura organizzativa è un'altra: il remote non crea problemi, li rivela."
         canonical="https://venturoconsulting.it/magazine/remote-working-specchio"
         alternateUrls={{
@@ -70,7 +70,7 @@ const RemoteWorkingSpecchio = () => {
       />
       <ArticleLayout
         category="Cultura organizzativa"
-        title="Il remote working non è un problema ambientale. È uno specchio."
+        title="Il remote working è uno specchio."
         subtitle="La Banca d'Italia misura le emissioni del lavoro ibrido. Il risultato è chiaro. La domanda interessante è un'altra."
         date="21 apr 2026"
         readTime="6 min"

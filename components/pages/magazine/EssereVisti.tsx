@@ -40,7 +40,7 @@ Per questo il welfare, da solo, rischia di diventare un catalogo. Ricco, ben fat
 
 ## Chi vede, e con quali strumenti
 
-Se vedere le persone è una questione di relazione, il peso cade sui manager. Ed è qui che molte organizzazioni si fermano. Ai manager si chiede ascolto, benessere, inclusione, colloqui, sopra un'operatività che non è diminuita. Spesso senza che nessuno li abbia formati per farlo, e mentre vengono valutati solo sui numeri. La domanda che si fanno è comprensibile: chi me lo fa fare?
+Se vedere le persone è una questione di relazione, il peso cade sui manager. Molte organizzazioni si fermano a questo punto. Ai manager si chiede ascolto, benessere, inclusione, colloqui, sopra un'operatività che non è diminuita. Spesso senza che nessuno li abbia formati per farlo, e mentre vengono valutati solo sui numeri. La domanda che si fanno è comprensibile: chi me lo fa fare?
 
 In Edison hanno provato a rispondere in due modi. Ogni anno incontrano i manager che hanno nel team persone in attesa di un figlio o appena rientrate, per spiegare che cosa l'azienda mette a disposizione e quali pregiudizi evitare. E hanno creato un supporto per i manager che si trovano davanti a situazioni personali molto difficili di un collaboratore: chi alza la mano viene messo in contatto con specialisti che lo aiutano a gestire sé stesso, la persona e il team.
 
@@ -50,7 +50,7 @@ Alla fine della puntata Massimo gli ha chiesto: se domani non avessi più serviz
 
 ## Che cosa ne ricaviamo
 
-Per noi questa conversazione conferma una cosa che vediamo nei progetti. Per vedere le persone bisogna prima ascoltarle, e l'ascolto non si delega a un questionario annuale. È il motivo per cui in Lumen lavoriamo con le conversazioni: le persone raccontano quello che nessun indicatore registra, e spesso è proprio lì che si capisce perché restano o perché se ne vanno.
+Per noi questa conversazione conferma una cosa che vediamo nei progetti. Per vedere le persone bisogna prima ascoltarle, e l'ascolto non si delega a un questionario annuale. È il motivo per cui in Lumen lavoriamo con le conversazioni: le persone raccontano quello che nessun indicatore registra, e spesso da quei racconti si capisce perché restano o perché se ne vanno.
 
 È anche il punto da cui dovrebbe partire ogni [proposta di valore per chi lavora in azienda](/magazine/il-vero-significato-di-evp). Una promessa regge se qualcuno, dentro, la sta già vivendo. E la vive quando si sente visto.
 

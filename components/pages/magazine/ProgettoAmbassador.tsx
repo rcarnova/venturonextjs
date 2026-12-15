@@ -12,7 +12,7 @@ Un employee ambassador non può essere più autentico dell'identità che rappres
 
 ## Cos'è un progetto ambassador
 
-Un progetto ambassador, o programma di employee advocacy, coinvolge i dipendenti come voci dell'organizzazione, dentro e fuori: sui social, nei colloqui, agli eventi, nelle conversazioni con clienti e candidati. Non sono testimonial pagati. Sono persone che raccontano la propria esperienza di lavoro, e proprio per questo vengono credute.
+Un progetto ambassador, o programma di employee advocacy, coinvolge i dipendenti come voci dell'organizzazione, dentro e fuori: sui social, nei colloqui, agli eventi, nelle conversazioni con clienti e candidati. Sono persone che raccontano la propria esperienza di lavoro senza essere pagate per farlo, e proprio per questo vengono credute.
 
 ---
 
@@ -26,7 +26,7 @@ Un progetto ambassador, o programma di employee advocacy, coinvolge i dipendenti
 
 **Una sola fabbrica di contenuti.** Comunicazione interna ed employer branding attingono sempre più agli stessi contenuti. Lo stesso post parla a chi c'è già e a chi potrebbe arrivare. È un'opportunità, ma anche un rischio: se dentro nessuno si riconosce in quello che esce, il danno è doppio.
 
-Oggi conta raccontare che tipo di azienda siamo, più del lavoro che facciamo. Solo che per raccontarlo bisogna saperlo. Ed è proprio il passaggio che la maggior parte dei progetti salta.
+Oggi conta raccontare che tipo di azienda siamo, più del lavoro che facciamo. Solo che per raccontarlo bisogna saperlo. La maggior parte dei progetti salta proprio questo passaggio.
 
 ---
 
@@ -40,7 +40,7 @@ Oggi conta raccontare che tipo di azienda siamo, più del lavoro che facciamo. S
 
 **4. Cercate chi ha qualcosa da dire, non chi ha più follower.** I volontari sono preziosi, ma da soli tendono a essere sempre gli stessi profili. Componete un gruppo che rifletta l'organizzazione vera: ruoli, sedi, anzianità diverse. Includete chi non lavora alla scrivania, che spesso ha le storie più concrete.
 
-**5. Coinvolgete i leader, senza farne dei testimonial.** Le voci dal basso sono più credibili, ma un progetto in cui i vertici non si espongono mai manda un segnale preciso. Ai leader non chiediamo post celebrativi. Chiediamo di raccontare decisioni, dubbi, cosa hanno imparato. È lì che la cultura dichiarata incontra quella agita, come ci ha ricordato [Elena Alemanno, CFO di IKEA](/magazine/i-valori-non-si-vedono): i valori non si vedono, i comportamenti sì.
+**5. Coinvolgete i leader, senza farne dei testimonial.** Le voci dal basso sono più credibili, ma un progetto in cui i vertici non si espongono mai manda un segnale preciso. Ai leader chiediamo di raccontare decisioni, dubbi, cosa hanno imparato, lasciando stare i post celebrativi. In quei racconti la cultura dichiarata incontra quella agita, come ci ha ricordato [Elena Alemanno, CFO di IKEA](/magazine/i-valori-non-si-vedono): i valori non si vedono, i comportamenti sì.
 
 **6. Date strumenti, non copioni.** Formate le persone a raccontare: scegliere un dettaglio concreto, partire da un episodio, dire cosa si è imparato. Scrivete linee guida che indichino cosa vale la pena raccontare, non solo cosa evitare. Un testo già pronto da ricondividere è il modo più rapido per bruciare la credibilità di chi lo pubblica.
 

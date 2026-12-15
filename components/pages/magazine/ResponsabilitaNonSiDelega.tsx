@@ -118,7 +118,7 @@ const ResponsabilitaNonSiDelega = () => {
               <p className="font-semibold">E la cultura non è mai sbagliata. È solo cultura.</p>
 
               <p>
-                Uscirne non è una questione di job description più chiare o di matrice RACI compilata meglio. È una questione di creare le condizioni perché qualcuno possa di nuovo pretendere responsabilità senza sentirsi in pericolo.
+                Job description più chiare e matrici RACI compilate meglio aiutano poco. Per uscirne bisogna creare le condizioni perché qualcuno possa di nuovo pretendere responsabilità senza sentirsi in pericolo.
               </p>
 
               <p>Quella è la domanda che vale la pena fare.</p>

@@ -95,7 +95,7 @@ const ChiSiamo = () => {
                   Venturo nasce dall&apos;incontro di tre mestieri che raramente lavorano insieme: il coaching, lo storytelling e la direzione artistica.
                 </p>
                 <p className="text-body text-background/80">
-                  <strong className="text-background">Rosario</strong> lavora con i leader e con chi guida i team ogni giorno, perché è lì che l&apos;engagement si decide.
+                  <strong className="text-background">Rosario</strong> lavora con i leader e con chi guida i team ogni giorno, perché l&apos;engagement si decide nel rapporto con loro.
                 </p>
                 <p className="text-body text-background/80">
                   <strong className="text-background">Massimo</strong> fa parlare le persone e ascolta quello che raccontano. È il cuore di <Link href="/lumen" className="text-background hover:underline">Lumen</Link>.

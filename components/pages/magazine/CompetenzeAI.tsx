@@ -4,7 +4,7 @@ import ArticleLayout from "@/components/ArticleLayout";
 
 const content = `Secondo Il Sole 24 Ore, le aziende italiane che faticano a scalare l'AI lamentano quasi sempre la stessa cosa: mancanza di competenze, ruoli ibridi difficili da trovare, gap di formazione. È un'analisi corretta. Ma incompleta.
 
-I dati parlano chiaro: il mercato del lavoro AI-related cresce a doppia cifra, le università corrono ad aggiornare i curricula, le grandi aziende investono in reskilling. Eppure la maggior parte dei progetti di intelligenza artificiale si arena. Non nei datacenter. Non nei modelli. Si arena nelle riunioni, nei processi decisionali, nelle conversazioni che non avvengono.
+I dati parlano chiaro: il mercato del lavoro AI-related cresce a doppia cifra, le università corrono ad aggiornare i curricula, le grandi aziende investono in reskilling. Eppure la maggior parte dei progetti di intelligenza artificiale si arena, e quasi mai per colpa dei datacenter o dei modelli. Si arena nelle riunioni, nei processi decisionali, nelle conversazioni che non avvengono.
 
 Noi lavoriamo con organizzazioni che hanno budget, talenti e intenzione. Quello che spesso manca non si trova su LinkedIn.
 
@@ -14,7 +14,7 @@ C'è una scena che vediamo quasi sempre, con piccole varianti. Un'azienda lancia
 
 La diagnosi standard è: resistenza al cambiamento. La cura standard è: più formazione, più change management, più comunicazione interna.
 
-Queste risposte non sono sbagliate. Sono insufficienti. Perché trattano il sintomo, non la causa.
+Queste risposte sono giuste ma insufficienti, perché trattano il sintomo e lasciano la causa dov'è.
 
 Il vero problema è che l'AI tocca qualcosa di molto più profondo delle competenze tecniche: tocca l'identità professionale delle persone. Chi sono io se una macchina fa quello che facevo io? Cosa vale la mia esperienza se un modello la replica in secondi? Queste domande non vengono mai dette ad alta voce. Ma guidano ogni comportamento.
 
@@ -33,7 +33,7 @@ Da quella conversazione è emerso un progetto di ridefinizione dei valori profes
 ## In sintesi (per chi deve decidere)
 
 - Le competenze AI si acquisiscono. La cultura che permette di usarle si costruisce, e richiede più tempo e più intenzione.
-- Il gap più pericoloso non è tra chi sa usare l'AI e chi no. È tra chi può dirlo apertamente e chi deve nasconderlo.
+- Il gap più pericoloso separa chi può dire apertamente che usa l'AI da chi deve nasconderlo. Quello tra chi la sa usare e chi no viene dopo.
 - Ogni organizzazione ha una narrativa implicita su cosa significa «lavorare bene». L'AI la mette in crisi. Ignorarla non la risolve.
 - I progetti AI che scalano hanno quasi sempre una cosa in comune: un leader che ha reso esplicita e legittima la conversazione sull'identità professionale.
 - Investire solo in formazione tecnica senza lavorare sulla cultura è come cambiare il motore di un'auto senza toccare il volante. Accelera, ma non sa dove andare.
@@ -49,13 +49,13 @@ Da quella conversazione è emerso un progetto di ridefinizione dei valori profes
 
 E una di queste domande riguarda il ruolo: [perché l'AI mette in crisi il ruolo come fonte di identità, e perché non è una questione di età](/magazine/ai-generazioni-identita).
 
-Se queste domande riguardano anche voi, è da qui che parte il workshop [Chi siamo con l'AI](/chi-siamo-con-l-ai): due mezze giornate con un gruppo eterogeneo per far emergere dove le persone sentono di poter prendere iniziativa con l'AI, cosa temono di perdere e cosa le frena.`;
+Se queste domande riguardano anche voi, da qui parte il workshop [Chi siamo con l'AI](/chi-siamo-con-l-ai): due mezze giornate con un gruppo eterogeneo per far emergere dove le persone sentono di poter prendere iniziativa con l'AI, cosa temono di perdere e cosa le frena.`;
 
 const CompetenzeAI = () => {
   return (
     <>
       <SEO
-        title="Non è (solo) un problema di competenze. L'AI e la cultura organizzativa."
+        title="Le competenze non bastano. L'AI e la cultura organizzativa."
         description="I progetti AI non si arenano nei datacenter, ma nelle riunioni e nelle conversazioni che non avvengono. Perché l'adozione dell'intelligenza artificiale è prima di tutto una questione di identità organizzativa."
         canonical="https://venturoconsulting.it/magazine/competenze-ai-cultura"
         alternateUrls={{
@@ -66,7 +66,7 @@ const CompetenzeAI = () => {
       />
       <ArticleLayout
         category="Cultura organizzativa"
-        title="Non è (solo) un problema di competenze. L'AI e la cultura organizzativa."
+        title="Le competenze non bastano. L'AI e la cultura organizzativa."
         subtitle="I progetti AI non si arenano nei datacenter, ma nelle riunioni e nelle conversazioni che non avvengono. L'adozione è prima di tutto una questione di identità."
         date="5 apr 2026"
         readTime="6 min"

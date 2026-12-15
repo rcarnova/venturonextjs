@@ -41,7 +41,7 @@ Perché aggiustare i numeri senza toccare la cultura produce compliance, non cam
 ## In sintesi
 
 - La Direttiva UE 2023/970 obbliga le aziende italiane a rendere pubblici criteri e fasce retributive entro giugno 2026.
-- Il gap retributivo non è solo una questione di stipendi: è il sintomo visibile di una distribuzione di potere e riconoscimento.
+- Il gap retributivo è il sintomo visibile di una distribuzione di potere e riconoscimento.
 - Correggere i numeri senza interrogare la cultura produce compliance, non cambiamento reale.
 - La trasparenza diventa un'opportunità solo per chi è disposto a guardare cosa c'è dietro i numeri.
 
@@ -65,7 +65,7 @@ const TrasparenzaSalariale = () => {
     <>
       <SEO
         title="Trasparenza salariale: lo specchio che le aziende non possono più evitare"
-        description="La Direttiva UE 2023/970 obbliga le aziende italiane a rendere pubblici i criteri retributivi entro giugno 2026. Ma il vero tema non sono i numeri: è la cultura che li ha generati."
+        description="La Direttiva UE 2023/970 obbliga le aziende italiane a rendere pubblici i criteri retributivi entro giugno 2026. Ma il tema vero è la cultura che ha generato quei numeri."
         canonical="https://venturoconsulting.it/magazine/trasparenza-salariale"
         alternateUrls={{
           it: "https://venturoconsulting.it/magazine/trasparenza-salariale",
@@ -76,7 +76,7 @@ const TrasparenzaSalariale = () => {
       <ArticleLayout
         category="Cultura organizzativa"
         title="Trasparenza salariale: lo specchio che le aziende non possono più evitare"
-        subtitle="La Direttiva UE 2023/970 non è solo compliance. È un'occasione per capire come pensa davvero la vostra organizzazione."
+        subtitle="Oltre alla compliance, la Direttiva UE 2023/970 offre un'occasione per capire come pensa davvero la vostra organizzazione."
         date="17 apr 2026"
         readTime="5 min"
         content={content}
