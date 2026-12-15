@@ -92,13 +92,13 @@ const ResponsabilitaNonSiDelega = () => {
               <p>Nelle organizzazioni sane le persone non aspettano che qualcuno assegni loro responsabilità. Le pretendono.</p>
 
               <p>
-                È un indicatore sottile ma preciso di come sta una cultura. Quando le persone vogliono essere responsabili di qualcosa — di un progetto, di una decisione, di un risultato — significa che si sentono abbastanza sicure da esporsi. Che sanno cosa succede se sbagliano, e ci stanno lo stesso.
+                È un indicatore sottile ma preciso di come sta una cultura. Quando le persone vogliono essere responsabili di qualcosa (un progetto, una decisione, un risultato) significa che si sentono abbastanza sicure da esporsi. Che sanno cosa succede se sbagliano, e ci stanno lo stesso.
               </p>
 
               <p>Quando invece nessuno alza la mano, il problema non è l'organigramma.</p>
 
               <p>
-                Il sintomo più comune è la vaghezza. Ruoli indefiniti, confini sfumati, decisioni che aspettano settimane senza che nessuno si muova. Tutti contribuiscono, nessuno decide. Si chiama collaborazione — ma spesso è qualcos'altro.
+                Il sintomo più comune è la vaghezza. Ruoli indefiniti, confini sfumati, decisioni che aspettano settimane senza che nessuno si muova. Tutti contribuiscono, nessuno decide. Si chiama collaborazione, ma spesso è qualcos'altro.
               </p>
 
               <p className="font-semibold">È paura.</p>
@@ -106,13 +106,13 @@ const ResponsabilitaNonSiDelega = () => {
               <p>O peggio: è convenienza.</p>
 
               <p>
-                C'è una dinamica che nelle organizzazioni esiste ma raramente viene nominata. Il capo vuole fare lui? Meglio così — non mi prendo la responsabilità, non rischio di sbagliare, non mi espongo. È una forma di collusione silenziosa che non produce conflitti visibili ma svuota lentamente l'organizzazione di energia e iniziativa.
+                C'è una dinamica che nelle organizzazioni esiste ma raramente viene nominata. Il capo vuole fare lui? Meglio così, non mi prendo la responsabilità, non rischio di sbagliare, non mi espongo. È una forma di collusione silenziosa che non produce conflitti visibili ma svuota lentamente l'organizzazione di energia e iniziativa.
               </p>
 
               <p>Nessuno la dichiara. Tutti la praticano.</p>
 
               <p>
-                Il risultato è un'organizzazione in cui le persone imparano che stare in ombra è più sicuro che esporsi. E quando questa diventa la regola non scritta — quando tutti sanno che così si fa — è diventata cultura.
+                Il risultato è un'organizzazione in cui le persone imparano che stare in ombra è più sicuro che esporsi. E quando questa diventa la regola non scritta, quando tutti sanno che così si fa, è diventata cultura.
               </p>
 
               <p className="font-semibold">E a quel punto nessuno la chiama più sbagliata.</p>

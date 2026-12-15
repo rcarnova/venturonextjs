@@ -80,8 +80,8 @@ const StudioMillerSection = () => {
         <div className="block lg:hidden">
           <p style={{ fontSize: 14, lineHeight: 1.7, color: "rgba(255,255,255,0.6)", margin: "0 0 24px" }}>
             Lo studio di branding da cui Venturo è nata. Produce i materiali
-            visivi dei progetti Venturo — libri aziendali, identità visive,
-            campagne interne — con standard da agenzia di marketing.
+            visivi dei progetti Venturo (libri aziendali, identità visive,
+            campagne interne) con standard da agenzia di marketing.
           </p>
           <a
             href="https://www.studiomiller.it"
@@ -165,8 +165,8 @@ const StudioMillerSection = () => {
               }}
             >
               Quando un progetto Venturo richiede materiali visivi che reggano il
-              confronto con la comunicazione esterna — libri aziendali, video,
-              identità visive, campagne di lancio interno — li produce Studio
+              confronto con la comunicazione esterna (libri aziendali, video,
+              identità visive, campagne di lancio interno) li produce Studio
               Miller con standard da agenzia di marketing.
             </p>
 

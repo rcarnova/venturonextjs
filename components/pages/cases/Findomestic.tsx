@@ -28,7 +28,7 @@ const Findomestic = () => {
         ]}
         challenge={{
           description:
-            "Con la crescita dei social — in particolare Facebook — Findomestic si è trovata come molte aziende finance a gestire richieste di assistenza clienti attraverso canali pubblici. Il team marketing, che gestiva i social, diventava primo interlocutore per richieste che richiedevano l'intervento dell'assistenza vera e propria. Il problema: quando l'assistenza interveniva, usava un linguaggio corporate formale e procedurale che stonava con il tono conversazionale dei social, creando incoerenza percepita dalla community e abbassando il trust.",
+            "Con la crescita dei social, in particolare Facebook, Findomestic si è trovata come molte aziende finance a gestire richieste di assistenza clienti attraverso canali pubblici. Il team marketing, che gestiva i social, diventava primo interlocutore per richieste che richiedevano l'intervento dell'assistenza vera e propria. Il problema: quando l'assistenza interveniva, usava un linguaggio corporate formale e procedurale che stonava con il tono conversazionale dei social, creando incoerenza percepita dalla community e abbassando il trust.",
           problems: [
             "Collision linguistica: assistenza formale vs social conversazionale",
             "Team marketing primo interlocutore senza competenze tecniche assistenza",
@@ -41,7 +41,7 @@ const Findomestic = () => {
           {
             title: "Workshop linguaggio unificato (2 giorni)",
             description:
-              "Due giorni intensivi con team assistenza clienti E team social insieme — non separati. Non abbiamo chiesto 'qual è il vostro tone of voice?', ma 'raccontate l'ultima volta che avete risposto a un cliente arrabbiato in pubblico: cosa avreste voluto dire? cosa avete detto? cosa vi ha bloccato?'. Emerse le frizioni reali: assistenza temeva di essere 'troppo informale', social temeva di sembrare 'freddo' come assistenza.",
+              "Due giorni intensivi con team assistenza clienti E team social insieme, non separati. Non abbiamo chiesto 'qual è il vostro tone of voice?', ma 'raccontate l'ultima volta che avete risposto a un cliente arrabbiato in pubblico: cosa avreste voluto dire? cosa avete detto? cosa vi ha bloccato?'. Emerse le frizioni reali: assistenza temeva di essere 'troppo informale', social temeva di sembrare 'freddo' come assistenza.",
           },
           {
             title: "Co-creazione regole di ingaggio",

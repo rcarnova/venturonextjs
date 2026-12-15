@@ -163,9 +163,9 @@ const Toolkit = () => {
                 guida o presidia l'identità di un'organizzazione.
               </p>
               <p>
-                Si articola in due parti complementari. La prima — <strong>narrativa</strong> — usa otto
+                Si articola in due parti complementari. La prima, <strong>narrativa</strong>, usa otto
                 domande oblique ispirate al modello di Edgar Schein per far emergere la cultura reale, non
-                quella dichiarata. La seconda — <strong>quantitativa</strong> — propone 24 affermazioni su sei
+                quella dichiarata. La seconda, <strong>quantitativa</strong>, propone 24 affermazioni su sei
                 dimensioni chiave della salute culturale.
               </p>
               <p>
@@ -196,7 +196,7 @@ const Toolkit = () => {
         <main className="pt-32 pb-20">
           <div className="max-w-3xl mx-auto px-5 md:px-8">
             <p className="text-xs font-mono uppercase tracking-widest text-muted-foreground mb-4">
-              Parte 1 di 2 — Otto domande narrative
+              Parte 1 di 2: otto domande narrative
             </p>
             <h2
               className="text-3xl md:text-4xl font-bold mb-8"
@@ -258,7 +258,7 @@ const Toolkit = () => {
         <main className="pt-32 pb-20">
           <div className="max-w-3xl mx-auto px-5 md:px-8">
             <p className="text-xs font-mono uppercase tracking-widest text-muted-foreground mb-4">
-              Parte 2 di 2 — 24 affermazioni su 6 dimensioni
+              Parte 2 di 2: 24 affermazioni su 6 dimensioni
             </p>
             <h2
               className="text-3xl md:text-4xl font-bold mb-8"

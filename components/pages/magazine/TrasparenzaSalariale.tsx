@@ -30,7 +30,7 @@ Sono la superficie di una cultura.
 
 Quando un'azienda scopre il proprio gap retributivo, si trova davanti a una scelta.
 
-Può trattarlo come un problema tecnico da correggere in fretta — riallineare le buste paga, sistemare i numeri, archiviare la pratica.
+Può trattarlo come un problema tecnico da correggere in fretta: riallineare le buste paga, sistemare i numeri, archiviare la pratica.
 
 Oppure può usarlo come punto di partenza per capire come pensa davvero la propria organizzazione: chi promuove e perché, quali comportamenti vengono premiati, quali silenzi vengono tollerati.
 
@@ -48,7 +48,7 @@ Perché aggiustare i numeri senza toccare la cultura produce compliance, non cam
 ## Cosa fare
 
 1. State trattando la nuova normativa come un adempimento amministrativo o come un'occasione per rileggere la vostra organizzazione?
-2. Sapete spiegare — non giustificare — perché certe posizioni sono retribuite in un certo modo?
+2. Sapete spiegare, non giustificare, perché certe posizioni sono retribuite in un certo modo?
 3. Quando guardate chi è arrivato in alto, riuscite a riconoscere i pattern di chi non ci è arrivato?
 4. Le persone che lavorano con voi capirebbero le vostre scelte retributive se le vedessero pubblicate domani?
 
@@ -56,7 +56,7 @@ Perché aggiustare i numeri senza toccare la cultura produce compliance, non cam
 
 La trasparenza salariale arriverà. Per tutti, allo stesso modo.
 
-La domanda che ci facciamo — e che facciamo alle aziende con cui lavoriamo — è questa:
+La domanda che ci facciamo, e che facciamo alle aziende con cui lavoriamo, è questa:
 
 > Siete pronti a guardare cosa c'è dietro quei numeri?`;
 

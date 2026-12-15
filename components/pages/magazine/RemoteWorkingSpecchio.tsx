@@ -12,9 +12,9 @@ La Banca d'Italia, in collaborazione con ENEA, ha pubblicato a gennaio 2026 uno 
 
 ## Il remote non crea problemi. Li rivela.
 
-Il lavoro ibrido ha reso visibile qualcosa che esisteva già: il rapporto che le persone hanno con il proprio lavoro. Quando il lavoro è vissuto come obbligo — e non come traiettoria — la logica diventa semplice: vendo il minimo tempo necessario. Il remote non produce questo atteggiamento. Lo amplifica. Gli dà struttura.
+Il lavoro ibrido ha reso visibile qualcosa che esisteva già: il rapporto che le persone hanno con il proprio lavoro. Quando il lavoro è vissuto come obbligo, e non come traiettoria, la logica diventa semplice: vendo il minimo tempo necessario. Il remote non produce questo atteggiamento. Lo amplifica. Gli dà struttura.
 
-La domanda che poche organizzazioni si fanno è questa: le persone sanno rispondere a "cosa vuol dire essere bravi qui"? Sanno tracciare il valore che stanno creando? Sanno cosa imparano — e se quello che imparano vale qualcosa anche altrove?
+La domanda che poche organizzazioni si fanno è questa: le persone sanno rispondere a "cosa vuol dire essere bravi qui"? Sanno tracciare il valore che stanno creando? Sanno cosa imparano, e se quello che imparano vale qualcosa anche altrove?
 
 Se la risposta è no, il purpose aziendale non risolve nulla. Anzi, peggiora le cose: crea disillusione nelle persone che ci credono davvero.
 
@@ -30,28 +30,28 @@ Servono criteri operativi e comportamenti osservabili al posto di un generico "d
 
 La prima è che le aspettative siano specifiche, non generiche. Dire "vogliamo persone proattive" è poco: bisogna dire cosa significa proattività in quel contesto: quali decisioni ci si aspetta vengano prese autonomamente, su cosa vale la pena alzare la mano, quando aspettarsi feedback e di che tipo.
 
-La seconda è che il valore venga definito dal team, non imposto dall'alto. Una review trimestrale in cui ci si chiede: cosa ha creato più impatto in questi mesi? Cosa cambia, alla luce di questo? Il manager porta vincoli e contesto — non la risposta.
+La seconda è che il valore venga definito dal team, non imposto dall'alto. Una review trimestrale in cui ci si chiede: cosa ha creato più impatto in questi mesi? Cosa cambia, alla luce di questo? Il manager porta vincoli e contesto, non la risposta.
 
 La terza è la responsabilizzazione che emerge dall'interdipendenza visibile. Le persone si sentono responsabili quando sanno che altri dipendono da loro e vedono l'effetto del proprio lavoro. Non perché sono pagate per esserlo.
 
 ## In sintesi (per chi deve decidere)
 
-- Il remote rivela il grado di senso che le persone trovano nel proprio lavoro — non lo crea.
+- Il remote rivela il grado di senso che le persone trovano nel proprio lavoro, non lo crea.
 - Il purpose aziendale astratto non sostituisce la chiarezza su cosa significa fare bene il proprio ruolo.
-- La presenza fisica come proxy dell'impegno è già finita — che lo si ammetta o no.
+- La presenza fisica come proxy dell'impegno è già finita, che lo si ammetta o no.
 - La responsabilizzazione forzata non funziona: emerge dall'interdipendenza visibile.
 - Investire in cultura della performance significa definire criteri, non aumentare il controllo.
 
 ## Cosa fare (prima di decidere sulla policy ibrida)
 
-1. Nella vostra organizzazione, esiste una descrizione operativa di cosa distingue chi lavora bene da chi lavora male — per ogni ruolo?
+1. Nella vostra organizzazione, esiste una descrizione operativa di cosa distingue chi lavora bene da chi lavora male, per ogni ruolo?
 2. Le persone sanno tracciare il valore che creano, o lo deducono solo dal feedback annuale?
 3. Quello che le persone imparano qui è spendibile anche fuori? Lo sanno?
 4. Se domani un collaboratore vi chiedesse "su cosa sarò premiato?", sapreste rispondere in modo specifico?
 
 ---
 
-Il lavoro ibrido ha reso visibile qualcosa che esisteva già. Le organizzazioni che lo affrontano come problema di policy stanno guardando nel posto sbagliato. Quelle che lo usano come leva per ripensare come si crea e si riconosce il valore — quelle stanno costruendo qualcosa che dura.
+Il lavoro ibrido ha reso visibile qualcosa che esisteva già. Le organizzazioni che lo affrontano come problema di policy stanno guardando nel posto sbagliato. Quelle che lo usano come leva per ripensare come si crea e si riconosce il valore, quelle stanno costruendo qualcosa che dura.
 
 > Fonte: Banca d'Italia / ENEA, *"L'impatto ambientale del lavoro da remoto: evidenze da un'indagine condotta in Banca d'Italia"*, QEF n. 999, Gennaio 2026.`;
 

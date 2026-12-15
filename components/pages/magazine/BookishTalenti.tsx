@@ -10,11 +10,11 @@ Il segnale che le organizzazioni stanno perdendo è questo: i talenti più inter
 
 ## La distanza silenziosa
 
-Il problema che vediamo ripetersi nelle organizzazioni è sottile ma costoso. Le aziende investono in employer branding costruito su valori dichiarati — innovazione, crescita, inclusione — senza mai chiedersi se quegli stessi valori abbiano una forma riconoscibile nella vita quotidiana delle persone. Il risultato è una distanza silenziosa tra ciò che si comunica all'esterno e ciò che si vive all'interno.
+Il problema che vediamo ripetersi nelle organizzazioni è sottile ma costoso. Le aziende investono in employer branding costruito su valori dichiarati (innovazione, crescita, inclusione) senza mai chiedersi se quegli stessi valori abbiano una forma riconoscibile nella vita quotidiana delle persone. Il risultato è una distanza silenziosa tra ciò che si comunica all'esterno e ciò che si vive all'interno.
 
 Questa distanza non esplode. Si sedimenta. Si manifesta in riunioni dove nessuno fa domande difficili, in onboarding che non trasmettono nessuna storia vera, in conversazioni tra manager e collaboratori che rimangono sempre in superficie. L'organizzazione parla, ma non dice nulla che valga la pena ascoltare.
 
-Il paradosso è che molte di queste aziende hanno una cultura reale — ricca, complessa, a volte contraddittoria. Ma non la conoscono. Non l'hanno mai resa visibile a se stesse. E quindi non possono trasmetterla, né usarla come leva per attrarre chi cerca esattamente quello.
+Il paradosso è che molte di queste aziende hanno una cultura reale: ricca, complessa, a volte contraddittoria. Ma non la conoscono. Non l'hanno mai resa visibile a se stesse. E quindi non possono trasmetterla, né usarla come leva per attrarre chi cerca esattamente quello.
 
 ## Una storia dal Nord-Est
 
@@ -22,7 +22,7 @@ Qualche mese fa abbiamo lavorato con un'azienda manifatturiera del Nord-Est. Ses
 
 Abbiamo fatto una cosa semplice: abbiamo chiesto a venti persone, dall'operaio con trent'anni di anzianità al neolaureato entrato sei mesi prima, di raccontarci un momento in cui avevano capito davvero dove lavoravano. Volevamo una scena precisa, non l'elenco dei valori. Quello che è emerso era potente, specifico, irripetibile: storie di decisioni prese controcorrente, di errori ammessi pubblicamente dal fondatore, di rituali informali che nessuno aveva mai scritto da nessuna parte.
 
-Quella non era una brochure. Era un'identità. E quando l'abbiamo restituita all'organizzazione — in forma di linguaggio, di domande, di narrazioni da usare nei processi di selezione e nei momenti interni — qualcosa si è spostato. Le persone si sono riconosciute. E chi era fuori ha capito se voleva davvero entrare.
+Quella non era una brochure. Era un'identità. E quando l'abbiamo restituita all'organizzazione, in forma di linguaggio, di domande, di narrazioni da usare nei processi di selezione e nei momenti interni, qualcosa si è spostato. Le persone si sono riconosciute. E chi era fuori ha capito se voleva davvero entrare.
 
 ## In sintesi, per chi deve decidere
 
@@ -32,10 +32,10 @@ Quella non era una brochure. Era un'identità. E quando l'abbiamo restituita all
 - Il "non detto" dentro un'organizzazione è spesso il dato più strategico che nessuno ha ancora letto.
 - Le aziende che sapranno nominare la propria identità avranno un vantaggio competitivo reale nei prossimi anni, non solo nella comunicazione ma nel trattenere chi vale.
 
-## Cosa fare — domande per chi guida
+## Cosa fare: domande per chi guida
 
 - Se chiedessimo a cinque persone del vostro team di raccontare un momento che definisce la cultura dell'azienda, le risposte si assomiglierebbero?
-- Quanto di ciò che comunicate all'esterno è riconoscibile — senza mediazione — da chi lavora già dentro?
+- Quanto di ciò che comunicate all'esterno è riconoscibile, senza mediazione, da chi lavora già dentro?
 - Esistono storie, rituali o abitudini informali nella vostra organizzazione che nessuno ha mai trasformato in linguaggio consapevole?
 - Il vostro processo di selezione filtra le persone per competenze o anche per affinità culturale reale?
 

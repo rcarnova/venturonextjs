@@ -40,7 +40,7 @@ export const lumenQuestions: { id: string; title: string; prompt: string; placeh
     id: "nuovo-collega",
     title: "Il nuovo collega",
     prompt:
-      "Cosa imparerà davvero un nuovo collega nei suoi primi tre mesi — al di là dell'onboarding ufficiale?",
+      "Cosa imparerà davvero un nuovo collega nei suoi primi tre mesi, al di là dell'onboarding ufficiale?",
     placeholder: "Cosa si trasmette nei corridoi, nelle pause, nei silenzi…",
   },
   {

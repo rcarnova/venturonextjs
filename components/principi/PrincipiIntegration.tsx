@@ -11,11 +11,11 @@ const copy = {
     intro: "Questi libri sono i fondamenti del nostro modo di lavorare. E il nostro approccio distintivo nasce esattamente dall'aver messo insieme mondi che raramente dialogano.",
     pillars: [
       { bold: "Brand strategy", rest: " (Aaker, Neumeier, Olins) ci ha insegnato che le promesse vanno mantenute dall'interno, non dichiarate dall'esterno." },
-      { bold: "Organizational culture", rest: " (Schein, Laloux, Lencioni, Kotter) ci ha mostrato come funzionano davvero le organizzazioni — a tre livelli, con assunzioni invisibili che guidano tutto." },
-      { bold: "Design thinking & innovation", rest: " (Brown, Kelley) ci ha dato il metodo — ascolto, co-progettazione, prototipazione, iterazione." },
-      { bold: "Behavioral science", rest: " (Kahneman, Taleb, Heath) ci ha spiegato come le persone pensano, decidono, raccontano — e perché le storie rivelano più dei questionari." },
+      { bold: "Organizational culture", rest: " (Schein, Laloux, Lencioni, Kotter) ci ha mostrato come funzionano davvero le organizzazioni: a tre livelli, con assunzioni invisibili che guidano tutto." },
+      { bold: "Design thinking & innovation", rest: " (Brown, Kelley) ci ha dato il metodo: ascolto, co-progettazione, prototipazione, iterazione." },
+      { bold: "Behavioral science", rest: " (Kahneman, Taleb, Heath) ci ha spiegato come le persone pensano, decidono, raccontano, e perché le storie rivelano più dei questionari." },
     ],
-    closing: "Venturo esiste perché abbiamo capito una cosa semplice: la cultura organizzativa è la promessa di brand interna. E se quella promessa non regge, nessuna comunicazione esterna salverà l'employer branding, nessun tool salverà l'innovazione, nessuna policy salverà la retention.\n\nLavoriamo sull'infrastruttura della promessa — e usiamo questi principi per farlo.",
+    closing: "Venturo esiste perché abbiamo capito una cosa semplice: la cultura organizzativa è la promessa di brand interna. E se quella promessa non regge, nessuna comunicazione esterna salverà l'employer branding, nessun tool salverà l'innovazione, nessuna policy salverà la retention.\n\nLavoriamo sull'infrastruttura della promessa, e usiamo questi principi per farlo.",
   },
   en: {
     label: "Our method",

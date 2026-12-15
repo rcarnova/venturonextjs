@@ -11,7 +11,7 @@ const copy = {
     label: "I nostri principi",
     headline: ["Non ci siamo", "inventati"],
     highlightWord: "niente",
-    body: "Applichiamo principi consolidati in modo originale. Venturo nasce dall'incontro di brand strategy, organizational culture e design thinking — tre mondi che raramente dialogano tra loro.",
+    body: "Applichiamo principi consolidati in modo originale. Venturo nasce dall'incontro di brand strategy, organizational culture e design thinking: tre mondi che raramente dialogano tra loro.",
     
   },
   en: {

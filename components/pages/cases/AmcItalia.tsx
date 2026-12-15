@@ -27,7 +27,7 @@ const AmcItalia = () => {
         ]}
         challenge={{
           description:
-            "AMC Italia doveva trasferire sede. La domanda non era dove mettere le scrivanie, ma come usare il trasloco per cambiare davvero il modo di lavorare. L'obiettivo era trasformare un progetto di facilities in una leva di trasformazione organizzativa — senza che le persone lo vivessero come un cambiamento calato dall'alto.",
+            "AMC Italia doveva trasferire sede. La domanda non era dove mettere le scrivanie, ma come usare il trasloco per cambiare davvero il modo di lavorare. L'obiettivo era trasformare un progetto di facilities in una leva di trasformazione organizzativa: senza che le persone lo vivessero come un cambiamento calato dall'alto.",
           problems: [
             "Abitudini di lavoro consolidate difficili da modificare",
             "Rischio di intervento puramente estetico senza impatto culturale",
@@ -49,7 +49,7 @@ const AmcItalia = () => {
           {
             title: "Emersione dei valori",
             description:
-              "Sessioni di design thinking con tutti i dipendenti per identificare cosa doveva caratterizzare la nuova organizzazione. Quattro valori emersi dal gruppo — Leggerezza, Comunicazione, Innovazione, Squadra — sono diventati i principi guida del progetto: ogni scelta di spazio, strumento e processo è stata verificata rispetto a questi quattro criteri.",
+              "Sessioni di design thinking con tutti i dipendenti per identificare cosa doveva caratterizzare la nuova organizzazione. Quattro valori emersi dal gruppo (Leggerezza, Comunicazione, Innovazione, Squadra) sono diventati i principi guida del progetto: ogni scelta di spazio, strumento e processo è stata verificata rispetto a questi quattro criteri.",
             image: {
               src: "/images/cases/amc-italia/workshop-valori.jpg",
               alt: "Workshop di value assimilation con i dipendenti AMC Italia",

@@ -12,7 +12,7 @@ const content = `Negli ultimi anni gli strumenti per ascoltare le organizzazioni
 
 Avere dati migliori non cambia automaticamente il modo in cui un'organizzazione reagisce a quello che sente. E qui c'è un pattern che si ripete da anni, indipendentemente dagli strumenti usati.
 
-Le survey di clima — quelle classiche, da quarantamila euro — lo dimostrano bene. Tutti le fanno. Poche organizzazioni ci fanno qualcosa di concreto nei mesi successivi. Il risultato finisce spesso in un cassetto, o diventa il pretesto per un corso di formazione che nessuno aveva chiesto.
+Le survey di clima (quelle classiche, da quarantamila euro) lo dimostrano bene. Tutti le fanno. Poche organizzazioni ci fanno qualcosa di concreto nei mesi successivi. Il risultato finisce spesso in un cassetto, o diventa il pretesto per un corso di formazione che nessuno aveva chiesto.
 
 L'AI abbassa il costo di quella operazione. Non cambia il comportamento di chi riceve i risultati.
 
@@ -32,7 +32,7 @@ In quei contesti ho quasi sempre proposto la stessa cosa:
 
 Una conversazione strutturata, facilitata, ma reale.
 
-Non per risolvere tutto — spesso non ci sono soluzioni immediate — ma per creare uno spazio in cui le persone si sentano viste e il punto di vista dell'altro possa entrare in gioco.
+Non per risolvere tutto (spesso non ci sono soluzioni immediate), ma per creare uno spazio in cui le persone si sentano viste e il punto di vista dell'altro possa entrare in gioco.
 
 Funziona. Anche quando non ci sono risposte pronte.
 
@@ -45,9 +45,9 @@ Funziona. Anche quando non ci sono risposte pronte.
 - Le tensioni vengono misurate, ma non attraversate
 - L'ascolto senza dialogo crea frustrazione, non fiducia
 
-## Ascolto e dialogo non si escludono — si completano
+## Ascolto e dialogo non si escludono: si completano
 
-Gli strumenti di ascolto — anche quelli basati su AI — ci dicono dove guardare. Ci aiutano a capire dove c'è tensione, dove qualcosa non funziona, dove vale la pena intervenire.
+Gli strumenti di ascolto, anche quelli basati su AI, ci dicono dove guardare. Ci aiutano a capire dove c'è tensione, dove qualcosa non funziona, dove vale la pena intervenire.
 
 **Ma il passo successivo è umano.**
 

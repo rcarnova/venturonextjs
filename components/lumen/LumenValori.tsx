@@ -50,7 +50,7 @@ const LumenValori = () => (
       <AnimatedSection delay={300}>
         <div className="space-y-4 text-foreground leading-relaxed mb-10">
           <p>
-            Lumen aiuta le organizzazioni a misurare lo scarto tra promessa e realtà — non con
+            Lumen aiuta le organizzazioni a misurare lo scarto tra promessa e realtà, non con
             punteggi numerici ma attraverso le storie che le persone raccontano.
           </p>
           <p>
@@ -68,13 +68,13 @@ const LumenValori = () => (
           <p className="font-bold text-sm mb-3">Perché Venturo sa leggere questa tensione</p>
           <div className="space-y-3 text-muted-foreground text-sm leading-relaxed">
             <p>
-              Noi di Venturo veniamo dalla strategia di brand — sappiamo cosa vuol dire sostenere
+              Noi di Venturo veniamo dalla strategia di brand: sappiamo cosa vuol dire sostenere
               una promessa di brand, come si progetta, quando regge e quando crolla.
             </p>
             <p>
               Lo stesso vale per la cultura organizzativa. Abbiamo visto campagne di employer branding
               fallire perché la cultura interna non sosteneva la narrativa esterna. Ora lavoriamo
-              dall'altra parte — aiutiamo le organizzazioni a costruire culture che sostengono le loro promesse.
+              dall'altra parte: aiutiamo le organizzazioni a costruire culture che sostengono le loro promesse.
             </p>
           </div>
         </div>

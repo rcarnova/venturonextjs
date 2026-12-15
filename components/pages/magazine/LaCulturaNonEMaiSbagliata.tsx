@@ -94,7 +94,7 @@ const LaCulturaNonEMaiSbagliata = () => {
 
               <p>
                 Aziende in cui si accettano cose oggettivamente sbagliate. Situazioni
-                paradossali dove tutti sanno che così non si fa — e nonostante questo,
+                paradossali dove tutti sanno che così non si fa, e nonostante questo,
                 si fa lo stesso. Una forza a cui nessuno riesce a dire basta.
               </p>
 
@@ -105,7 +105,7 @@ const LaCulturaNonEMaiSbagliata = () => {
 
               <p>
                 Alcuni attori creano una piccola coda davanti a un divisore con un
-                cordoncino — avete presente quello che si usa a teatro prima
+                cordoncino: avete presente quello che si usa a teatro prima
                 dell'apertura? Nel giro di pochi minuti si forma una fila sempre più
                 lunga di persone che non hanno la minima idea di cosa stiano aspettando.
                 Non lo sanno perché non esiste. Ma si fermano lo stesso. Perché si sono
@@ -143,8 +143,8 @@ const LaCulturaNonEMaiSbagliata = () => {
               </p>
 
               <p>
-                Questo blog nasce per esplorare quella domanda. Con tre voci diverse —
-                cultura, narrazione, forma — perché il modo in cui un'organizzazione
+                Questo blog nasce per esplorare quella domanda. Con tre voci diverse
+                (cultura, narrazione, forma) perché il modo in cui un'organizzazione
                 funziona non si capisce da un'angolazione sola.
               </p>
 

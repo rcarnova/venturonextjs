@@ -53,7 +53,7 @@ const CasesSection = () => {
 
                 {/* Body */}
                 <p className="text-muted-foreground leading-relaxed">
-                  EVP, Talent Personas e video employer branding per la divisione top management di Randstad. Un lavoro che parte dall'interno — dalla cultura del team — per costruire una proposta di valore credibile verso il mercato.
+                  EVP, Talent Personas e video employer branding per la divisione top management di Randstad. Un lavoro che parte dall'interno, dalla cultura del team, per costruire una proposta di valore credibile verso il mercato.
                 </p>
 
                 {/* CTA */}

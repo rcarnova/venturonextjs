@@ -16,7 +16,7 @@ Budget e strategia ci sono. Manca la presenza.
 
 - Mancano leader che si mostrano per quello che sono davvero.
 - Mancano valori che escono dalla policy ed entrano nelle conversazioni di corridoio.
-- Manca un'identità che le persone possano sentire — non solo leggere sul sito.
+- Manca un'identità che le persone possano sentire, non solo leggere sul sito.
 
 ## Sapere perché si lotta
 
@@ -26,7 +26,7 @@ Larbi ha anche detto qualcosa che ci riguarda tutti:
 
 Noi ci occupiamo di cultura organizzativa. E la domanda che facciamo sempre alle aziende con cui lavoriamo è questa: le vostre persone sanno perché stanno lottando?
 
-Perché se la risposta è no — o peggio, se la risposta è diversa da individuo a individuo — allora l'employer branding che costruirete sarà una facciata. Bella. Vuota. Temporanea.
+Perché se la risposta è no, o peggio, se la risposta è diversa da individuo a individuo, allora l'employer branding che costruirete sarà una facciata. Bella. Vuota. Temporanea.
 
 ## L'identità non si progetta. Emerge.
 

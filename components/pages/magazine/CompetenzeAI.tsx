@@ -24,7 +24,7 @@ Qualche mese fa, in un workshop con il team marketing di un'azienda manifatturie
 
 Silenzio. Poi, piano, qualcuno ha detto: «Mi sono sentito un impostore. Come se stessi barando.»
 
-Era una content manager con dodici anni di esperienza. Bravissima. Usava già l'AI ogni giorno. Ma lo faceva di nascosto, quasi con vergogna, perché nella cultura di quell'azienda — mai dichiarata, mai scritta da nessuna parte — il valore professionale era misurato sulla fatica visibile. Sul tempo dedicato. Sul sudore artigianale.
+Era una content manager con dodici anni di esperienza. Bravissima. Usava già l'AI ogni giorno. Ma lo faceva di nascosto, quasi con vergogna, perché nella cultura di quell'azienda, mai dichiarata, mai scritta da nessuna parte, il valore professionale era misurato sulla fatica visibile. Sul tempo dedicato. Sul sudore artigianale.
 
 L'AI non era un problema di competenze. Era un problema di identità organizzativa non elaborata.
 

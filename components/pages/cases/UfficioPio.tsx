@@ -28,7 +28,7 @@ const UfficioPio = () => {
         ]}
         challenge={{
           description:
-            "L'Ufficio Pio, storica organizzazione torinese di contrasto alla povertà attiva dal 1595, affrontava un problema profondo: il nome della loro area strategica — 'Area Contrasto della Povertà' — trasmetteva assistenzialismo passivo invece di protagonismo attivo. Gli operatori si sentivano bloccati tra il peso della storia (oltre 400 anni) e la voglia di cambiare. I beneficiari venivano percepiti come 'persone da aiutare' invece che 'protagonisti del proprio futuro'.",
+            "L'Ufficio Pio, storica organizzazione torinese di contrasto alla povertà attiva dal 1595, affrontava un problema profondo: il nome della loro area strategica, 'Area Contrasto della Povertà', trasmetteva assistenzialismo passivo invece di protagonismo attivo. Gli operatori si sentivano bloccati tra il peso della storia (oltre 400 anni) e la voglia di cambiare. I beneficiari venivano percepiti come 'persone da aiutare' invece che 'protagonisti del proprio futuro'.",
           problems: [
             "Nome istituzionale che rinforzava stigma e vittimizzazione",
             "Team diviso tra staticità storica e desiderio di movimento",

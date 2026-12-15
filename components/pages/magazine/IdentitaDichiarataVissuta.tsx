@@ -4,13 +4,13 @@ import ArticleLayout from "@/components/ArticleLayout";
 
 const content = `C'è un numero che circola spesso nelle conversazioni sulla cultura aziendale: il 72% dei dipendenti afferma di non capire la strategia dell'organizzazione in cui lavora. Non perché la strategia non esista. Ma perché il messaggio che la porta non regge alla prova del corridoio, della riunione informale, della pausa caffè. Viene dichiarato in un documento, poi scompare.
 
-Noi lavoriamo ogni giorno con aziende che investono in comunicazione esterna — siti, campagne, brand identity — e contemporaneamente trascurano la coerenza più importante: quella tra ciò che dichiarano di essere e ciò che le persone al loro interno effettivamente vivono. È un cortocircuito silenzioso. Costoso. Spesso invisibile fino a quando non produce danno.
+Noi lavoriamo ogni giorno con aziende che investono in comunicazione esterna (siti, campagne, brand identity) e contemporaneamente trascurano la coerenza più importante: quella tra ciò che dichiarano di essere e ciò che le persone al loro interno effettivamente vivono. È un cortocircuito silenzioso. Costoso. Spesso invisibile fino a quando non produce danno.
 
 Allineare i font o scegliere una palette colori coerente non basta. Il tema è più profondo: la distanza tra l'identità proclamata e l'identità vissuta.
 
 ## Il pattern che si ripete
 
-Il pattern che vediamo ripetersi è questo: un'organizzazione definisce i propri valori — spesso in un workshop, spesso con un consulente, spesso con buone intenzioni — li traduce in slide e li pubblica sul sito. Poi torna alla normalità. I valori restano lì, incorniciati nel portale HR, mentre dentro l'azienda si parla un'altra lingua. Una lingua fatta di non detti, di gerarchie informali, di riunioni in cui le decisioni vere avvengono dopo la riunione ufficiale.
+Il pattern che vediamo ripetersi è questo: un'organizzazione definisce i propri valori, spesso in un workshop, spesso con un consulente, spesso con buone intenzioni, li traduce in slide e li pubblica sul sito. Poi torna alla normalità. I valori restano lì, incorniciati nel portale HR, mentre dentro l'azienda si parla un'altra lingua. Una lingua fatta di non detti, di gerarchie informali, di riunioni in cui le decisioni vere avvengono dopo la riunione ufficiale.
 
 Lo diciamo senza cinismo: è anatomia organizzativa. Ogni sistema umano produce una cultura, lo voglia o no. La domanda utile è un'altra: "la cultura che produciamo ogni giorno assomiglia a quella che diciamo di avere?"
 
