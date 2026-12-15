@@ -4,7 +4,7 @@ import ArticleLayout from "@/components/ArticleLayout";
 
 const content = `L'anno scorso abbiamo trovato in un cassetto della sala riunioni di un cliente un manuale di brand del 2009. Copertina rigida, carta patinata, 140 pagine. Dentro c'erano tavole cromatiche con codici Pantone, regole tipografiche, esempi di "uso scorretto del logo" con grandi X rosse sopra. Una cosa bella, davvero. Un artefatto.
 
-L'azienda nel frattempo aveva cambiato tre volte la palette colori, aveva aperto TikTok, Instagram e un canale YouTube, e nessuno — dico nessuno — aveva aperto quel manuale negli ultimi cinque anni. Era diventato una reliquia. Una dichiarazione d'intenti che il mondo aveva reso obsoleta prima ancora che si asciugasse l'inchiostro.
+L'azienda nel frattempo aveva cambiato tre volte la palette colori, aveva aperto TikTok, Instagram e un canale YouTube, e nessuno, dico nessuno, aveva aperto quel manuale negli ultimi cinque anni. Era diventato una reliquia. Una dichiarazione d'intenti che il mondo aveva reso obsoleta prima ancora che si asciugasse l'inchiostro.
 
 Ecco la cosa che ci ha colpito davvero: quella non era negligenza. Era sopravvivenza.
 
@@ -12,11 +12,11 @@ Ecco la cosa che ci ha colpito davvero: quella non era negligenza. Era sopravviv
 
 I brand tradizionali nascevano in un mondo a bassa frequenza. Pochi touchpoint, media controllati, comunicazione monodirezionale. In quel contesto, un manuale rigido era intelligente: garantiva coerenza in un sistema dove le variabili erano poche e prevedibili.
 
-Oggi il contesto è cambiato radicalmente. Un brand vive su decine di superfici diverse ogni giorno — una storia Instagram, una risposta in un commento, una mail automatica, un packaging, un evento dal vivo, una collaborazione con un creator che ha la sua estetica. Se proviamo a governare tutto questo con un manuale del 2009, non otteniamo coerenza: otteniamo paralisi.
+Oggi il contesto è cambiato radicalmente. Un brand vive su decine di superfici diverse ogni giorno: una storia Instagram, una risposta in un commento, una mail automatica, un packaging, un evento dal vivo, una collaborazione con un creator che ha la sua estetica. Se proviamo a governare tutto questo con un manuale del 2009, non otteniamo coerenza: otteniamo paralisi.
 
 Il problema non è che le aziende abbiano smesso di curare la propria identità. Il problema è che il branding come disciplina si è evoluto, ma molti sistemi organizzativi non l'hanno seguito.
 
-Esiste un pattern che vediamo ripetersi: le organizzazioni costruiscono sistemi di identità come se stessero progettando una cattedrale — solida, immobile, pensata per durare secoli. Ma oggi un brand deve funzionare più come un organismo vivente: ha un DNA riconoscibile, ma si adatta, risponde agli stimoli, cambia forma senza perdere sé stesso.
+Esiste un pattern che vediamo ripetersi: le organizzazioni costruiscono sistemi di identità come se stessero progettando una cattedrale, solida, immobile, pensata per durare secoli. Ma oggi un brand deve funzionare più come un organismo vivente: ha un DNA riconoscibile, ma si adatta, risponde agli stimoli, cambia forma senza perdere sé stesso.
 
 ## Identità come cultura, non come stile
 
@@ -39,7 +39,7 @@ Quando un community manager sa rispondere a una crisi sui social in modo riconos
 1. Quando avete aggiornato per l'ultima volta non il manuale, ma la *conversazione interna* su cosa rappresenta il vostro brand?
 2. Quante persone del vostro team saprebbero spiegare il posizionamento del brand senza leggere da un documento?
 3. Riuscite a distinguere nelle vostre linee guida ciò che è *principio non negoziabile* da ciò che è *preferenza stilistica modificabile*?
-4. Avete mai chiesto a chi sta in prima linea — commerciali, customer care, social manager — se le vostre regole di brand li aiutano o li frenano?
+4. Avete mai chiesto a chi sta in prima linea (commerciali, customer care, social manager) se le vostre regole di brand li aiutano o li frenano?
 
 ---
 

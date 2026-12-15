@@ -27,7 +27,7 @@ const McCannHealth = () => {
         ]}
         challenge={{
           description:
-            "McCann Health stava ripensando il proprio spazio fisico. La domanda non era solo di design degli interni: era capire quali valori l'ufficio doveva trasmettere, e come allineare board e organizzazione su quella visione. Ascoltare prima di progettare — per fare in modo che le scelte spaziali rispecchiassero davvero l'identità dell'agenzia.",
+            "McCann Health stava ripensando il proprio spazio fisico. La domanda non era solo di design degli interni: era capire quali valori l'ufficio doveva trasmettere, e come allineare board e organizzazione su quella visione. Ascoltare prima di progettare: per fare in modo che le scelte spaziali rispecchiassero davvero l'identità dell'agenzia.",
           problems: [
             "Rischio di scelte spaziali non allineate con l'identità reale dell'organizzazione",
             "Board e organizzazione potenzialmente su frequenze diverse",
@@ -39,7 +39,7 @@ const McCannHealth = () => {
           {
             title: "Interviste strutturate al Board",
             description:
-              "Progettazione del protocollo di intervista e conduzione di 6 interviste strutturate ai membri del board. L'obiettivo era capire come il vertice descriveva l'organizzazione — ieri, oggi e domani — raccogliendo le percezioni individuali come base per il successivo allineamento collettivo.",
+              "Progettazione del protocollo di intervista e conduzione di 6 interviste strutturate ai membri del board. L'obiettivo era capire come il vertice descriveva l'organizzazione ieri, oggi e domani, raccogliendo le percezioni individuali come base per il successivo allineamento collettivo.",
             image: {
               src: "/images/cases/mccann-health/cover.jpg",
               alt: "Workshop di envisioning McCann Health — team al lavoro con immagini e post-it",
@@ -54,7 +54,7 @@ const McCannHealth = () => {
           {
             title: "Workshop di restituzione e Envisioning",
             description:
-              "Progettazione e facilitazione di un workshop per restituire quanto emerso dalla fase di ascolto e avviare la fase di envisioning. Il gruppo ha esplorato tre orizzonti temporali — ieri, oggi, domani — attraverso esercizi visivi e narrativi. Le immagini e le parole emerse dal lavoro collettivo hanno definito la direzione valoriale e progettuale.",
+              "Progettazione e facilitazione di un workshop per restituire quanto emerso dalla fase di ascolto e avviare la fase di envisioning. Il gruppo ha esplorato tre orizzonti temporali (ieri, oggi, domani) attraverso esercizi visivi e narrativi. Le immagini e le parole emerse dal lavoro collettivo hanno definito la direzione valoriale e progettuale.",
           },
           {
             title: "Sintesi e definizione dei valori",

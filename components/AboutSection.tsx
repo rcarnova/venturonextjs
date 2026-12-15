@@ -32,7 +32,7 @@ const AboutSection = () => {
               Non siamo osservatori esterni. Siamo persone che hanno vissuto le dinamiche organizzative da dentro, in ruoli operativi e strategici. Sappiamo cosa significa provare a cambiare una cultura mentre si gestisce il quotidiano.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Integriamo competenze diverse — coaching, facilitazione, design, comunicazione, analisi dati — perché la cultura non si cambia con un solo strumento. Lavoriamo su misura, con progetti che hanno sempre un inizio, uno sviluppo e un rinforzo continuo.
+              Integriamo competenze diverse (coaching, facilitazione, design, comunicazione, analisi dati) perché la cultura non si cambia con un solo strumento. Lavoriamo su misura, con progetti che hanno sempre un inizio, uno sviluppo e un rinforzo continuo.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Il nostro metodo parte sempre dall'ascolto e dall'analisi, prosegue con una progettualità concreta, e si conclude con materiali e strumenti che l'organizzazione può continuare a usare.

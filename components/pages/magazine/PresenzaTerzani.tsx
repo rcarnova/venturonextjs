@@ -26,7 +26,7 @@ Nelle organizzazioni questo ha un costo preciso:
 
 - Decisioni più reattive, meno strategiche.
 - Relazioni più sottili, meno capaci di reggere la complessità.
-- Engagement che si erode — perché le persone sentono quando non vengono viste davvero.
+- Engagement che si erode, perché le persone sentono quando non vengono viste davvero.
 
 ## Come si misura davvero la presenza
 
@@ -43,7 +43,7 @@ Dove questi segnali mancano, la presenza è solo formale.
 
 Perché la domanda che conta è come siamo, quando siamo lì. Dove siamo viene dopo.
 
-> Nella tua organizzazione, la presenza è una competenza che si allena — o è ancora un dato per scontato?`;
+> Nella tua organizzazione, la presenza è una competenza che si allena, o è ancora un dato per scontato?`;
 
 const PresenzaTerzani = () => {
   return (

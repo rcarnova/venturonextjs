@@ -29,7 +29,7 @@ const CVE = () => {
         ]}
         challenge={{
           description:
-            "CVE Group, system integrator specializzato in video e security, aveva vissuto una crescita importante di organico negli ultimi anni. Con l'espansione, erano emerse sfide tipiche della crescita veloce: silos tra team, individualismo sui progetti, percezione confusa della direzione aziendale. Non esisteva un momento collettivo in cui tutti — da Milano a Roma, da junior a senior — si sentissero parte della stessa sfida. La cultura esisteva nei fatti, ma non era mai stata resa esplicita e condivisa.",
+            "CVE Group, system integrator specializzato in video e security, aveva vissuto una crescita importante di organico negli ultimi anni. Con l'espansione, erano emerse sfide tipiche della crescita veloce: silos tra team, individualismo sui progetti, percezione confusa della direzione aziendale. Non esisteva un momento collettivo in cui tutti, da Milano a Roma, da junior a senior, si sentissero parte della stessa sfida. La cultura esisteva nei fatti, ma non era mai stata resa esplicita e condivisa.",
           problems: [
             "Assenza di momenti di allineamento collettivo su tutta l'organizzazione",
             "Crescita veloce che aveva creato silos tra gruppi di lavoro",

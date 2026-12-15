@@ -42,7 +42,7 @@ const LeadMagnetSection = () => {
       <div className="container-narrow">
         {isSuccess ? (
           <p ref={successMessageRef} className="font-display font-semibold text-foreground text-center" style={{ fontSize: "17px" }}>
-            Controlla la tua email — la guida è in arrivo.
+            Controlla la tua email: la guida è in arrivo.
           </p>
         ) : (
           <div className="flex flex-col lg:flex-row lg:items-center gap-5 lg:gap-8 overflow-hidden">
@@ -57,7 +57,7 @@ const LeadMagnetSection = () => {
             />
             <div className="min-w-0 flex-1">
               <span className="font-mono uppercase tracking-wider text-muted-foreground" style={{ fontSize: "13px" }}>
-                Guida gratuita — Employer Branding
+                Guida gratuita: Employer Branding
               </span>
               <h2 className="font-display font-semibold text-foreground leading-snug mt-1" style={{ fontSize: "22px" }}>
                 10 domande sulla cultura organizzativa prima di fare employer branding

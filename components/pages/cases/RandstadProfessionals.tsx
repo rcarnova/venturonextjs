@@ -21,7 +21,7 @@ const RandstadProfessionals = () => {
         subtitle="Una divisione che si racconta con le voci delle sue persone"
         overview={[
           { label: "Settore", value: "Ricerca e selezione HR" },
-          { label: "Dimensione", value: "Divisione specializzata — Italia" },
+          { label: "Dimensione", value: "Divisione specializzata, Italia" },
           { label: "Durata", value: "4-5 mesi" },
           { label: "Interlocutori", value: "HR, Marketing, Business Unit Leader" },
         ]}
@@ -44,7 +44,7 @@ const RandstadProfessionals = () => {
           {
             title: "Workshop di Envisioning",
             description:
-              "Quindici persone, immagini, stimoli visivi e tre domande: chi siamo, come vediamo il mercato, come vogliamo mostrarci al mondo. Un approccio bottom-up per rispondere alla domanda più concreta dell'employer branding: cosa vuol dire lavorare qui? I valori emersi — empatia, competenza, ambizione, etica — non erano stati scritti da nessun consulente. Erano già lì, vissuti ogni giorno.",
+              "Quindici persone, immagini, stimoli visivi e tre domande: chi siamo, come vediamo il mercato, come vogliamo mostrarci al mondo. Un approccio bottom-up per rispondere alla domanda più concreta dell'employer branding: cosa vuol dire lavorare qui? I valori emersi, empatia, competenza, ambizione, etica, non erano stati scritti da nessun consulente. Erano già lì, vissuti ogni giorno.",
             image: {
               src: "/cases/randstad-professionals-envisioning.webp",
               alt: "Workshop di envisioning con il team Randstad Professionals, lavoro con vision board e ritagli di immagini",
@@ -54,7 +54,7 @@ const RandstadProfessionals = () => {
           {
             title: "EVP, Positioning e Talent Personas",
             description:
-              "Dagli output dei workshop abbiamo costruito la Employee Value Proposition e il positioning statement della divisione, organizzati attorno a tre pillar: Human (empatia, relazione, etica), Professionals (competenza, consulenza, crescita), Forward (innovazione, anticipazione, ambizione). In parallelo abbiamo definito le Talent Personas target — profili dettagliati per paure, desideri, comportamenti e stili di vita — per costruire messaggi davvero rilevanti per chi la divisione voleva attrarre.",
+              "Dagli output dei workshop abbiamo costruito la Employee Value Proposition e il positioning statement della divisione, organizzati attorno a tre pillar: Human (empatia, relazione, etica), Professionals (competenza, consulenza, crescita), Forward (innovazione, anticipazione, ambizione). In parallelo abbiamo definito le Talent Personas target, profili dettagliati per paure, desideri, comportamenti e stili di vita, per costruire messaggi davvero rilevanti per chi la divisione voleva attrarre.",
             image: {
               src: "/cases/randstad-professionals-personas.png",
               alt: "Documento di lavoro sulle Talent Personas di Randstad Professionals",

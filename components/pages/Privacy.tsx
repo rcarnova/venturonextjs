@@ -30,7 +30,7 @@ const Privacy = () => {
           <section className="mb-10">
             <h2 className="text-xl font-semibold mb-4">Titolare del trattamento</h2>
             <p className="text-foreground leading-relaxed">
-              Studio Miller — Massimo Benedetti e Rosario Carnovale<br />
+              Studio Miller, Massimo Benedetti e Rosario Carnovale<br />
               P.IVA: 02662900022<br />
               Email: <a href="mailto:info@venturoconsulting.it" className="text-foreground underline hover:no-underline">info@venturoconsulting.it</a>
             </p>
@@ -81,7 +81,7 @@ const Privacy = () => {
             <ul className="list-disc pl-6 text-foreground space-y-2">
               <li><strong>Legittimo interesse</strong> del titolare a rispondere a richieste di contatto spontanee (art. 6, par. 1, lett. f del GDPR)</li>
               <li><strong>Consenso esplicito</strong> dell'interessato fornito tramite compilazione e invio del form (art. 6, par. 1, lett. a del GDPR)</li>
-              <li><strong>Consenso esplicito</strong> per l'invio di comunicazioni di marketing, fornito tramite checkbox opt-in al momento del download della guida (art. 6, par. 1, lett. a del GDPR) — liberamente revocabile in qualsiasi momento</li>
+              <li><strong>Consenso esplicito</strong> per l'invio di comunicazioni di marketing, fornito tramite checkbox opt-in al momento del download della guida (art. 6, par. 1, lett. a del GDPR), liberamente revocabile in qualsiasi momento</li>
             </ul>
           </section>
 
@@ -102,10 +102,10 @@ const Privacy = () => {
               I dati personali non vengono comunicati a terzi, ad eccezione dei fornitori di servizi tecnici necessari alla gestione del sito:
             </p>
             <ul className="list-disc pl-6 text-foreground space-y-1 mb-3">
-              <li><strong>Vercel Inc.</strong> (hosting del sito web e statistiche di visita anonime) — USA, con garanzie GDPR</li>
-              <li><strong>Resend</strong> (servizio di invio email) — USA, con garanzie GDPR</li>
-              <li><strong>Anthropic</strong> (elaborazione dei testi inseriti negli strumenti di analisi gratuiti del sito) — USA, con garanzie GDPR</li>
-              <li><strong>Supabase</strong> (infrastruttura backend) — USA, con garanzie GDPR</li>
+              <li><strong>Vercel Inc.</strong> (hosting del sito web e statistiche di visita anonime), USA, con garanzie GDPR</li>
+              <li><strong>Resend</strong> (servizio di invio email), USA, con garanzie GDPR</li>
+              <li><strong>Anthropic</strong> (elaborazione dei testi inseriti negli strumenti di analisi gratuiti del sito), USA, con garanzie GDPR</li>
+              <li><strong>Supabase</strong> (infrastruttura backend), USA, con garanzie GDPR</li>
             </ul>
             <p className="text-foreground leading-relaxed">
               Questi soggetti operano come responsabili del trattamento sulla base di specifici accordi contrattuali.

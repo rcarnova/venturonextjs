@@ -166,15 +166,15 @@ const DEMO_DIMS: Record<string, DimState> = {
 };
 const DEMO_ANALYSIS = `**La tensione principale**
 
-C'è una frattura che attraversa questa organizzazione con una coerenza quasi metodica: i numeri più alti si concentrano nelle aree dove il controllo è visibile e misurabile — gli spazi fisici, gli strumenti digitali, la flessibilità operativa. Quelli più bassi cadono dove la cultura deve essere praticata invece che dichiarata: il riconoscimento, la delega reale, l'uscita dignitosa. L'organizzazione ha investito nell'involucro senza mai chiedersi cosa ci fosse dentro.
+C'è una frattura che attraversa questa organizzazione con una coerenza quasi metodica: i numeri più alti si concentrano nelle aree dove il controllo è visibile e misurabile, cioè gli spazi fisici, gli strumenti digitali, la flessibilità operativa. Quelli più bassi cadono dove la cultura deve essere praticata invece che dichiarata: il riconoscimento, la delega reale, l'uscita dignitosa. L'organizzazione ha investito nell'involucro senza mai chiedersi cosa ci fosse dentro.
 
 **Tre osservazioni**
 
-La gestione manageriale (2/4, peso 3/3) è il punto dove questa tensione diventa più costosa. L'alta varianza riportata — "alcuni manager eccellenti, altri molto sotto la media" — è la traduzione operativa di una cultura che non ha mai deciso se la leadership sia un comportamento da allenare o un talento che si trova o non si trova. In assenza di questa decisione, ogni manager interpreta il ruolo a modo suo, e i collaboratori imparano che dipendono dal caso più che dall'organizzazione.
+La gestione manageriale (2/4, peso 3/3) è il punto dove questa tensione diventa più costosa. L'alta varianza riportata, "alcuni manager eccellenti, altri molto sotto la media", è la traduzione operativa di una cultura che non ha mai deciso se la leadership sia un comportamento da allenare o un talento che si trova o non si trova. In assenza di questa decisione, ogni manager interpreta il ruolo a modo suo, e i collaboratori imparano che dipendono dal caso più che dall'organizzazione.
 
 Lo sviluppo professionale (1/4) poggia su un budget tagliato del 40%: i dipendenti leggono quel dato con precisione e ne traggono le conclusioni culturali che l'organizzazione non ha voluto trarre per prima. Il riconoscimento (1/4), affidato all'informalità dei singoli manager, chiude un triangolo: risultati richiesti, sviluppo non finanziato, contributo non riconosciuto. In questo triangolo la retention diventa una scommessa contro il mercato.
 
-L'onboarding (1/4) — "strutturato solo su carta, non applicato uniformemente" — è il punto dove l'identità organizzativa si gioca più di quanto si pensi. Quello che un nuovo assunto impara nei primi novanta giorni vive nella distribuzione informale del potere, in chi viene ascoltato, in cosa è permesso dire. Con un'esperienza incoerente tra un team e l'altro, l'organizzazione produce micro-culture divergenti invece che un'identità comune.
+L'onboarding (1/4), "strutturato solo su carta, non applicato uniformemente", è il punto dove l'identità organizzativa si gioca più di quanto si pensi. Quello che un nuovo assunto impara nei primi novanta giorni vive nella distribuzione informale del potere, in chi viene ascoltato, in cosa è permesso dire. Con un'esperienza incoerente tra un team e l'altro, l'organizzazione produce micro-culture divergenti invece che un'identità comune.
 
 **Area prioritaria**
 
@@ -816,7 +816,7 @@ const ExAssessment = () => {
                   <div>
                     {missingDims > 0 && (
                       <p className="mb-3 text-xs text-amber-600 dark:text-amber-400 font-mono">
-                        {missingDims} {missingDims === 1 ? "dimensione non compilata" : "dimensioni non compilate"} — l'analisi userà i dati disponibili.
+                        {missingDims} {missingDims === 1 ? "dimensione non compilata" : "dimensioni non compilate"}: l'analisi userà i dati disponibili.
                       </p>
                     )}
                     <Button onClick={handleElabora} disabled={globalScore === 0} size="lg">

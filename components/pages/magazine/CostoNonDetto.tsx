@@ -4,13 +4,13 @@ import ArticleLayout from "@/components/ArticleLayout";
 
 const content = `C'è una ricerca di Gallup che torna spesso nelle nostre conversazioni con i clienti: il 70% dei dipendenti non è pienamente coinvolto nel proprio lavoro. Non sono insoddisfatti e non cercano un altro impiego: sono presenti senza esserci davvero. È un dato che conosciamo tutti, eppure continua a sorprenderci ogni volta che lo incontriamo dentro un'organizzazione concreta.
 
-Quello che Gallup non dice — e che noi vediamo quotidianamente — è che questo distacco non nasce dal nulla. Nasce da conversazioni che non sono mai avvenute, da aspettative mai esplicitate, da valori dichiarati nei valori aziendali e poi smentiti in una riunione di lunedì mattina. Nasce dal non detto che si accumula, strato dopo strato, fino a diventare cultura.
+Quello che Gallup non dice, e che noi vediamo quotidianamente, è che questo distacco non nasce dal nulla. Nasce da conversazioni che non sono mai avvenute, da aspettative mai esplicitate, da valori dichiarati nei valori aziendali e poi smentiti in una riunione di lunedì mattina. Nasce dal non detto che si accumula, strato dopo strato, fino a diventare cultura.
 
 La cultura organizzativa è quello che succede quando nessuno guarda, lontano da quello che scriviamo sui siti istituzionali. È la somma di tutti i silenzi strategici, di tutte le conversazioni evitate, di tutte le domande che nessuno ha mai osato fare ad alta voce.
 
 ## Il pattern che si ripete
 
-Entrare in un'organizzazione e ascoltare è il nostro primo gesto. Non per raccogliere dati, ma per capire cosa non viene detto. E il pattern è quasi sempre lo stesso: c'è una versione ufficiale della realtà — quella dei comunicati, dei town hall, delle slide di strategia — e poi c'è una versione ufficiosa, quella che circola nei corridoi, nei messaggi su WhatsApp, nelle pause caffè.
+Entrare in un'organizzazione e ascoltare è il nostro primo gesto. Non per raccogliere dati, ma per capire cosa non viene detto. E il pattern è quasi sempre lo stesso: c'è una versione ufficiale della realtà (quella dei comunicati, dei town hall, delle slide di strategia) e poi c'è una versione ufficiosa, quella che circola nei corridoi, nei messaggi su WhatsApp, nelle pause caffè.
 
 Il problema non è che le due versioni esistano. Il problema è quando la distanza tra loro diventa così grande da rendere impossibile qualsiasi forma di fiducia. Quando le persone smettono di credere che la leadership stia dicendo quello che pensa davvero, smettono anche di dire quello che pensano loro. E a quel punto, l'organizzazione smette di imparare.
 
@@ -37,7 +37,7 @@ Da quella conversazione è partito un processo che ha ridisegnato alcuni meccani
 ## Cosa fare
 
 - Quale frase, nella tua organizzazione, nessuno pronuncia mai in una stanza con le persone giuste?
-- Se dovessi descrivere la cultura reale della tua azienda — non quella dichiarata, ma quella vissuta — cosa diresti?
+- Se dovessi descrivere la cultura reale della tua azienda, non quella dichiarata, ma quella vissuta, cosa diresti?
 - Quando è stata l'ultima volta che una conversazione difficile ha cambiato qualcosa di concreto nel modo in cui lavorate?
 - Chi, nella tua organizzazione, ha il permesso esplicito di dire quello che pensa davvero?
 

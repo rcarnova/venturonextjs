@@ -5,15 +5,15 @@ const content = `Esiste una ricerca di Cornell che molti responsabili HR farebbe
 
 Il meccanismo è più sottile di quanto sembri. Non si tratta semplicemente di persone che usano parole difficili per sembrare intelligenti. La ricerca suggerisce che chi trova conforto nel linguaggio opaco tende anche ad avere una tolleranza più alta per l'imprecisione, per il pensiero vago, per le conclusioni che non reggono all'analisi. Il problema, in altre parole, è cognitivo prima che stilistico.
 
-Eppure nelle organizzazioni italiane — e non solo — questo tipo di linguaggio continua a proliferare. Nelle presentazioni, nelle riunioni, nei valori aziendali affissi alle pareti. Come se la forma potesse compensare la mancanza di sostanza.
+Eppure nelle organizzazioni italiane, e non solo, questo tipo di linguaggio continua a proliferare. Nelle presentazioni, nelle riunioni, nei valori aziendali affissi alle pareti. Come se la forma potesse compensare la mancanza di sostanza.
 
 ## Il pattern che si ripete
 
-Il pattern che vediamo ripetersi è questo: un'organizzazione attraversa un momento di cambiamento — una fusione, una riorganizzazione, un cambio di leadership — e risponde con un'ondata di comunicazione densa di termini come *ecosistema*, *trasformazione*, *sinergia*, *purpose-driven*. Parole che riempiono il vuoto lasciato dall'incertezza. Parole che danno l'impressione che qualcuno abbia capito dove si sta andando.
+Il pattern che vediamo ripetersi è questo: un'organizzazione attraversa un momento di cambiamento (una fusione, una riorganizzazione, un cambio di leadership) e risponde con un'ondata di comunicazione densa di termini come *ecosistema*, *trasformazione*, *sinergia*, *purpose-driven*. Parole che riempiono il vuoto lasciato dall'incertezza. Parole che danno l'impressione che qualcuno abbia capito dove si sta andando.
 
 Il problema è che chi ascolta lo sa. I collaboratori riconoscono il gergo difensivo. Lo riconoscono perché hanno memoria, senza bisogno di essere cinici. Ricordano l'ultima volta che quelle stesse parole sono state usate, e ricordano cosa è successo dopo. Il risultato è un'erosione silenziosa e costante della fiducia, che una singola survey non riesce a misurare.
 
-Ciò che rende il fenomeno particolarmente insidioso è che si auto-rinforza. Più il linguaggio vuoto viene tollerato in cima, più si normalizza nei livelli intermedi. I manager imparano a comunicare per protezione, non per chiarezza. Le decisioni vengono avvolte in strati di ambiguità. E chi potrebbe portare una prospettiva critica — spesso le persone più competenti — impara ad abbassare la voce o a cercare ambienti più onesti altrove.
+Ciò che rende il fenomeno particolarmente insidioso è che si auto-rinforza. Più il linguaggio vuoto viene tollerato in cima, più si normalizza nei livelli intermedi. I manager imparano a comunicare per protezione, non per chiarezza. Le decisioni vengono avvolte in strati di ambiguità. E chi potrebbe portare una prospettiva critica, spesso le persone più competenti, impara ad abbassare la voce o a cercare ambienti più onesti altrove.
 
 ## Una storia, per non restare nell'astratto
 
@@ -34,7 +34,7 @@ Quella domanda ha aperto una conversazione di due ore che il processo formale no
 ## Cosa fare: domande pratiche per iniziare
 
 - Nell'ultima comunicazione interna importante che abbiamo inviato, quante frasi potrebbero essere firmate da qualsiasi altra azienda del settore senza cambiare una virgola?
-- Chi sono, nella nostra organizzazione, le persone che fanno domande scomode con precisione — e quanto spazio diamo loro di farlo?
+- Chi sono, nella nostra organizzazione, le persone che fanno domande scomode con precisione, e quanto spazio diamo loro di farlo?
 - I nostri valori aziendali descrivono chi siamo o chi vorremmo essere? La differenza è onesta con noi stessi?
 
 ---

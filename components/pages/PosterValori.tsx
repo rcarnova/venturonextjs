@@ -358,7 +358,7 @@ export default function PosterValoriPage() {
 
         {/* PREVIEW */}
         <div>
-          <h2 className="text-sm uppercase tracking-widest text-stone-500 mb-5 sm:mb-6">Anteprima — {layout === "bauhaus" ? "Bauhaus" : "Essenziale"}</h2>
+          <h2 className="text-sm uppercase tracking-widest text-stone-500 mb-5 sm:mb-6">Anteprima: {layout === "bauhaus" ? "Bauhaus" : "Essenziale"}</h2>
           <div className="bg-stone-200 p-4 sm:p-6 overflow-x-auto">
           <div className="flex items-center justify-center" style={{ minWidth: 242 }}>
 
