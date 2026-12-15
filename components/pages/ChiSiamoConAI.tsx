@@ -12,22 +12,30 @@ import {
   Zap,
   FileText,
   ChevronDown,
+  Ear,
 } from "lucide-react";
 
 const moments = [
   {
+    n: "00",
+    session: 0,
+    title: "Ascolto",
+    icon: Ear,
+    desc: "Nelle due settimane prima dell'aula incontriamo chi promuove il workshop e 4-5 persone del gruppo, in conversazioni individuali di 45 minuti. Ci raccontano come stanno vivendo l'AI nel loro lavoro. L'aula si costruisce su quello che dicono.",
+  },
+  {
     n: "01",
     session: 1,
-    title: "Che cosa intendiamo per agenticità",
+    title: "Di cosa parliamo",
     icon: Fingerprint,
-    desc: "Due significati che si tengono: l'AI agentica, cioè agenti che eseguono compiti in autonomia, e l'agenticità delle persone, cioè scegliere, giudicare e prendere iniziativa oltre il proprio ruolo. Quando gli agenti eseguono, alle persone resta la seconda.",
+    desc: "Partiamo da quello che è emerso nelle conversazioni e mettiamo in comune le parole. Gli agenti AI svolgono sempre più compiti da soli; alle persone resta scegliere, giudicare, prendere iniziativa anche fuori dal proprio ruolo. Noi chiamiamo questa capacità agenticità.",
   },
   {
     n: "02",
     session: 1,
     title: "Racconti",
     icon: BookOpen,
-    desc: "In piccoli gruppi misti, ognuno racconta un'attività che lo fa sentire utile e una che, se sparisse domani, non gli mancherebbe. È qui che emerge il legame tra ruolo e identità.",
+    desc: "In piccoli gruppi eterogenei ognuno racconta un'attività che lo fa sentire utile e una che, se sparisse domani, non gli mancherebbe. Dai racconti si vede quanto il ruolo pesa sull'identità di ciascuno.",
   },
   {
     n: "03",
@@ -41,14 +49,14 @@ const moments = [
     session: 2,
     title: "Dove si accende l'iniziativa",
     icon: Zap,
-    desc: "Riprendiamo le mappe alla luce della settimana passata: dove le persone prendono già iniziativa, cosa la frena e cosa le farebbe sentire più coinvolte. L'agenticità diventa una lettura concreta di motivazione ed engagement.",
+    desc: "Riprendiamo le mappe alla luce della settimana passata: dove le persone prendono già iniziativa, cosa la frena e cosa le farebbe sentire più coinvolte. Ne esce una lettura concreta di motivazione ed engagement.",
   },
   {
     n: "05",
     session: 2,
     title: "I principi di agenticità",
     icon: FileText,
-    desc: "Il gruppo chiude scrivendo la prima bozza dei principi di agenticità: cosa resta alle persone quando gli agenti eseguono, e cosa l'organizzazione deve fare perché l'AI diventi un'abitudine di tutti.",
+    desc: "Il gruppo chiude scrivendo la prima bozza dei principi: cosa resta alle persone mentre gli agenti AI eseguono, e cosa deve fare l'organizzazione perché usare l'AI diventi un'abitudine di tutti.",
   },
 ];
 
@@ -56,7 +64,7 @@ const outcomes = [
   "La mappa delle sfide e dei punti di valore, con le parole delle persone.",
   "Una lettura dei pattern: dove l'iniziativa nasce e dove si spegne, tra ruoli, funzioni e sedi.",
   "Le condizioni di contesto chieste dal gruppo, con le nostre raccomandazioni su 2-3 interventi possibili.",
-  "Un gruppo di persone che ha già un linguaggio comune sull'agenticità.",
+  "Un gruppo di persone che sa dire cosa le motiva nel lavoro con l'AI, e può portarlo nel resto dell'organizzazione.",
   "La prima bozza dei principi di agenticità, scritta dal gruppo, da allargare poi al resto dell'organizzazione.",
 ];
 
@@ -67,19 +75,19 @@ const faqs = [
   },
   {
     q: "Quanto dura?",
-    a: "Due mezze giornate di circa quattro ore, in presenza, a una settimana di distanza. Nel mezzo ognuno osserva il proprio lavoro con una traccia semplice. Prima c'è un colloquio con chi lo promuove e tre domande narrative per i partecipanti. Dopo, entro due settimane, una restituzione in un incontro, non un report da leggere.",
+    a: "Due mezze giornate di circa quattro ore, in presenza, a una settimana di distanza. Prima ci sono le conversazioni di ascolto con chi lo promuove e con 4-5 persone del gruppo, più tre domande narrative per tutti i partecipanti. Tra le due sessioni ognuno osserva il proprio lavoro con una traccia semplice. Entro due settimane dalla fine restituiamo quello che è emerso in un incontro dal vivo.",
   },
   {
     q: "È un corso sull'uso dell'AI?",
-    a: "No. Non insegniamo strumenti. Facciamo emergere cosa l'AI sta muovendo nel modo in cui le persone si sentono utili, e cosa serve perché l'AI diventi un'abitudine di tutti e non di pochi. Non serve saperla usare per partecipare.",
+    a: "No, non insegniamo strumenti e per partecipare non serve saperli usare. Lavoriamo su come l'AI sta cambiando il modo in cui le persone si sentono utili, e su cosa serve perché usarla diventi un'abitudine di tutti.",
   },
   {
     q: "Cosa succede dopo?",
-    a: "Il workshop è un punto di partenza. Da qui si può allargare l'ascolto con Lumen, lavorare con i leader con Leading by Purpose, oppure fermarsi con un quadro chiaro di cosa sta succedendo.",
+    a: "Il workshop sta in piedi da solo, con la sua fase di ascolto. Da qui si può allargare l'ascolto a tutta l'organizzazione con Lumen, lavorare con i leader con Leading by Purpose, oppure fermarsi con un quadro chiaro di cosa sta succedendo.",
   },
   {
     q: "Cosa succede a quello che le persone raccontano?",
-    a: "Nella restituzione nessuna frase è attribuita a una persona. Lo diciamo ai partecipanti in apertura, perché senza questa garanzia non si parla davvero.",
+    a: "Nella restituzione nessuna frase è attribuita a una persona, e vale anche per le conversazioni individuali. Lo diciamo a tutti fin dal primo contatto: senza questa garanzia le persone non parlano davvero.",
   },
 ];
 
@@ -106,7 +114,7 @@ const ChiSiamoConAIPage = () => {
     <div style={{ backgroundColor: "#fff", color: INK }}>
       <SEO
         title="Chi siamo con l'AI — Workshop su AI, ruolo e identità"
-        description="Due mezze giornate con un gruppo eterogeneo: l'agenticità come leva di motivazione ed engagement, e cosa le persone temono di perdere se l'AI cambia il lavoro."
+        description="Ascolto e due mezze giornate con un gruppo eterogeneo: cosa le persone temono di perdere con l'AI e dove sentono di poter prendere iniziativa."
         canonical="https://venturoconsulting.it/chi-siamo-con-l-ai"
         lang="it"
       />
@@ -160,10 +168,11 @@ const ChiSiamoConAIPage = () => {
                 margin: "0 0 48px",
               }}
             >
-              L&apos;AI non mette in crisi le attività. Mette in crisi il ruolo come fonte di
-              identità, e con lui la motivazione. In due mezze giornate, con un gruppo eterogeneo,
-              facciamo emergere dove le persone sentono di poter incidere, cosa temono di perdere
-              e cosa serve perché l&apos;iniziativa diventi un&apos;abitudine.
+              Il ruolo è una delle fonti più forti di identità al lavoro. Con l&apos;AI le attività
+              cambiano, e con loro il modo in cui le persone si sentono utili. Prima ascoltiamo
+              alcune persone del gruppo, poi in due mezze giornate facciamo emergere cosa temono di
+              perdere, dove sentono di poter incidere e cosa serve perché prendere iniziativa
+              diventi un&apos;abitudine.
             </p>
 
             <div
@@ -176,9 +185,9 @@ const ChiSiamoConAIPage = () => {
               }}
             >
               {[
+                { n: "4-5", label: "conversazioni prima" },
                 { n: "2", label: "mezze giornate" },
                 { n: "12-20", label: "persone" },
-                { n: "5", label: "momenti" },
                 { n: "2", label: "facilitatori" },
               ].map(({ n, label }) => (
                 <div key={label} style={{ display: "flex", flexDirection: "column", gap: 4, minWidth: 56 }}>
@@ -197,7 +206,7 @@ const ChiSiamoConAIPage = () => {
               Il nostro approccio
             </span>
             <h2 style={{ ...H2, margin: "0 0 40px", maxWidth: 640 }}>
-              Non è un corso sull&apos;AI.<br />È ascolto di chi la sta vivendo.
+              Partiamo da chi l&apos;AI la sta già vivendo.
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -205,12 +214,12 @@ const ChiSiamoConAIPage = () => {
                 {
                   Icon: Fingerprint,
                   title: "Il ruolo è un motore di identità",
-                  body: "Quando uno strumento fa in trenta secondi quello che richiedeva tre ore, la domanda che emerge non è «come lo uso?». È «quanto valgo, adesso?». Sono domande di identità, e quasi nessuno le pone ad alta voce in riunione.",
+                  body: "Uno strumento fa in trenta secondi quello che richiedeva tre ore. Passata la curiosità, arriva un'altra domanda: «quanto conto, adesso?». È una domanda di identità, quasi nessuno la fa ad alta voce in riunione, e pesa sulla motivazione di ogni giorno.",
                 },
                 {
                   Icon: Users,
-                  title: "L'agenticità è una leva di engagement",
-                  body: "Scegliere, giudicare, prendere iniziativa: è lì che le persone sentono di contare. Quando l'AI si prende l'esecuzione, è su questa parte del lavoro che si gioca la motivazione. E dipende dal contesto più che dall'età.",
+                  title: "L'iniziativa è una leva di engagement",
+                  body: "Scegliere, giudicare, prendere iniziativa anche fuori dal proprio ruolo: le persone sentono di contare soprattutto in questa parte del lavoro. Più compiti passano agli strumenti, più pesa quello che resta alle persone. Lo spazio per farlo dipende soprattutto dal contesto, a qualsiasi età.",
                 },
               ].map(({ Icon, title, body }) => (
                 <div
@@ -260,7 +269,7 @@ const ChiSiamoConAIPage = () => {
         <section style={{ padding: PAD, backgroundColor: ACCENT }}>
           <div style={{ maxWidth: 960, margin: "0 auto" }}>
             <span style={{ ...MONO, fontSize: 10, letterSpacing: "0.14em", textTransform: "uppercase", color: "rgba(0,0,0,0.45)", display: "block", marginBottom: 32 }}>
-              Due mezze giornate, in cinque momenti
+              Ascolto e due mezze giornate
             </span>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {moments.map((m) => {
@@ -272,7 +281,7 @@ const ChiSiamoConAIPage = () => {
                       <span style={{ ...MONO, fontSize: 10, letterSpacing: "0.1em", color: "#888" }}>{m.n}</span>
                     </div>
                     <span style={{ ...MONO, fontSize: 9, letterSpacing: "0.12em", textTransform: "uppercase", color: "#888", display: "block", marginBottom: 8 }}>
-                      {m.session === 1 ? "Prima sessione" : "Seconda sessione"}
+                      {m.session === 0 ? "Prima dell'aula" : m.session === 1 ? "Prima sessione" : "Seconda sessione"}
                     </span>
                     <strong style={{ fontFamily: "'Space Grotesk', system-ui, sans-serif", fontSize: 18, fontWeight: 700, display: "block", marginBottom: 10 }}>{m.title}</strong>
                     <p style={{ margin: 0, fontSize: 13, lineHeight: 1.75, color: "#555" }}>{m.desc}</p>
@@ -296,13 +305,13 @@ const ChiSiamoConAIPage = () => {
                 Prima e dopo
               </span>
               <p style={{ ...SERIF_ITALIC, fontSize: "clamp(18px, 2vw, 24px)", lineHeight: 1.6, color: "rgba(255,255,255,0.88)", margin: "0 0 20px" }}>
-                Prima ascoltiamo chi promuove il workshop, per capire le sfide del progetto AI. Ai
-                partecipanti mandiamo tre domande narrative, così arrivano in aula con qualcosa di
-                proprio.
+                Prima dell&apos;aula ascoltiamo. Chi promuove il workshop ci racconta le sfide del
+                progetto AI, 4-5 persone del gruppo ci raccontano come lo stanno vivendo, e tutti i
+                partecipanti ricevono tre domande narrative per arrivare in aula con qualcosa di proprio.
               </p>
               <p style={{ fontSize: 15, lineHeight: 1.7, color: "rgba(255,255,255,0.6)", margin: 0 }}>
-                Entro due settimane restituiamo quello che è emerso, in un incontro e non con un
-                report da leggere.
+                Entro due settimane dall&apos;ultima sessione restituiamo quello che è emerso in un
+                incontro dal vivo, con il gruppo e con chi ha promosso il workshop.
               </p>
             </div>
             <div>
