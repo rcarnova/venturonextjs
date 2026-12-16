@@ -32,26 +32,9 @@ export const COVER_BACKGROUNDS: string[] = [
 ];
 
 // Stable hash from a slug so each article keeps the same gradient
-// in the index card and on its own page.
-// Copertine scelte a mano, al posto di quella calcolata dallo slug.
-// Valore: indice in COVER_BACKGROUNDS. Le chiavi sono i percorsi
-// (/magazine/<slug>), come li passano card e layout.
-const COVER_OVERRIDES: Record<string, number> = {
-  // Giallo e fucsia, i colori di Venturo, come "I valori non si vedono"
-  "/magazine/l-engagement-non-si-estrae": 7,
-  "/magazine/le-dimissioni-si-sentono-prima": 7,
-  "/magazine/il-vero-significato-di-evp": 7,
-  "/magazine/essere-visti": 7,
-  "/magazine/burnout-non-si-misura-in-ore": 7,
-  "/magazine/progetto-ambassador": 7,
-  "/magazine/ai-generazioni-identita": 7,
-  "/magazine/la-promozione-che-somma-i-ruoli": 7,
-  "/magazine/cultura-tossica-segnali": 7,
-};
-
+// in the index card and on its own page. Nessuna copertina fissa:
+// ogni articolo prende il suo gradiente dallo slug.
 export function gradientForSlug(slug: string): string {
-  const fixed = COVER_OVERRIDES[slug];
-  if (fixed !== undefined) return COVER_BACKGROUNDS[fixed];
   let h = 0;
   for (let i = 0; i < slug.length; i++) {
     h = (h * 31 + slug.charCodeAt(i)) >>> 0;
