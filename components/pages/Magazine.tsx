@@ -8,6 +8,17 @@ import ArticleCard from "@/components/ArticleCard";
 const articles = [
   {
     category: "cultura organizzativa",
+    title: "Una cultura tossica si riconosce da ciò che tollera.",
+    excerpt:
+      "Il primo segnale si legge su un post-it. Dove guardare, cosa dicono i dati e perché la via d'uscita passa dal dialogo.",
+    date: "16 dic 2026",
+    readTime: "6 min",
+    link: "/magazine/cultura-tossica-segnali",
+    author: "Rosario",
+    tags: ["cultura organizzativa", "leadership"],
+  },
+  {
+    category: "cultura organizzativa",
     title: "La promozione che somma i ruoli.",
     excerpt:
       "Chi viene promosso per competenza spesso non lascia il ruolo di prima. Cosa dice la ricerca sui middle manager e perché vanno accompagnati.",

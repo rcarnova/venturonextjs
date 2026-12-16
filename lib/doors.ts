@@ -111,6 +111,7 @@ export const DOORS: Door[] = [
       cta: "Fai l'EX Assessment",
     },
     readings: [
+      { slug: "cultura-tossica-segnali", title: "Una cultura tossica si riconosce da ciò che tollera." },
       { slug: "la-promozione-che-somma-i-ruoli", title: "La promozione che somma i ruoli." },
       { slug: "ai-generazioni-identita", title: "L'età c'entra poco. L'AI, il ruolo e chi siamo al lavoro." },
       { slug: "burnout-non-si-misura-in-ore", title: "Il burnout non si misura in ore." },

@@ -5,6 +5,7 @@ import ResponsabilitaNonSiDelega from "@/components/pages/magazine/Responsabilit
 import VeroSignificatoEvp from "@/components/pages/magazine/VeroSignificatoEvp";
 import EssereVisti from "@/components/pages/magazine/EssereVisti";
 import BurnoutNonSiMisuraInOre from "@/components/pages/magazine/BurnoutNonSiMisuraInOre";
+import CulturaTossicaSegnali from "@/components/pages/magazine/CulturaTossicaSegnali";
 import PromozioneSommaRuoli from "@/components/pages/magazine/PromozioneSommaRuoli";
 import AIGenerazioniIdentita from "@/components/pages/magazine/AIGenerazioniIdentita";
 import ProgettoAmbassador from "@/components/pages/magazine/ProgettoAmbassador";
@@ -33,6 +34,7 @@ import { ARTICLES as ARTICLES_EN } from "@/lib/content/articles-en";
 import { LOGO_URL, PEOPLE, SITE_URL, WEBSITE_ID, orgRef, personLd } from "@/lib/site";
 
 const COMPONENTS: Record<string, React.ComponentType> = {
+  "cultura-tossica-segnali": CulturaTossicaSegnali,
   "la-promozione-che-somma-i-ruoli": PromozioneSommaRuoli,
   "ai-generazioni-identita": AIGenerazioniIdentita,
   "progetto-ambassador": ProgettoAmbassador,

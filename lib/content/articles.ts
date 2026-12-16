@@ -16,6 +16,14 @@ export type ArticleMeta = {
 };
 
 export const ARTICLES: Record<string, ArticleMeta> = {
+  "cultura-tossica-segnali": {
+    title: "Una cultura tossica si riconosce da ciò che tollera.",
+    seoTitle: "Cultura tossica in azienda: come riconoscerla",
+    description: "I segnali di una cultura tossica stanno in ciò che un'organizzazione premia e tollera. Dove guardare, cosa dicono i dati, domande per verificare.",
+    enSlug: "toxic-culture-signals",
+    datePublished: "2026-12-16",
+    author: "rosario",
+  },
   "la-promozione-che-somma-i-ruoli": {
     title: "La promozione che somma i ruoli.",
     seoTitle: "Middle manager: la promozione che somma i ruoli",

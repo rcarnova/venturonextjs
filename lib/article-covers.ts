@@ -46,6 +46,7 @@ const COVER_OVERRIDES: Record<string, number> = {
   "/magazine/progetto-ambassador": 7,
   "/magazine/ai-generazioni-identita": 7,
   "/magazine/la-promozione-che-somma-i-ruoli": 7,
+  "/magazine/cultura-tossica-segnali": 7,
 };
 
 export function gradientForSlug(slug: string): string {
