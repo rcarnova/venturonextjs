@@ -21,7 +21,7 @@ const moments = [
     session: 0,
     title: "Ascolto",
     icon: Ear,
-    desc: "Nelle due settimane prima dell'aula incontriamo chi promuove il workshop e 4-5 persone del gruppo, in conversazioni individuali di 45 minuti. Ci raccontano come stanno vivendo l'AI nel loro lavoro. L'aula si costruisce su quello che dicono.",
+    desc: "Nelle due settimane prima dell'aula incontriamo chi promuove il workshop e 4-5 persone del gruppo, in conversazioni individuali di 45 minuti. Ci raccontano come stanno vivendo l'AI nel loro lavoro. Le due sessioni vengono progettate a partire da ciò che emerge da questi incontri.",
   },
   {
     n: "01",
@@ -56,7 +56,7 @@ const moments = [
     session: 2,
     title: "I principi",
     icon: FileText,
-    desc: "Il gruppo chiude scrivendo la prima bozza dei principi: cosa resta alle persone mentre gli agenti AI eseguono, e cosa deve fare l'organizzazione perché usare l'AI diventi un'abitudine di tutti.",
+    desc: "Il gruppo chiude scrivendo la prima bozza dei principi: cosa resta alle persone mentre gli agenti AI eseguono, chi risponde delle decisioni prese con l'AI e cosa deve fare l'organizzazione perché usare l'AI diventi un'abitudine di tutti.",
   },
 ];
 
@@ -71,7 +71,7 @@ const outcomes = [
 const faqs = [
   {
     q: "A chi è rivolto il workshop?",
-    a: "A organizzazioni che stanno introducendo l'AI e sentono che le resistenze hanno poco a che fare con gli strumenti. In aula 12-20 persone scelte per essere un campione eterogeneo per ruolo, sede ed esperienza, con almeno un dirigente che partecipa alla pari.",
+    a: "A organizzazioni che stanno introducendo l'AI e sentono che le resistenze hanno poco a che fare con gli strumenti. In aula 12-20 persone scelte per essere un campione eterogeneo per ruolo, sede, esperienza e genere, con almeno un dirigente che partecipa alla pari.",
   },
   {
     q: "Quanto dura?",
@@ -80,6 +80,10 @@ const faqs = [
   {
     q: "È un corso sull'uso dell'AI?",
     a: "No, non insegniamo strumenti e per partecipare non serve saperli usare. Lavoriamo su come l'AI sta cambiando il modo in cui le persone si sentono utili, e su cosa serve perché usarla diventi un'abitudine di tutti.",
+  },
+  {
+    q: "Come si collega alla formazione sull'AI?",
+    a: "Le va accanto. La formazione porta le competenze sugli strumenti; il workshop tiene al centro la persona e il modo in cui vive la trasformazione. Può venire prima di un percorso di formazione, durante o dopo.",
   },
   {
     q: "Cosa succede dopo?",
@@ -209,7 +213,7 @@ const ChiSiamoConAIPage = () => {
               Partiamo da chi l&apos;AI la sta già vivendo.
             </h2>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {[
                 {
                   Icon: Fingerprint,
@@ -220,6 +224,11 @@ const ChiSiamoConAIPage = () => {
                   Icon: Users,
                   title: "L'iniziativa è una leva di engagement",
                   body: "Scegliere, giudicare, prendere iniziativa anche fuori dal proprio ruolo: le persone sentono di contare soprattutto in questa parte del lavoro. Più compiti passano agli strumenti, più pesa quello che resta alle persone. Lo spazio per farlo dipende soprattutto dal contesto, a qualsiasi età.",
+                },
+                {
+                  Icon: Ear,
+                  title: "In gruppo ci si ritrova",
+                  body: "Da soli, perdere una parte del proprio ruolo resta un pensiero privato. Raccontarlo in un gruppo eterogeneo fa scoprire che altri lo stanno vivendo, e che qualcuno ha già trovato un modo nuovo di sentirsi utile. Il confronto rende più consapevoli di cosa si perde e di come ritrovarsi.",
                 },
               ].map(({ Icon, title, body }) => (
                 <div
@@ -246,6 +255,21 @@ const ChiSiamoConAIPage = () => {
               che avremmo passato il decennio successivo in una crisi d&apos;identità permanente,
               chiedendoci a cosa servono gli esseri umani. Quel decennio è passato, e la domanda
               oggi arriva in ogni organizzazione, ruolo per ruolo. Noi partiamo da lì.
+            </p>
+            <p style={{ fontSize: 15, lineHeight: 1.75, color: INK, margin: "20px 0 0", paddingLeft: 20, borderLeft: `3px solid ${INK}`, maxWidth: 720 }}>
+              Gli studi raccolti dall&apos;Osservatorio del Ministero del Lavoro misurano quanto lavoro
+              cambierà. Per{" "}
+              <a href="https://oa.inapp.gov.it/server/api/core/bitstreams/da4b4591-8bc2-4a44-858c-3fc925463bc1/content" target="_blank" rel="noopener noreferrer" style={{ color: INK, textDecoration: "underline", textUnderlineOffset: 4 }}>
+                INAPP
+              </a>{" "}
+              (2024) l&apos;AI può affiancare il lavoro del 26,4% degli occupati italiani e rischia
+              di sostituire quello del 23%;{" "}
+              <a href="https://www.bancaditalia.it/pubblicazioni/qef/2024-0878/QEF_878_24.pdf" target="_blank" rel="noopener noreferrer" style={{ color: INK, textDecoration: "underline", textUnderlineOffset: 4 }}>
+                Banca d&apos;Italia
+              </a>{" "}
+              (2024) non trova differenze per età nell&apos;esposizione. Nessuno di questi numeri
+              racconta come le persone vivono la trasformazione. Il workshop mette al centro
+              proprio questo.
             </p>
             <p style={{ fontSize: 14, lineHeight: 1.75, color: "#555", margin: "28px 0 0" }}>
               Il ragionamento completo è nell&apos;articolo{" "}
