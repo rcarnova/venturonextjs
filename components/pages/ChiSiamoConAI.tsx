@@ -21,7 +21,7 @@ const moments = [
     session: 0,
     title: "Ascolto",
     icon: Ear,
-    desc: "Nelle due settimane prima dell'aula incontriamo chi promuove il workshop e 4-5 persone del gruppo, in conversazioni individuali di 45 minuti. Ci raccontano come stanno vivendo l'AI nel loro lavoro. L'aula si costruisce su quello che dicono.",
+    desc: "Nelle due settimane prima dell'aula incontriamo chi promuove il workshop e 4-5 persone del gruppo, in conversazioni individuali di 45 minuti. Ci raccontano come stanno vivendo l'AI nel loro lavoro. Le due sessioni vengono progettate a partire da ciò che emerge da questi incontri.",
   },
   {
     n: "01",
