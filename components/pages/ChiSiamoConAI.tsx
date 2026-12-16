@@ -13,6 +13,7 @@ import {
   FileText,
   ChevronDown,
   Ear,
+  ArrowUpRight,
 } from "lucide-react";
 
 const moments = [
@@ -93,6 +94,20 @@ const faqs = [
     q: "Cosa succede a quello che le persone raccontano?",
     a: "Nella restituzione nessuna frase è attribuita a una persona, e vale anche per le conversazioni individuali. Lo diciamo a tutti fin dal primo contatto: senza questa garanzia le persone non parlano davvero.",
   },
+];
+
+const WIRED = "https://www.wired.com/story/brain-power/";
+
+const studyStats = [
+  { big: "26,4%", txt: "degli occupati italiani lavora dove l'AI può affiancare il lavoro", src: "INAPP, 2024", href: "https://oa.inapp.gov.it/server/api/core/bitstreams/da4b4591-8bc2-4a44-858c-3fc925463bc1/content" },
+  { big: "23%", txt: "lavora dove l'AI rischia di sostituirlo", src: "INAPP, 2024", href: "https://oa.inapp.gov.it/server/api/core/bitstreams/da4b4591-8bc2-4a44-858c-3fc925463bc1/content" },
+  { big: "Età", txt: "nessuna differenza nell'esposizione all'AI", src: "Banca d'Italia, 2024", href: "https://www.bancaditalia.it/pubblicazioni/qef/2024-0878/QEF_878_24.pdf" },
+];
+
+const relatedArticles = [
+  { href: "/magazine/ai-generazioni-identita", title: "L'età c'entra poco. L'AI, il ruolo e chi siamo al lavoro", tag: "Il ragionamento completo" },
+  { href: "/magazine/competenze-ai-cultura", title: "Non è (solo) un problema di competenze", tag: "Sullo stesso tema" },
+  { href: "/magazine/ai-ascolto", title: "L'AI ci darà più ascolto. Ma ascolto è un'altra cosa", tag: "Sullo stesso tema" },
 ];
 
 const ACCENT = "#E6FF3D";
@@ -247,45 +262,55 @@ const ChiSiamoConAIPage = () => {
                 </div>
               ))}
             </div>
-            <p style={{ fontSize: 15, lineHeight: 1.75, color: INK, margin: "32px 0 0", paddingLeft: 20, borderLeft: `3px solid ${INK}`, maxWidth: 720 }}>
-              Nel 2014 Kevin Kelly scriveva su{" "}
-              <a href="https://www.wired.com/story/brain-power/" target="_blank" rel="noopener noreferrer" style={{ color: INK, textDecoration: "underline", textUnderlineOffset: 4 }}>
-                Wired
-              </a>{" "}
-              che avremmo passato il decennio successivo in una crisi d&apos;identità permanente,
-              chiedendoci a cosa servono gli esseri umani. Quel decennio è passato, e la domanda
-              oggi arriva in ogni organizzazione, ruolo per ruolo. Noi partiamo da lì.
-            </p>
-            <p style={{ fontSize: 15, lineHeight: 1.75, color: INK, margin: "20px 0 0", paddingLeft: 20, borderLeft: `3px solid ${INK}`, maxWidth: 720 }}>
-              Gli studi raccolti dall&apos;Osservatorio del Ministero del Lavoro misurano quanto lavoro
-              cambierà. Per{" "}
-              <a href="https://oa.inapp.gov.it/server/api/core/bitstreams/da4b4591-8bc2-4a44-858c-3fc925463bc1/content" target="_blank" rel="noopener noreferrer" style={{ color: INK, textDecoration: "underline", textUnderlineOffset: 4 }}>
-                INAPP
-              </a>{" "}
-              (2024) l&apos;AI può affiancare il lavoro del 26,4% degli occupati italiani e rischia
-              di sostituire quello del 23%;{" "}
-              <a href="https://www.bancaditalia.it/pubblicazioni/qef/2024-0878/QEF_878_24.pdf" target="_blank" rel="noopener noreferrer" style={{ color: INK, textDecoration: "underline", textUnderlineOffset: 4 }}>
-                Banca d&apos;Italia
-              </a>{" "}
-              (2024) non trova differenze per età nell&apos;esposizione. Nessuno di questi numeri
-              racconta come le persone vivono la trasformazione. Il workshop mette al centro
-              proprio questo.
-            </p>
-            <p style={{ fontSize: 14, lineHeight: 1.75, color: "#555", margin: "28px 0 0" }}>
-              Il ragionamento completo è nell&apos;articolo{" "}
-              <Link href="/magazine/ai-generazioni-identita" style={{ color: INK, textDecoration: "underline", textUnderlineOffset: 4 }}>
-                L&apos;età c&apos;entra poco. L&apos;AI, il ruolo e chi siamo al lavoro
-              </Link>
-              . Sullo stesso tema anche{" "}
-              <Link href="/magazine/competenze-ai-cultura" style={{ color: INK, textDecoration: "underline", textUnderlineOffset: 4 }}>
-                Non è (solo) un problema di competenze
-              </Link>{" "}
-              e{" "}
-              <Link href="/magazine/ai-ascolto" style={{ color: INK, textDecoration: "underline", textUnderlineOffset: 4 }}>
-                L&apos;AI ci darà più ascolto. Ma ascolto è un&apos;altra cosa
-              </Link>
-              .
-            </p>
+            <div style={{ marginTop: 72 }}>
+              <span style={{ ...MONO, fontSize: 11, letterSpacing: "0.14em", textTransform: "uppercase", color: "#888" }}>
+                Kevin Kelly,{" "}
+                <a href={WIRED} target="_blank" rel="noopener noreferrer" style={{ color: "#888", textDecoration: "underline", textUnderlineOffset: 4 }}>
+                  Wired
+                </a>
+                , 2014
+              </span>
+              <blockquote style={{ ...SERIF_ITALIC, fontSize: "clamp(28px, 4vw, 48px)", lineHeight: 1.2, margin: "16px 0 0", maxWidth: 820, color: INK }}>
+                «Passeremo il prossimo decennio […] in una crisi d&apos;identità permanente, chiedendoci di continuo a cosa servono gli esseri umani.»
+              </blockquote>
+              <p style={{ fontSize: 16, lineHeight: 1.75, color: "#444", margin: "24px 0 0", maxWidth: 640 }}>
+                Quel decennio è passato, e la domanda oggi arriva in ogni organizzazione, ruolo per ruolo. Noi partiamo da lì.
+              </p>
+
+              <div className="grid grid-cols-1 md:grid-cols-3" style={{ marginTop: 56, borderTop: `3px solid ${INK}` }}>
+                {studyStats.map((s) => (
+                  <div key={s.big} style={{ padding: "28px 24px 28px 0" }}>
+                    <div style={{ fontFamily: "'Space Grotesk', system-ui, sans-serif", fontSize: "clamp(44px, 6vw, 72px)", fontWeight: 700, lineHeight: 1, letterSpacing: "-0.03em" }}>
+                      {s.big}
+                    </div>
+                    <p style={{ fontSize: 14, lineHeight: 1.6, color: "#444", margin: "12px 0 8px", maxWidth: 240 }}>{s.txt}</p>
+                    <a href={s.href} target="_blank" rel="noopener noreferrer" style={{ ...MONO, fontSize: 11, color: "#888", textDecoration: "underline", textUnderlineOffset: 4 }}>
+                      {s.src}
+                    </a>
+                  </div>
+                ))}
+              </div>
+              <p style={{ fontSize: 13, lineHeight: 1.6, color: "#888", margin: "0 0 20px", maxWidth: 640 }}>
+                Dagli studi raccolti dall&apos;Osservatorio del Ministero del Lavoro sull&apos;adozione dell&apos;AI.
+              </p>
+              <p style={{ margin: 0, maxWidth: 760 }}>
+                <span style={{ fontFamily: "'Space Grotesk', system-ui, sans-serif", fontSize: "clamp(20px, 2.4vw, 28px)", fontWeight: 700, lineHeight: 1.45, background: ACCENT, boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone", padding: "2px 8px" }}>
+                  Nessuno di questi numeri racconta come le persone vivono la trasformazione. Il workshop mette al centro proprio questo.
+                </span>
+              </p>
+
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4" style={{ marginTop: 48 }}>
+                {relatedArticles.map((a) => (
+                  <Link key={a.href} href={a.href} style={{ display: "block", padding: "20px 20px 24px", border: "1px solid #E2E2E2", color: INK, textDecoration: "none" }}>
+                    <span style={{ ...MONO, fontSize: 10, letterSpacing: "0.12em", textTransform: "uppercase", opacity: 0.55 }}>{a.tag}</span>
+                    <span style={{ fontFamily: "'Space Grotesk', system-ui, sans-serif", display: "flex", justifyContent: "space-between", gap: 12, fontSize: 16, fontWeight: 600, lineHeight: 1.35, marginTop: 10 }}>
+                      {a.title}
+                      <ArrowUpRight size={18} style={{ flexShrink: 0, opacity: 0.6 }} />
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </div>
           </div>
         </section>
 
