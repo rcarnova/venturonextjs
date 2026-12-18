@@ -57,7 +57,7 @@ const moments = [
     session: 2,
     title: "I principi",
     icon: FileText,
-    desc: "Il gruppo chiude scrivendo la prima bozza dei principi: cosa resta alle persone mentre gli agenti AI eseguono, chi risponde delle decisioni prese con l'AI e cosa deve fare l'organizzazione perché usare l'AI diventi un'abitudine di tutti. Gli strumenti cambiano in fretta: i principi si rivedono quando torniamo dopo un mese.",
+    desc: "Il gruppo chiude scrivendo la prima bozza dei principi: cosa resta alle persone mentre gli agenti AI eseguono, chi risponde delle decisioni prese con l'AI e cosa deve fare l'organizzazione perché l'AI entri nel lavoro di tutti. Gli strumenti cambiano in fretta: i principi si rivedono quando torniamo dopo un mese.",
   },
 ];
 
@@ -80,7 +80,7 @@ const faqs = [
   },
   {
     q: "È un corso sull'uso dell'AI?",
-    a: "No, non insegniamo strumenti e per partecipare non serve saperli usare. Lavoriamo su come l'AI sta cambiando il modo in cui le persone si sentono utili, e su cosa serve perché usarla diventi un'abitudine di tutti.",
+    a: "No, non insegniamo strumenti e per partecipare non serve saperli usare. Lavoriamo con qualsiasi strumento l'azienda abbia scelto, senza legami con i fornitori. Il tema è come l'AI sta cambiando il modo in cui le persone si sentono utili, e cosa serve perché entri nel lavoro di tutti.",
   },
   {
     q: "Come si collega alla formazione sull'AI?",
