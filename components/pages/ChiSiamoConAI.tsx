@@ -29,7 +29,7 @@ const moments = [
     session: 1,
     title: "Di cosa parliamo",
     icon: Fingerprint,
-    desc: "Partiamo da quello che è emerso nelle conversazioni e mettiamo in comune le parole. Gli agenti AI svolgono sempre più compiti da soli; alle persone resta scegliere, giudicare, prendere iniziativa anche fuori dal proprio ruolo. Noi chiamiamo questa capacità agenticità.",
+    desc: "Partiamo da quello che è emerso nelle conversazioni e mettiamo in comune le parole. Gli agenti AI svolgono sempre più compiti da soli; alle persone resta scegliere, giudicare, prendere iniziativa anche fuori dal proprio ruolo. Noi chiamiamo questa capacità agenticità: è il modo in cui le persone fanno propria l'AI.",
   },
   {
     n: "02",

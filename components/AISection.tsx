@@ -52,7 +52,8 @@ const AISection = () => {
               <p className="mb-4">
                 Licenze attivate, corsi fatti, eppure l&apos;uso resta in superficie. Dietro c&apos;è spesso
                 una domanda che nessuno fa ad alta voce: quanto conto, adesso? Finché resta non detta,
-                frena l&apos;adozione e pesa sulla motivazione di ogni giorno.
+                frena l&apos;adozione e pesa sulla motivazione di ogni giorno. Le licenze si comprano; fare
+                propria l&apos;AI richiede che le persone sappiano cosa resta a loro.
               </p>
               <p className="m-0">
                 In due mezze giornate facciamo emergere cosa le persone temono di perdere, dove sentono di
