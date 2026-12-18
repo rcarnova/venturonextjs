@@ -55,9 +55,9 @@ const AISection = () => {
                 lì che oggi si gioca l&apos;engagement.
               </p>
               <p className="m-0">
-                In due mezze giornate facciamo emergere dove le persone sentono di poter incidere, cosa temono
-                di perdere e cosa serve perché l&apos;iniziativa diventi un&apos;abitudine, prima di
-                decidere come cambiare.
+                In due mezze giornate facciamo emergere cosa le persone temono di perdere, dove sentono di
+                poter fare la differenza e di cosa hanno bisogno per prendere iniziativa ogni giorno, prima
+                di decidere come cambiare.
               </p>
             </div>
           </div>
