@@ -57,7 +57,7 @@ const moments = [
     session: 2,
     title: "I principi",
     icon: FileText,
-    desc: "Il gruppo chiude scrivendo la prima bozza dei principi: cosa resta alle persone mentre gli agenti AI eseguono, chi risponde delle decisioni prese con l'AI e cosa deve fare l'organizzazione perché usare l'AI diventi un'abitudine di tutti.",
+    desc: "Il gruppo chiude scrivendo la prima bozza dei principi: cosa resta alle persone mentre gli agenti AI eseguono, chi risponde delle decisioni prese con l'AI e cosa deve fare l'organizzazione perché usare l'AI diventi un'abitudine di tutti. Gli strumenti cambiano in fretta: i principi si rivedono quando torniamo dopo un mese.",
   },
 ];
 
@@ -76,7 +76,7 @@ const faqs = [
   },
   {
     q: "Quanto dura?",
-    a: "Due mezze giornate di circa quattro ore, in presenza, a una settimana di distanza. Prima ci sono le conversazioni di ascolto con chi lo promuove e con 4-5 persone del gruppo, più tre domande narrative per tutti i partecipanti. Tra le due sessioni ognuno osserva il proprio lavoro con una traccia semplice. Entro due settimane dalla fine restituiamo quello che è emerso in un incontro dal vivo. Dopo un mese torniamo a sentire 3-4 persone del gruppo, per capire cosa si è mosso.",
+    a: "Due mezze giornate di circa quattro ore, in presenza, a una settimana di distanza. Prima ci sono le conversazioni di ascolto con chi lo promuove e con 4-5 persone del gruppo, più tre domande narrative per tutti i partecipanti. Tra le due sessioni ognuno osserva il proprio lavoro con una traccia semplice, e prova l'AI su un proprio compito annotando come si è sentito. Entro due settimane dalla fine restituiamo quello che è emerso in un incontro dal vivo. Dopo un mese torniamo a sentire 3-4 persone del gruppo, per capire cosa si è mosso.",
   },
   {
     q: "È un corso sull'uso dell'AI?",
