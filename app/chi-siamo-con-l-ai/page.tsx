@@ -4,7 +4,7 @@ import ChiSiamoConAIPage from "@/components/pages/ChiSiamoConAI";
 export const metadata: Metadata = {
   title: "Chi siamo con l'AI — Workshop su AI, ruolo e identità",
   description:
-    "Gli strumenti AI ci sono, ma l'uso resta in superficie e nessuno dice perché. Un workshop per far emergere cosa frena le persone e cosa le motiva.",
+    "Gli strumenti AI ci sono, ma l'adozione non decolla e nessuno dice perché. Un workshop per prendere consapevolezza del proprio ruolo e fare propria l'AI.",
   alternates: {
     canonical: "https://venturoconsulting.it/chi-siamo-con-l-ai",
   },
@@ -12,14 +12,14 @@ export const metadata: Metadata = {
     "workshop intelligenza artificiale aziende",
     "AI e identità professionale",
     "agenticità",
-    "agenticità ed engagement",
+    "adozione dell'AI e agenticità",
     "change management AI",
     "cultura organizzativa AI",
   ],
   openGraph: {
     title: "Chi siamo con l'AI — Workshop su AI, ruolo e identità",
     description:
-      "Con l'AI cambia il modo in cui le persone si sentono utili. Ascoltiamo il gruppo, poi due mezze giornate per farlo emergere prima di decidere come cambiare.",
+      "Gli strumenti AI ci sono, ma l'adozione non decolla e nessuno dice perché. Un workshop per prendere consapevolezza del proprio ruolo e fare propria l'AI.",
     url: "https://venturoconsulting.it/chi-siamo-con-l-ai",
     siteName: "Venturo",
     locale: "it_IT",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Chi siamo con l'AI — Workshop su AI, ruolo e identità",
     description:
-      "Con l'AI cambia il modo in cui le persone si sentono utili. Ascolto e due mezze giornate per farlo emergere.",
+      "Gli strumenti AI ci sono, ma l'adozione non decolla e nessuno dice perché. Un workshop per prendere consapevolezza del proprio ruolo e fare propria l'AI.",
   },
 };
 
