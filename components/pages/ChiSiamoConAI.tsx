@@ -29,7 +29,7 @@ const moments = [
     session: 1,
     title: "Di cosa parliamo",
     icon: Fingerprint,
-    desc: "Partiamo da quello che è emerso nelle conversazioni e mettiamo in comune le parole. Gli agenti AI svolgono sempre più compiti da soli; alle persone resta scegliere, giudicare, prendere iniziativa anche fuori dal proprio ruolo. Noi chiamiamo questa capacità agenticità: è il modo in cui le persone fanno propria l'AI.",
+    desc: "Partiamo da quello che è emerso nelle conversazioni e mettiamo in comune le parole. Gli agenti AI svolgono sempre più compiti da soli; alle persone resta scegliere, giudicare, prendere iniziativa anche fuori dal proprio ruolo. È l'agenticità, il modo in cui le persone fanno propria l'AI.",
   },
   {
     n: "02",
@@ -48,9 +48,9 @@ const moments = [
   {
     n: "04",
     session: 2,
-    title: "Dove si accende l'iniziativa",
+    title: "Dove si accende l'agenticità",
     icon: Zap,
-    desc: "Riprendiamo le mappe alla luce della settimana passata: dove le persone prendono già iniziativa, cosa la frena e cosa le farebbe sentire più coinvolte. Ne esce una lettura concreta di motivazione ed engagement.",
+    desc: "Riprendiamo le mappe alla luce della settimana passata: dove le persone prendono già iniziativa, cosa la frena e cosa le farebbe sentire più coinvolte. Ne esce una lettura concreta di cosa serve, nel vostro contesto, per fare propria l'AI.",
   },
   {
     n: "05",
@@ -62,10 +62,11 @@ const moments = [
 ];
 
 const outcomes = [
+  "Una lettura di cosa frena l'adozione dell'AI nel vostro contesto e da dove ripartire.",
   "La mappa del ruolo ieri, oggi e domani, con le parole delle persone.",
-  "Una lettura dei pattern: dove l'iniziativa nasce e dove si spegne, tra ruoli, funzioni e sedi.",
+  "Una lettura dei pattern: dove l'agenticità nasce e dove si spegne, tra ruoli, funzioni e sedi.",
   "Le condizioni di contesto chieste dal gruppo, con le nostre raccomandazioni su 2-3 interventi possibili.",
-  "Un gruppo di persone che sa dire cosa le motiva nel lavoro con l'AI, e può portarlo nel resto dell'organizzazione.",
+  "Un gruppo di persone consapevole di come cambia il proprio ruolo con l'AI, che può portare questa consapevolezza nel resto dell'organizzazione.",
   "La prima bozza dei principi, scritta dal gruppo, da allargare poi al resto dell'organizzazione.",
 ];
 
@@ -137,7 +138,7 @@ const ChiSiamoConAIPage = () => {
     <div style={{ backgroundColor: "#fff", color: INK }}>
       <SEO
         title="Chi siamo con l'AI — Workshop su AI, ruolo e identità"
-        description="Gli strumenti AI ci sono, ma l'uso resta in superficie e nessuno dice perché. Un workshop per far emergere cosa frena le persone e cosa le motiva."
+        description="Gli strumenti AI ci sono, ma l'adozione non decolla e nessuno dice perché. Un workshop per prendere consapevolezza del proprio ruolo e fare propria l'AI."
         canonical="https://venturoconsulting.it/chi-siamo-con-l-ai"
         lang="it"
       />
@@ -191,12 +192,10 @@ const ChiSiamoConAIPage = () => {
                 margin: "0 0 48px",
               }}
             >
-              Gli strumenti ci sono, la formazione pure. Eppure l&apos;AI resta ai margini del
-              lavoro, e in riunione nessuno dice perché. Dietro c&apos;è spesso una domanda che le
-              persone si fanno da sole: quanto conto, adesso? Il workshop la porta allo scoperto.
-              Parte da conversazioni individuali con alcune persone del gruppo. Poi, in due mezze
-              giornate, il gruppo prende consapevolezza di come sta cambiando il proprio ruolo, prova l&apos;AI
-              sul proprio lavoro e mette a fuoco di cosa ha bisogno per prendere iniziativa.
+              Gli strumenti ci sono, la formazione pure. Eppure l&apos;adozione dell&apos;AI non
+              decolla, e in riunione nessuno dice perché. Dietro c&apos;è spesso una domanda che le
+              persone si fanno da sole: quanto conto, adesso? Il workshop la porta allo scoperto,
+              perché le persone possano fare propria l&apos;AI.
             </p>
 
             <div
@@ -234,13 +233,12 @@ const ChiSiamoConAIPage = () => {
             </h2>
             <p style={{ fontSize: 17, lineHeight: 1.7, color: "#333", maxWidth: 680, margin: "0 0 20px" }}>
               Fare propria l&apos;AI chiede due cose. La prima è la consapevolezza: capire come il
-              proprio ruolo sta cambiando e come cambierà. La seconda è l&apos;esplorazione: l&apos;AI
-              allarga le possibilità di ciascuno, ma le scopre solo chi si mette in gioco e la prova
-              sul proprio lavoro.
+              proprio ruolo sta cambiando e come cambierà. La seconda è mettersi in gioco: l&apos;AI
+              allarga le possibilità di ciascuno, ma le scopre solo chi la prova sul proprio lavoro.
             </p>
             <p style={{ fontSize: 17, lineHeight: 1.7, color: "#333", maxWidth: 680, margin: "0 0 40px" }}>
               Nel workshop la consapevolezza passa dalla mappa del ruolo ieri, oggi e domani.
-              L&apos;esplorazione dalla settimana tra le due sessioni, in cui ognuno prova l&apos;AI su
+              La prova sul campo dalla settimana tra le due sessioni, in cui ognuno prova l&apos;AI su
               un proprio compito e annota come si è sentito.
             </p>
 
@@ -253,8 +251,8 @@ const ChiSiamoConAIPage = () => {
                 },
                 {
                   Icon: Users,
-                  title: "L'iniziativa è una leva di engagement",
-                  body: "Scegliere, giudicare, prendere iniziativa anche fuori dal proprio ruolo: le persone sentono di contare soprattutto in questa parte del lavoro. Più compiti passano agli strumenti, più pesa quello che resta alle persone. Lo spazio per farlo dipende soprattutto dal contesto, a qualsiasi età.",
+                  title: "L'agenticità fa la differenza",
+                  body: "Scegliere, giudicare, prendere iniziativa anche fuori dal proprio ruolo: la chiamiamo agenticità. Più compiti passano agli strumenti, più pesa questa parte del lavoro, perché le persone sentono di contare soprattutto qui. Lo spazio per esercitarla dipende soprattutto dal contesto.",
                 },
                 {
                   Icon: Ear,
@@ -355,9 +353,9 @@ const ChiSiamoConAIPage = () => {
               })}
             </div>
             <p style={{ fontSize: 15, lineHeight: 1.7, color: INK, margin: "32px 0 0", maxWidth: 640 }}>
-              <strong>Tra le due sessioni passa una settimana.</strong> Ognuno annota i momenti in cui
-              ha preso un&apos;iniziativa che contava e quelli in cui si è fermato. È il materiale da cui
-              riparte la seconda sessione.
+              <strong>Tra le due sessioni passa una settimana.</strong> Ognuno prova l&apos;AI su un proprio
+              compito e annota come si è sentito, i momenti in cui ha preso un&apos;iniziativa che contava e
+              quelli in cui si è fermato. È il materiale da cui riparte la seconda sessione.
             </p>
           </div>
         </section>
