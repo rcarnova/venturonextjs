@@ -195,8 +195,8 @@ const ChiSiamoConAIPage = () => {
               lavoro, e in riunione nessuno dice perché. Dietro c&apos;è spesso una domanda che le
               persone si fanno da sole: quanto conto, adesso? Il workshop la porta allo scoperto.
               Parte da conversazioni individuali con alcune persone del gruppo. Poi, in due mezze
-              giornate, il gruppo mette a fuoco cosa teme di perdere con l&apos;AI, dove sente di
-              poter fare la differenza e di cosa ha bisogno per prendere iniziativa.
+              giornate, il gruppo prende consapevolezza di come sta cambiando il proprio ruolo, prova l&apos;AI
+              sul proprio lavoro e mette a fuoco di cosa ha bisogno per prendere iniziativa.
             </p>
 
             <div
@@ -229,9 +229,20 @@ const ChiSiamoConAIPage = () => {
             <span style={{ ...MONO, fontSize: 10, letterSpacing: "0.14em", textTransform: "uppercase", color: "#888", display: "block", marginBottom: 32 }}>
               Il nostro approccio
             </span>
-            <h2 style={{ ...H2, margin: "0 0 40px", maxWidth: 640 }}>
-              Partiamo da chi l&apos;AI la sta già vivendo.
+            <h2 style={{ ...H2, margin: "0 0 24px", maxWidth: 640 }}>
+              Per usare l&apos;AI serve vedere dove va il proprio ruolo.
             </h2>
+            <p style={{ fontSize: 17, lineHeight: 1.7, color: "#333", maxWidth: 680, margin: "0 0 20px" }}>
+              Fare propria l&apos;AI chiede due cose. La prima è la consapevolezza: capire come il
+              proprio ruolo sta cambiando e come cambierà. La seconda è l&apos;esplorazione: l&apos;AI
+              allarga le possibilità di ciascuno, ma le scopre solo chi si mette in gioco e la prova
+              sul proprio lavoro.
+            </p>
+            <p style={{ fontSize: 17, lineHeight: 1.7, color: "#333", maxWidth: 680, margin: "0 0 40px" }}>
+              Nel workshop la consapevolezza passa dalla mappa del ruolo ieri, oggi e domani.
+              L&apos;esplorazione dalla settimana tra le due sessioni, in cui ognuno prova l&apos;AI su
+              un proprio compito e annota come si è sentito.
+            </p>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {[
