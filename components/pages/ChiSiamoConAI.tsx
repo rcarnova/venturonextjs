@@ -41,9 +41,9 @@ const moments = [
   {
     n: "03",
     session: 1,
-    title: "La mappa",
+    title: "Il mio ruolo ieri, oggi e domani",
     icon: Map,
-    desc: "Il gruppo costruisce insieme tre colonne: cosa temo di perdere, dove sento di valere, cosa farei se l'AI mi liberasse tempo.",
+    desc: "Il gruppo costruisce una mappa in tre colonne. Ieri: cosa del mio ruolo mi faceva sentire utile e temo di perdere. Oggi: dove sento di valere adesso. Domani: cosa farei se l'AI mi liberasse tempo. Messe una accanto all'altra, le colonne mostrano cosa il cambiamento toglie e cosa rende possibile.",
   },
   {
     n: "04",
@@ -62,7 +62,7 @@ const moments = [
 ];
 
 const outcomes = [
-  "La mappa delle sfide e dei punti di valore, con le parole delle persone.",
+  "La mappa del ruolo ieri, oggi e domani, con le parole delle persone.",
   "Una lettura dei pattern: dove l'iniziativa nasce e dove si spegne, tra ruoli, funzioni e sedi.",
   "Le condizioni di contesto chieste dal gruppo, con le nostre raccomandazioni su 2-3 interventi possibili.",
   "Un gruppo di persone che sa dire cosa le motiva nel lavoro con l'AI, e può portarlo nel resto dell'organizzazione.",
@@ -73,6 +73,10 @@ const faqs = [
   {
     q: "A chi è rivolto il workshop?",
     a: "A organizzazioni che stanno introducendo l'AI e sentono che le resistenze hanno poco a che fare con gli strumenti. In aula 12-20 persone scelte per essere un campione eterogeneo per ruolo, sede, esperienza e genere, con almeno un dirigente che partecipa alla pari.",
+  },
+  {
+    q: "Si può fare con un solo reparto?",
+    a: "Sì. Con un reparto la domanda diventa collettiva: il marketing ieri, oggi e domani. La mappa mostra cosa il reparto teme di perdere, dove porta valore oggi e cosa potrebbe diventare. Il gruppo resta eterogeneo per esperienza e anzianità, e coinvolge chi guida il reparto.",
   },
   {
     q: "Quanto dura?",
