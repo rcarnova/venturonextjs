@@ -188,10 +188,11 @@ const ChiSiamoConAIPage = () => {
               }}
             >
               Il ruolo è una delle fonti più forti di identità al lavoro. Con l&apos;AI le attività
-              cambiano, e con loro il modo in cui le persone si sentono utili. Prima ascoltiamo
-              alcune persone del gruppo, poi in due mezze giornate facciamo emergere cosa temono di
-              perdere, dove sentono di poter incidere e cosa serve perché prendere iniziativa
-              diventi un&apos;abitudine.
+              cambiano, e con loro il modo in cui le persone si sentono utili. Il workshop
+              parte da conversazioni individuali con alcune persone del gruppo. Poi, in due mezze
+              giornate, il gruppo mette a fuoco tre cose: cosa teme di perdere con l&apos;AI, dove
+              sente di poter fare la differenza e di cosa ha bisogno per prendere iniziativa nel
+              lavoro di ogni giorno.
             </p>
 
             <div
