@@ -46,13 +46,13 @@ const AISection = () => {
         <AnimatedSection delay={100}>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mt-10 md:mt-14">
             <p className="lg:col-span-5 text-2xl md:text-3xl font-semibold leading-tight m-0">
-              L&apos;AI non mette in crisi le attività. Mette in crisi il ruolo come fonte di identità.
+              L&apos;AI c&apos;è. Le persone frenano, e nessuno dice perché.
             </p>
             <div className="lg:col-span-6 lg:col-start-7 text-lg leading-relaxed text-[#0D0D0B]/80">
               <p className="mb-4">
-                Quando gli agenti eseguono, alle persone resta la parte che motiva davvero: scegliere,
-                giudicare, prendere iniziativa oltre il proprio ruolo. È l&apos;agenticità, e per noi è
-                lì che oggi si gioca l&apos;engagement.
+                Licenze attivate, corsi fatti, eppure l&apos;uso resta in superficie. Dietro c&apos;è spesso
+                una domanda che nessuno fa ad alta voce: quanto conto, adesso? Finché resta non detta,
+                frena l&apos;adozione e pesa sulla motivazione di ogni giorno.
               </p>
               <p className="m-0">
                 In due mezze giornate facciamo emergere cosa le persone temono di perdere, dove sentono di

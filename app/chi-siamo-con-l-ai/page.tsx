@@ -4,7 +4,7 @@ import ChiSiamoConAIPage from "@/components/pages/ChiSiamoConAI";
 export const metadata: Metadata = {
   title: "Chi siamo con l'AI — Workshop su AI, ruolo e identità",
   description:
-    "Ascolto e due mezze giornate con un gruppo eterogeneo: cosa le persone temono di perdere con l'AI e dove sentono di poter prendere iniziativa.",
+    "Gli strumenti AI ci sono, ma l'uso resta in superficie e nessuno dice perché. Un workshop per far emergere cosa frena le persone e cosa le motiva.",
   alternates: {
     canonical: "https://venturoconsulting.it/chi-siamo-con-l-ai",
   },
