@@ -62,6 +62,7 @@ const moments = [
 ];
 
 const outcomes = [
+  "Una lettura di cosa frena l'uso dell'AI nel vostro contesto e da dove ripartire.",
   "La mappa del ruolo ieri, oggi e domani, con le parole delle persone.",
   "Una lettura dei pattern: dove l'iniziativa nasce e dove si spegne, tra ruoli, funzioni e sedi.",
   "Le condizioni di contesto chieste dal gruppo, con le nostre raccomandazioni su 2-3 interventi possibili.",
@@ -193,10 +194,8 @@ const ChiSiamoConAIPage = () => {
             >
               Gli strumenti ci sono, la formazione pure. Eppure l&apos;AI resta ai margini del
               lavoro, e in riunione nessuno dice perché. Dietro c&apos;è spesso una domanda che le
-              persone si fanno da sole: quanto conto, adesso? Il workshop la porta allo scoperto.
-              Parte da conversazioni individuali con alcune persone del gruppo. Poi, in due mezze
-              giornate, il gruppo prende consapevolezza di come sta cambiando il proprio ruolo, prova l&apos;AI
-              sul proprio lavoro e mette a fuoco di cosa ha bisogno per prendere iniziativa.
+              persone si fanno da sole: quanto conto, adesso? Il workshop la porta allo scoperto,
+              perché le persone possano fare propria l&apos;AI.
             </p>
 
             <div
@@ -355,9 +354,9 @@ const ChiSiamoConAIPage = () => {
               })}
             </div>
             <p style={{ fontSize: 15, lineHeight: 1.7, color: INK, margin: "32px 0 0", maxWidth: 640 }}>
-              <strong>Tra le due sessioni passa una settimana.</strong> Ognuno annota i momenti in cui
-              ha preso un&apos;iniziativa che contava e quelli in cui si è fermato. È il materiale da cui
-              riparte la seconda sessione.
+              <strong>Tra le due sessioni passa una settimana.</strong> Ognuno prova l&apos;AI su un proprio
+              compito e annota come si è sentito, i momenti in cui ha preso un&apos;iniziativa che contava e
+              quelli in cui si è fermato. È il materiale da cui riparte la seconda sessione.
             </p>
           </div>
         </section>
