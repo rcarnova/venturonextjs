@@ -133,7 +133,7 @@ const ChiSiamoConAIPage = () => {
     <div style={{ backgroundColor: "#fff", color: INK }}>
       <SEO
         title="Chi siamo con l'AI — Workshop su AI, ruolo e identità"
-        description="Ascolto e due mezze giornate con un gruppo eterogeneo: cosa le persone temono di perdere con l'AI e dove sentono di poter prendere iniziativa."
+        description="Gli strumenti AI ci sono, ma l'uso resta in superficie e nessuno dice perché. Un workshop per far emergere cosa frena le persone e cosa le motiva."
         canonical="https://venturoconsulting.it/chi-siamo-con-l-ai"
         lang="it"
       />
@@ -187,12 +187,12 @@ const ChiSiamoConAIPage = () => {
                 margin: "0 0 48px",
               }}
             >
-              Il ruolo è una delle fonti più forti di identità al lavoro. Con l&apos;AI le attività
-              cambiano, e con loro il modo in cui le persone si sentono utili. Il workshop
-              parte da conversazioni individuali con alcune persone del gruppo. Poi, in due mezze
-              giornate, il gruppo mette a fuoco tre cose: cosa teme di perdere con l&apos;AI, dove
-              sente di poter fare la differenza e di cosa ha bisogno per prendere iniziativa nel
-              lavoro di ogni giorno.
+              Gli strumenti ci sono, la formazione pure. Eppure l&apos;AI resta ai margini del
+              lavoro, e in riunione nessuno dice perché. Dietro c&apos;è spesso una domanda che le
+              persone si fanno da sole: quanto conto, adesso? Il workshop la porta allo scoperto.
+              Parte da conversazioni individuali con alcune persone del gruppo. Poi, in due mezze
+              giornate, il gruppo mette a fuoco cosa teme di perdere con l&apos;AI, dove sente di
+              poter fare la differenza e di cosa ha bisogno per prendere iniziativa.
             </p>
 
             <div
