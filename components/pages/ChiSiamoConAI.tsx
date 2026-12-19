@@ -112,7 +112,7 @@ const studyStats = [
 const relatedArticles = [
   { href: "/magazine/ai-generazioni-identita", title: "L'età c'entra poco. L'AI, il ruolo e chi siamo al lavoro", tag: "Il ragionamento completo" },
   { href: "/magazine/competenze-ai-cultura", title: "Non è (solo) un problema di competenze", tag: "Sullo stesso tema" },
-  { href: "/magazine/ai-ascolto", title: "L'AI ci darà più ascolto. Ma ascolto è un'altra cosa", tag: "Sullo stesso tema" },
+  { href: "/magazine/fare-propria-ai", title: "Le licenze si comprano. L'AI si fa propria.", tag: "Sullo stesso tema" },
 ];
 
 const ACCENT = "#E6FF3D";

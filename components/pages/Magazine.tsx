@@ -8,6 +8,17 @@ import ArticleCard from "@/components/ArticleCard";
 const articles = [
   {
     category: "cultura organizzativa",
+    title: "Le licenze si comprano. L'AI si fa propria.",
+    excerpt:
+      "Tante aziende hanno l'AI, poche la usano davvero. Il divario tra comprare una tecnologia e farla entrare nel lavoro ha un nome da venticinque anni.",
+    date: "19 dic 2026",
+    readTime: "6 min",
+    link: "/magazine/fare-propria-ai",
+    author: "Rosario",
+    tags: ["cultura organizzativa", "innovazione"],
+  },
+  {
+    category: "cultura organizzativa",
     title: "Una cultura tossica si riconosce da ciò che tollera.",
     excerpt:
       "Il primo segnale si legge su un post-it. Dove guardare, cosa dicono i dati e perché la via d'uscita passa dal dialogo.",

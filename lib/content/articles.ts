@@ -16,6 +16,14 @@ export type ArticleMeta = {
 };
 
 export const ARTICLES: Record<string, ArticleMeta> = {
+  "fare-propria-ai": {
+    title: "Le licenze si comprano. L'AI si fa propria.",
+    seoTitle: "Dall'adozione dell'AI al farla propria",
+    description: "Licenze attivate, corsi fatti, eppure l'uso dell'AI resta in superficie. Cos'è l'assimilation gap e cosa serve perché le persone facciano propria l'AI.",
+    enSlug: "making-ai-your-own",
+    datePublished: "2026-12-19",
+    author: "rosario",
+  },
   "cultura-tossica-segnali": {
     title: "Una cultura tossica si riconosce da ciò che tollera.",
     seoTitle: "Cultura tossica in azienda: come riconoscerla",
