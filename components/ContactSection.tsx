@@ -10,7 +10,7 @@ import { useToast } from "@/hooks/use-toast";
 import { Send } from "lucide-react";
 import AnimatedSection from "./AnimatedSection";
 import GlowTitle from "./GlowTitle";
-import { supabase } from "@/integrations/supabase/client";
+import { leggiOrigineBrowser } from "@/lib/origin";
 
 const ContactSection = () => {
   const { toast } = useToast();
@@ -35,14 +35,12 @@ const ContactSection = () => {
     setIsSubmitting(true);
     
     try {
-      const { data, error } = await supabase.functions.invoke('send-contact-email', {
-        body: formData
+      const res = await fetch("/api/contatto", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...formData, lang: "it", origine: leggiOrigineBrowser() }),
       });
-
-      if (error) {
-        console.error("Error sending email:", error);
-        throw error;
-      }
+      const data = await res.json().catch(() => ({}));
 
       if (!data?.success) {
         throw new Error(data?.error || "Failed to send email");

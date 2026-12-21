@@ -1,14 +1,14 @@
 import { NextRequest, NextResponse } from "next/server";
+import { NOTIFY_TO, leggiOrigine, origineHtml } from "@/lib/notify";
 
 /**
  * Guida "Quanto costa perdere un talento in azienda" (lead magnet del simulatore turnover).
- * Chi lascia l'email riceve il link al PDF; info@ riceve l'avviso con i dati.
+ * Chi lascia l'email riceve il link al PDF; Venturo riceve l'avviso con i dati.
  * Il PDF sta in public/guide; il sorgente HTML in scripts/guida.
  */
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const PDF_URL = "https://venturoconsulting.it/guide/venturo-guida-costo-turnover.pdf";
-const NOTIFY_TO = ["info@venturoconsulting.it"];
 
 const html = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
 
@@ -67,6 +67,7 @@ export async function POST(req: NextRequest) {
                <p>Azienda: ${html(azienda || "-")}</p>
                <p>Accetta altri contenuti di Venturo: <strong>${aggiornamenti ? "sì" : "no"}</strong></p>
                <p>Scaricata da: ${html(pagina || "-")}${da ? ` · arrivata da: <strong>${html(da)}</strong>` : ""}</p>
+               ${origineHtml(leggiOrigine(body.origine))}
                <p style="color:#888">Rispondendo a questa mail scrivi direttamente a ${html(email)}.</p>`,
       });
     } catch (e) {

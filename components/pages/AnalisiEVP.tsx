@@ -12,6 +12,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import Link from "next/link";
 import ReactMarkdown from "react-markdown";
+import { leggiOrigineBrowser } from "@/lib/origin";
 
 /** Passa dal server del sito, che avvisa info@ a ogni analisi */
 const FUNCTION_URL = "/api/evp-analysis";
@@ -54,7 +55,7 @@ const AnalisiEVP = () => {
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify({ careerPage, jobPost, email: email.trim() || undefined, lang: "it" }),
+        body: JSON.stringify({ careerPage, jobPost, email: email.trim() || undefined, lang: "it", origine: leggiOrigineBrowser() }),
       });
 
       const data = await res.json();
