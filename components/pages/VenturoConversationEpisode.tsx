@@ -29,6 +29,8 @@ type Episode = {
     chapters: ReadonlyArray<{ at: number; title: string; text: ReadonlyArray<string>; quote?: string }>;
     takeaways: ReadonlyArray<string>;
     related?: { href: string; title: string };
+    /** Nota per chi non conosce l'organizzazione dell'ospite, con il link al suo sito */
+    about?: { title: string; text: string; href: string; label: string };
   };
   highlights?: ReadonlyArray<{
     videoId: string;
@@ -227,6 +229,27 @@ const VenturoConversationEpisode = ({ episode }: { episode: Episode }) => {
                     {p}
                   </p>
                 ))}
+
+                {episode.summary.about && (
+                  <aside className="mt-8 mb-2 p-6" style={{ borderLeft: `3px solid ${ACCENT}`, backgroundColor: "#F5F5F5" }}>
+                    <h3 className="font-mono text-eyebrow mb-3" style={{ color: ACCENT_ON_LIGHT }}>
+                      {episode.summary.about.title}
+                    </h3>
+                    <p className="mb-3" style={{ color: TEXT, fontSize: 16, lineHeight: 1.6 }}>
+                      {episode.summary.about.text}
+                    </p>
+                    <a
+                      href={episode.summary.about.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline underline-offset-4 hover:text-black"
+                      style={{ color: INK, fontSize: 15 }}
+                    >
+                      {episode.summary.about.label}
+                      <span className="sr-only"> (si apre in una nuova scheda)</span>
+                    </a>
+                  </aside>
+                )}
 
                 {episode.summary.chapters.map((c) => (
                   <div key={c.at} className="mt-14">

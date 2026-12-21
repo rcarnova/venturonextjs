@@ -61,6 +61,139 @@ export const NEXT_EPISODE = {
 /** Puntate gia andate online, dalla piu recente. */
 export const PAST_EPISODES = [
   {
+    slug: "startup-salute360",
+    /** Video su YouTube dal 21 dicembre. La pagina resta audio, con il link al video. */
+    videoId: "4NjfpSywNpw",
+    /**
+     * I minuti dei capitoli sono ricavati dalla trascrizione e allineati
+     * sull'audio (registrazione dalle 00:05:37 dell'orologio di Meet).
+     */
+    uploadDate: "2026-12-21T12:00:00+01:00",
+    duration: "PT51M36S",
+    title: "Cosa motiva le persone in una startup?",
+    /** Titolo per Google, entro 65 caratteri */
+    seoTitle: "Cosa motiva le persone in una startup? Il founder di Salute360",
+    dateLabel: "18 dicembre 2026",
+    guest: {
+      name: "Alberto Clemenzi",
+      role: "CEO & founder, Salute360",
+    },
+    audio: { src: "/audio/venturo-conversation-04-alberto-clemenzi.mp3", duration: 3096 },
+
+    seoDescription:
+      "Alberto Clemenzi, founder di Salute360, su missione, trasparenza, decisioni a maggioranza e ruoli in una startup. Sintesi a capitoli e audio della quarta puntata.",
+
+    summary: {
+      intro: [
+        "Alberto Clemenzi è il founder e CEO di Salute360, una startup di salute digitale. Si è collegato da San Francisco, dove il team è stato selezionato per il batch 23 di Berkeley SkyDeck, l'acceleratore del fondo di investimento dell'Università della California. Il contatto è nato grazie a Virginia Berta, che con noi ha fatto lo stage e oggi lavora in Salute360.",
+        "Dopo una CFO, un change agent e un welfare manager, volevamo guardare la motivazione da un luogo diverso: una startup piccola, veloce, distribuita su più fusi orari. Gli abbiamo chiesto che cosa tiene insieme le persone quando tutto cambia in fretta.",
+      ],
+      about: {
+        title: "PER CHI NON CONOSCE SALUTE360",
+        text: "Salute360 è una startup italiana di salute digitale, con sede operativa a Torino. Aiuta i pazienti a orientarsi nel percorso di cura: capire che cosa serve, trovare medici e farmacisti verificati, prenotare una visita o una televisita, ricevere i farmaci e restare seguiti dopo. Lavora con farmacie, studi medici, catene e case farmaceutiche.",
+        href: "https://salute360.com",
+        label: "Il sito di Salute360 ↗",
+      },
+      chapters: [
+        {
+          at: 209,
+          title: "Riorganizzare, non semplificare",
+          text: [
+            "Salute360 ha una missione ambiziosa: unificare il percorso di cura del paziente, dalla prevenzione alla cura, lavorando con ospedali, medici e farmacisti. Alberto è attento alle parole: in sanità semplificare è spesso impossibile, per la delicatezza del tema.",
+            "L'obiettivo allora è riorganizzare le informazioni e renderle consultabili, perché il paziente possa scegliere in autonomia e con più consapevolezza. La tecnologia e l'intelligenza artificiale sono strumenti, l'empowerment del paziente è il fine.",
+          ],
+        },
+        {
+          at: 440,
+          title: "Una vita su più fusi orari",
+          text: [
+            "Rosario ha portato il tema che attraversa tutte le puntate: il benessere, lo stress positivo, il purpose che tutti dicono di cercare. Alberto non nasconde i ritmi. Con la cofounder Chiara Barbati ha passato più di un anno a Baltimora, con sei ore di differenza dall'Italia. A San Francisco sono diventate nove, e i clienti vanno dal piccolo studio medico alle case farmaceutiche.",
+            "Su una cosa si sente fortunato: in sanità l'obiettivo è chiaro dal primo giorno. Altrove bisogna costruirlo, anche sul piano etico. Qui è il lavoro stesso a dare senso alle giornate di tutto il team.",
+          ],
+        },
+        {
+          at: 712,
+          title: "Il paradosso della frammentazione",
+          text: [
+            "Col tempo il team ha capito qual era il vero problema da risolvere. La digitalizzazione in sanità ha prodotto l'effetto opposto alla semplificazione: ogni nuova app e ogni nuovo servizio spezzettano ancora di più il sistema nella testa del paziente. Mille app sul telefono, venti numeri da chiamare, punti di riferimento sempre più confusi.",
+            "C'è anche il tema della fiducia. Una ricerca su Google o su un modello generalista non dice da dove arrivano le informazioni. Salute360 verifica di continuo professionisti, farmacie e regole: chi può prescrivere un farmaco, a chi rivolgersi per un problema, che differenza c'è tra psicologo, psicoterapeuta e psichiatra.",
+          ],
+        },
+        {
+          at: 940,
+          title: "Un'idea arrivata col tempo",
+          text: [
+            "Massimo ha chiesto se ci sia stato un momento di illuminazione. Nessuno: la consapevolezza è arrivata dai diversi background del team. C'è chi è medico, chi è psicologo, e c'è Carlo Sassone, cofounder e farmacista, che al banco ha visto quante domande arrivano lì, perché la farmacia è di fatto il primo punto di accesso al sistema. Poi Chiara ha dato un nome al problema: frammentazione.",
+            "Affrontarlo ha aperto un conflitto. Una startup dovrebbe concentrarsi su una verticale stretta e crescere in fretta per gli investitori, la frammentazione chiede invece un approccio che tenga insieme tutto. Alberto lo dice chiaro: Salute360 è una società di profitto, ma con un'anima di impatto sociale. Molti investitori vengono dai fondi di social impact e misurano anche quanto cambia la vita del paziente.",
+          ],
+        },
+        {
+          at: 1331,
+          title: "Tutti sanno tutto",
+          text: [
+            "Rosario ha visto lo stesso schema nelle aziende: tanti strumenti HR validi, uno accanto all'altro, e persone che non sanno da dove iniziare. Quello che chiedono davvero nelle survey è visibilità: dove andiamo nei prossimi anni, a che cosa serve il mio ruolo.",
+            "In Salute360 la risposta è condividere. Ogni tre settimane il team si riunisce e ognuno racconta che cosa ha portato avanti. Non è una gogna, come succede in certe corporate, dove si cerca chi ha sbagliato. Serve a capire in che direzione si va e a remare tutti dalla stessa parte, che anche in un'azienda di otto persone non è scontato.",
+          ],
+        },
+        {
+          at: 1672,
+          title: "Una persona, un voto",
+          text: [
+            "Quando le idee sulla direzione divergono, si vota. Una persona, un voto, decide la maggioranza, perché una direzione alla fine va presa.",
+            "La parte difficile viene dopo. Alberto si ritiene fortunato: anche chi aveva votato diversamente si è dato da fare perché la scelta funzionasse, senza remare contro. Per lui è questa la serietà delle persone.",
+          ],
+        },
+        {
+          at: 1784,
+          title: "Provare il lavoro degli altri",
+          text: [
+            "All'inizio in una startup tutti fanno tutto. Crescendo, per Alberto ognuno deve avere un ruolo preciso, che può cambiare nel tempo ma deve esserci sempre: è così che le persone si responsabilizzano sul proprio pezzo.",
+            "E chi sta più in alto deve sapere che cosa vuol dire il lavoro di chi sta sotto. Alberto ha provato quasi tutte le attività dell'azienda e per questo ne capisce la fatica, anche la frustrazione di certe telefonate con i clienti. Gli piacerebbe che tutti, anche solo per una settimana, provassero ogni ruolo: si comunicherebbe meglio, senza email di riepilogo inutili e senza quei comportamenti tossici che si trovano in aziende di ogni dimensione.",
+            "Massimo l'ha collegato al gioco di ruolo dei bambini. Sua figlia dice di essere Maui di Oceania e ci si butta dentro. Da adulti lo dimentichiamo, e smettiamo di metterci nei panni di chi cinque minuti fa ha avuto a che fare con il cliente peggiore.",
+          ],
+          quote: "Uno non può chiedere a qualcun altro di fare un lavoro se non ha la più pallida idea di come quel lavoro debba essere fatto.",
+        },
+        {
+          at: 2190,
+          title: "Un'altra lingua, la stessa direzione",
+          text: [
+            "A San Francisco entreranno persone che parlano un'altra lingua, e Alberto sa quanto la padronanza di una lingua pesi sulla comunicazione. Rosario aggiunge il rovescio: parlare la stessa lingua non basta a capirsi, e lo sforzo di usarne un'altra a volte rende più attenti.",
+            "Poi ha messo in fila gli ingredienti di un ambiente sano emersi fin lì: sapere dove si va, trasparenza, remare insieme anche dopo una decisione che non si condivideva, empatia per la fatica del lavoro altrui, responsabilità e autonomia.",
+          ],
+        },
+        {
+          at: 2380,
+          title: "Si investe sul team",
+          text: [
+            "Rosario ha chiesto conferma di una cosa che ha visto da vicino: nelle prime fasi gli investitori guardano la qualità e la coesione del team più dell'idea. Alberto conferma. Valutano le competenze, se le persone hanno già lavorato insieme, e spesso mettono clausole che vincolano i founder all'azienda per un certo periodo. Il loro mestiere è investire, non gestire.",
+            "Per questo conta anche come si comportano le persone: Alberto cita Theranos, una storia che a San Francisco brucia ancora. E l'intelligenza artificiale cambia le proporzioni. Salute360 è un team di otto persone e gestisce due milioni di pazienti e ottomila professionisti, con molte attività automatizzate, un controllo umano in tante fasi e le regole europee da rispettare.",
+          ],
+        },
+        {
+          at: 2685,
+          title: "Le prossime sfide, una giornata tipo",
+          text: [
+            "Per il 2027 c'è lo sviluppo di un sistema RAG e il lavoro con gli investitori per trovare le risorse necessarie a portare i servizi sul mercato.",
+            "La giornata di Alberto negli Stati Uniti comincia tra le tre e le quattro del mattino, per il fuso. Poi gli uffici di SkyDeck, dove il lavoro si divide in quattro verticali: la comunicazione per i paesi fuori dall'Italia, lo sviluppo software e AI, la parte economica e finanziaria e la mappatura dei sistemi sanitari, regione per regione. Rosario ricorda che in Italia la frammentazione nasce già lì, nelle regole diverse di ogni regione.",
+            "Massimo gli ha chiesto che cosa gli mancherà quando l'azienda sarà grande. La risposta: parlare con tanti clienti, capire le loro frustrazioni, che cosa funziona e che cosa no.",
+          ],
+        },
+      ],
+      takeaways: [
+        "In una startup la motivazione regge se tutti sanno che cosa succede e dove si va: condividere è un modo per responsabilizzare.",
+        "Una decisione presa insieme vale solo se poi la sostiene anche chi aveva votato diversamente.",
+        "Per guidare un lavoro bisogna averne provato la fatica: l'empatia tra ruoli si costruisce, non si dà per scontata.",
+      ],
+    },
+
+    image: {
+      src: "/images/venturo-conversation-04-alberto-clemenzi.webp",
+      width: 1280,
+      height: 720,
+    },
+    ogImage: "/images/venturo-conversation-04-alberto-clemenzi-og.jpg",
+  },
+  {
     slug: "welfare-manager-edison",
     /** Video su YouTube dal 27 novembre. La pagina resta audio, con il link al video. */
     videoId: "ldykuYhb9VQ",
