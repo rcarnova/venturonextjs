@@ -29,14 +29,14 @@ const moments = [
     session: 1,
     title: "Di cosa parliamo",
     icon: Fingerprint,
-    desc: "Partiamo da quello che è emerso nelle conversazioni e mettiamo in comune le parole. Gli agenti AI svolgono sempre più compiti da soli; alle persone resta scegliere, giudicare, prendere iniziativa anche fuori dal proprio ruolo. È l'agenticità, il modo in cui le persone fanno propria l'AI.",
+    desc: "Partiamo da quello che è emerso nelle conversazioni e mettiamo in comune le parole. Davanti all'AI c'è chi è entusiasta, chi è scettico e chi semplicemente non sa: ognuno dice dove si trova, e anche il «non so» ha diritto di parola. Gli agenti AI svolgono sempre più compiti da soli; alle persone resta scegliere, giudicare, prendere iniziativa anche fuori dal proprio ruolo. È l'agenticità, il modo in cui le persone fanno propria l'AI.",
   },
   {
     n: "02",
     session: 1,
     title: "Racconti",
     icon: BookOpen,
-    desc: "In piccoli gruppi eterogenei ognuno racconta un'attività che lo fa sentire utile e una che, se sparisse domani, non gli mancherebbe. Dai racconti si vede quanto il ruolo pesa sull'identità di ciascuno.",
+    desc: "Apriamo con una storia vera: un ingegnere di un'azienda che costruisce l'AI, passato in sei mesi dallo scrivere tutto il suo codice a non scriverne più, che ne parla con malinconia. Poi, in piccoli gruppi eterogenei, ognuno racconta un'attività che lo fa sentire utile, una che non gli mancherebbe se sparisse domani e una che pensava fosse solo sua. Dai racconti si vede quanto il ruolo pesa sull'identità di ciascuno.",
   },
   {
     n: "03",
@@ -57,7 +57,7 @@ const moments = [
     session: 2,
     title: "I principi",
     icon: FileText,
-    desc: "Il gruppo chiude scrivendo la prima bozza dei principi: cosa resta alle persone mentre gli agenti AI eseguono, chi risponde delle decisioni prese con l'AI e cosa deve fare l'organizzazione perché l'AI entri nel lavoro di tutti. Gli strumenti cambiano in fretta: i principi si rivedono quando torniamo dopo un mese.",
+    desc: "Il gruppo chiude scrivendo la prima bozza dei principi, come comportamenti in cui riconoscersi: come lavora bene con l'AI una persona della vostra organizzazione, cosa resta alle persone mentre gli agenti AI eseguono, chi risponde delle decisioni prese con l'AI e cosa deve fare l'organizzazione perché l'AI entri nel lavoro di tutti. Gli strumenti cambiano in fretta: i principi si rivedono quando torniamo dopo un mese.",
   },
 ];
 
