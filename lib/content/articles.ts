@@ -16,6 +16,14 @@ export type ArticleMeta = {
 };
 
 export const ARTICLES: Record<string, ArticleMeta> = {
+  "togli-il-titolo": {
+    title: "Togli il titolo. Cosa resta?",
+    seoTitle: "Carriera senza laurea: competenze, ruolo e identità",
+    description: "Un programma di Anthropic non chiede la laurea, l'AI ridisegna i ruoli. Cosa resta quando titolo di studio e job title non bastano più a dire chi siamo.",
+    enSlug: "beyond-the-title",
+    datePublished: "2026-12-21",
+    author: "rosario",
+  },
   "fare-propria-ai": {
     title: "Le licenze si comprano. L'AI si fa propria.",
     seoTitle: "Dall'adozione dell'AI al farla propria",
