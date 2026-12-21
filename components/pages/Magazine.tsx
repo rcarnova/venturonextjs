@@ -8,6 +8,17 @@ import ArticleCard from "@/components/ArticleCard";
 const articles = [
   {
     category: "cultura organizzativa",
+    title: "Togli il titolo. Cosa resta?",
+    excerpt:
+      "Le aziende tolgono la laurea dai requisiti e l'AI cambia i ruoli. La carriera smette di appoggiarsi al titolo e chiede di sapere chi si è.",
+    date: "21 dic 2026",
+    readTime: "5 min",
+    link: "/magazine/togli-il-titolo",
+    author: "Rosario",
+    tags: ["cultura organizzativa", "innovazione"],
+  },
+  {
+    category: "cultura organizzativa",
     title: "Le licenze si comprano. L'AI si fa propria.",
     excerpt:
       "Tante aziende hanno l'AI, poche la usano davvero. Il divario tra comprare una tecnologia e farla entrare nel lavoro ha un nome da venticinque anni.",
