@@ -88,6 +88,12 @@ export const PAST_EPISODES = [
         "Alberto Clemenzi è il founder e CEO di Salute360, una startup di salute digitale. Si è collegato da San Francisco, dove il team è stato selezionato per il batch 23 di Berkeley SkyDeck, l'acceleratore del fondo di investimento dell'Università della California. Il contatto è nato grazie a Virginia Berta, che con noi ha fatto lo stage e oggi lavora in Salute360.",
         "Dopo una CFO, un change agent e un welfare manager, volevamo guardare la motivazione da un luogo diverso: una startup piccola, veloce, distribuita su più fusi orari. Gli abbiamo chiesto che cosa tiene insieme le persone quando tutto cambia in fretta.",
       ],
+      about: {
+        title: "PER CHI NON CONOSCE SALUTE360",
+        text: "Salute360 è una startup italiana di salute digitale, con sede operativa a Torino. Aiuta i pazienti a orientarsi nel percorso di cura: capire che cosa serve, trovare medici e farmacisti verificati, prenotare una visita o una televisita, ricevere i farmaci e restare seguiti dopo. Lavora con farmacie, studi medici, catene e case farmaceutiche.",
+        href: "https://salute360.com",
+        label: "Il sito di Salute360 ↗",
+      },
       chapters: [
         {
           at: 209,
