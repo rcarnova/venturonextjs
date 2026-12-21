@@ -36,7 +36,7 @@ const moments = [
     session: 1,
     title: "Racconti",
     icon: BookOpen,
-    desc: "Apriamo con una storia vera: un ingegnere di un'azienda che costruisce l'AI, passato in sei mesi dallo scrivere tutto il suo codice a non scriverne più, che ne parla con malinconia. Poi, in piccoli gruppi eterogenei, ognuno racconta un'attività che lo fa sentire utile, una che non gli mancherebbe se sparisse domani e una che pensava fosse solo sua. Dai racconti si vede quanto il ruolo pesa sull'identità di ciascuno.",
+    desc: "Apriamo con alcune storie vere di persone che stanno vivendo il cambiamento, per introdurre e ispirare quelle del gruppo. Poi, in piccoli gruppi eterogenei, ognuno racconta un'attività che lo fa sentire utile, una che non gli mancherebbe se sparisse domani e una che pensava fosse solo sua. Dai racconti si vede quanto il ruolo pesa sull'identità di ciascuno.",
   },
   {
     n: "03",
