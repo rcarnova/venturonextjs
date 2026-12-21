@@ -6,14 +6,15 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Checkbox } from "@/components/ui/checkbox";
-import { useToast } from "@/hooks/use-toast";
 import { Send } from "lucide-react";
 import AnimatedSection from "../AnimatedSection";
 import GlowTitle from "../GlowTitle";
 import { leggiOrigineBrowser } from "@/lib/origin";
 
 const ContactSectionEN = () => {
-  const { toast } = useToast();
+  // Dopo l'invio il modulo lascia il posto a una conferma visibile.
+  const [sentName, setSentName] = useState<string | null>(null);
+  const [sendError, setSendError] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
@@ -25,6 +26,7 @@ const ContactSectionEN = () => {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
+    setSendError(false);
     
     try {
       const res = await fetch("/api/contatto", {
@@ -37,21 +39,13 @@ const ContactSectionEN = () => {
       if (!data?.success) {
         throw new Error(data?.error || "Failed to send email");
       }
-
-      toast({
-        title: "Message sent!",
-        description: "We'll get back to you soon.",
-      });
+      setSentName(formData.name.trim().split(" ")[0] || "");
       
       setFormData({ name: "", email: "", message: "" });
       setPrivacyAccepted(false);
     } catch (error) {
       console.error("Error submitting form:", error);
-      toast({
-        title: "Error",
-        description: "Something went wrong. Please try again later.",
-        variant: "destructive",
-      });
+      setSendError(true);
     } finally {
       setIsSubmitting(false);
     }
@@ -72,6 +66,13 @@ const ContactSectionEN = () => {
         </AnimatedSection>
 
         <AnimatedSection animation="scale" delay={200}>
+          {sentName !== null ? (
+            <div role="status" className="max-w-lg mx-auto text-center rounded-xl border border-warm-white/20 p-8">
+              <p className="text-xs font-mono uppercase tracking-widest text-warm-white/50 mb-3">Message sent</p>
+              <p className="text-2xl text-warm-white mb-3">Thank you{sentName ? `, ${sentName}` : ""}.</p>
+              <p className="text-body text-warm-white/70">We have received your message. We will get back to you soon.</p>
+            </div>
+          ) : (
           <form onSubmit={handleSubmit} className="max-w-lg mx-auto space-y-5">
             <div>
               <Input
@@ -118,6 +119,9 @@ const ContactSectionEN = () => {
               I have read the <Link href="/en/privacy" className="underline hover:text-warm-white transition-colors">privacy policy</Link> and consent to the processing of my personal data to be contacted regarding this request.*
             </label>
           </div>
+          {sendError && (
+            <p role="alert" className="text-sm text-[#E6FF3D] mb-4">We couldn't send your message. Please try again or write to info@venturoconsulting.it.</p>
+          )}
           <Button 
             type="submit" 
             className="w-full bg-warm-white text-charcoal hover:bg-warm-white/90 shadow-medium hover:shadow-elevated text-base px-8 py-6 h-auto glow-btn-light"
@@ -133,6 +137,7 @@ const ContactSectionEN = () => {
             )}
           </Button>
           </form>
+          )}
         </AnimatedSection>
       </div>
     </section>
