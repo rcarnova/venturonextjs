@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import HtmlLang from "@/components/HtmlLang";
 import { Analytics } from "@vercel/analytics/next";
+import SourceTracker from "@/components/SourceTracker";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://venturoconsulting.it"),
@@ -71,6 +72,7 @@ export default function RootLayout({
         {children}
         {/* Statistiche aggregate senza cookie (Vercel Web Analytics): nessun banner richiesto */}
         <Analytics />
+        <SourceTracker />
       </body>
     </html>
   );

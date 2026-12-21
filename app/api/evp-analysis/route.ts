@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { NOTIFY_TO, leggiOrigine, origineHtml } from "@/lib/notify";
 import { CLAUDE_MODEL } from "@/lib/ai";
 
 /**
@@ -11,7 +12,6 @@ import { CLAUDE_MODEL } from "@/lib/ai";
  * 3. avvisa info@ di ogni analisi, con testi, risultato ed email
  */
 
-const NOTIFY_TO = ["info@venturoconsulting.it"];
 const MODEL = CLAUDE_MODEL;
 
 const PROMPT_IT = `Sei un consulente senior di Venturo, boutique italiana di cultura organizzativa ed employer branding. Il metodo di Venturo si chiama Lumen: fa emergere la cultura reale di un'organizzazione partendo dalle persone, non dai testi.
@@ -132,12 +132,13 @@ function userEmailHtml(analysis: string, lang: "it" | "en") {
   </div>`;
 }
 
-function notifyHtml(p: { careerPage: string; jobPost: string; email?: string; lang: string; analysis: string; emailSent: boolean }) {
+function notifyHtml(p: { careerPage: string; jobPost: string; email?: string; lang: string; analysis: string; emailSent: boolean; origine: string }) {
   return `
   <div style="font-family:Arial,sans-serif;max-width:680px;color:#111;font-size:14px;line-height:1.6">
     <p><strong>Qualcuno ha usato l'Analisi EVP</strong> (${p.lang === "en" ? "versione inglese" : "versione italiana"}).</p>
     <p>Email: <strong>${p.email ? html(p.email) : "non lasciata"}</strong>${p.email ? ` (analisi ${p.emailSent ? "inviata" : "NON inviata"})` : ""}<br>
        Job post: ${p.jobPost ? "sì" : "no"} · Lunghezza testi: ${p.careerPage.length + p.jobPost.length} caratteri</p>
+    ${p.origine}
     <h3 style="margin:24px 0 8px">Career page (inizio)</h3>
     <p style="white-space:pre-wrap;color:#444;border-left:3px solid #ddd;padding-left:12px">${html(excerpt(p.careerPage, 1200))}</p>
     ${p.jobPost ? `<h3 style="margin:24px 0 8px">Job post (inizio)</h3>
@@ -218,7 +219,7 @@ export async function POST(req: NextRequest) {
         to: NOTIFY_TO,
         ...(email ? { reply_to: email } : {}),
         subject: `Nuova analisi EVP${email ? ` da ${email}` : ""}: ${excerpt(firstLine, 60)}`,
-        html: notifyHtml({ careerPage, jobPost, email, lang, analysis, emailSent }),
+        html: notifyHtml({ careerPage, jobPost, email, lang, analysis, emailSent, origine: origineHtml(leggiOrigine(body.origine)) }),
       });
     } catch (e) {
       console.error("Avviso analisi EVP non inviato", e);

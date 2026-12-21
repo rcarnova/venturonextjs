@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { leggiOrigineBrowser } from "@/lib/origin";
 
 /**
  * Lead magnet del simulatore turnover: la guida in PDF in cambio dell'email.
@@ -41,6 +42,7 @@ export default function GuideDownload({ compact = false }: { compact?: boolean }
           website,
           pagina: window.location.pathname,
           da: new URLSearchParams(window.location.search).get("da") ?? "",
+          origine: leggiOrigineBrowser(),
         }),
       });
       const json = await res.json();
