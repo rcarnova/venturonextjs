@@ -8,6 +8,17 @@ import ArticleCard from "@/components/ArticleCard";
 const articles = [
   {
     category: "cultura organizzativa",
+    title: "Una risposta scomoda può fermare tutte le altre.",
+    excerpt:
+      "Una survey interna, un risultato che toccava il vertice e risultati mai pubblicati. Cosa decidere prima, perché il silenzio non diventi la risposta.",
+    date: "22 dic 2026",
+    readTime: "5 min",
+    link: "/magazine/survey-dopo-i-risultati",
+    author: "Rosario",
+    tags: ["cultura organizzativa", "comunicazione interna"],
+  },
+  {
+    category: "cultura organizzativa",
     title: "Togli il titolo. Cosa resta?",
     excerpt:
       "Le aziende tolgono la laurea dai requisiti e l'AI cambia i ruoli. La carriera smette di appoggiarsi al titolo e chiede di sapere chi si è.",

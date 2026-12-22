@@ -5,6 +5,7 @@ import ResponsabilitaNonSiDelega from "@/components/pages/magazine/Responsabilit
 import VeroSignificatoEvp from "@/components/pages/magazine/VeroSignificatoEvp";
 import EssereVisti from "@/components/pages/magazine/EssereVisti";
 import BurnoutNonSiMisuraInOre from "@/components/pages/magazine/BurnoutNonSiMisuraInOre";
+import SurveyDopoRisultati from "@/components/pages/magazine/SurveyDopoRisultati";
 import TogliIlTitolo from "@/components/pages/magazine/TogliIlTitolo";
 import FarePropriaAI from "@/components/pages/magazine/FarePropriaAI";
 import CulturaTossicaSegnali from "@/components/pages/magazine/CulturaTossicaSegnali";
@@ -36,6 +37,7 @@ import { ARTICLES as ARTICLES_EN } from "@/lib/content/articles-en";
 import { LOGO_URL, PEOPLE, SITE_URL, WEBSITE_ID, orgRef, personLd } from "@/lib/site";
 
 const COMPONENTS: Record<string, React.ComponentType> = {
+  "survey-dopo-i-risultati": SurveyDopoRisultati,
   "togli-il-titolo": TogliIlTitolo,
   "fare-propria-ai": FarePropriaAI,
   "cultura-tossica-segnali": CulturaTossicaSegnali,
