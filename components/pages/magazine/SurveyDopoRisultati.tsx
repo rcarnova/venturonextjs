@@ -2,9 +2,9 @@ import ArticleLayout from "@/components/ArticleLayout";
 
 const content = `Qualche anno fa, in un'azienda con cui lavoravamo, abbiamo lanciato una survey interna. Non misurava l'engagement: chiedeva alle persone quali cambiamenti avrebbero voluto nella sede e negli spazi comuni. Una domanda pratica, quasi leggera.
 
-Tra le risposte, una richiesta tornava molto spesso: far smettere chi fumava la sigaretta elettronica in ufficio. Ricordo cosa ho pensato leggendola. Giusto, ma chi si mette a fumare in ufficio?
+Tra le risposte, una richiesta tornava molto spesso: mettere fine a un comportamento scorretto che qualcuno teneva in ufficio, fastidioso per chi lavorava accanto. Ricordo cosa ho pensato leggendola. Giusto, ma chi si comporta così in un ufficio?
 
-Quando abbiamo guardato i risultati con la responsabile HR, ho notato che faceva una faccia strana. Era d'accordo con le persone: era un comportamento fastidioso e poco coerente con lo spirito dell'azienda. Il problema era un altro: la persona che fumava in ufficio era l'amministratore delegato.
+Quando abbiamo guardato i risultati con la responsabile HR, ho notato che faceva una faccia strana. Era d'accordo con le persone: era un comportamento fastidioso e poco coerente con lo spirito dell'azienda. Il problema era un altro: quel comportamento era dell'amministratore delegato.
 
 I risultati di quella survey non sono mai stati pubblicati. Non solo quella risposta: tutto. Le idee sugli spazi, le richieste semplici, le cose che avrebbero potuto cambiare in una settimana. Una risposta scomoda ha fermato tutte le altre.
 
@@ -28,7 +28,7 @@ In quell'azienda nessuno aveva deciso di nascondere i risultati. È successo per
 
 Il punto debole non era la survey. Mancava una decisione presa prima: cosa facciamo se le risposte toccano chi guida l'azienda? Senza quel patto, il primo dato imbarazzante diventa un buon motivo per non restituire niente.
 
-C'è anche un paradosso. Le persone sapevano benissimo chi fumava in ufficio. Il silenzio non ha protetto nessuno: ha solo confermato che di certe cose, lì dentro, non si parla. E una [cultura si capisce anche da quello che tollera](/magazine/cultura-tossica-segnali).
+C'è anche un paradosso. Le persone sapevano benissimo di chi stavano parlando. Il silenzio non ha protetto nessuno: ha solo confermato che di certe cose, lì dentro, non si parla. E una [cultura si capisce anche da quello che tollera](/magazine/cultura-tossica-segnali).
 
 ---
 
@@ -44,7 +44,7 @@ C'è anche un paradosso. Le persone sapevano benissimo chi fumava in ufficio. Il
 
 ## Cosa sarebbe potuto succedere
 
-Se in quell'azienda i risultati fossero stati pubblicati, la richiesta sulle sigarette elettroniche sarebbe stata una voce tra tante. E l'amministratore delegato avrebbe avuto un'occasione rara: dire davanti a tutti "ho letto, avete ragione, smetto". Un gesto così vale più di qualsiasi piano di comunicazione interna, perché mostra che le risposte arrivano davvero fino in cima.
+Se in quell'azienda i risultati fossero stati pubblicati, quella richiesta sarebbe stata una voce tra tante. E l'amministratore delegato avrebbe avuto un'occasione rara: dire davanti a tutti "ho letto, avete ragione, smetto". Un gesto così vale più di qualsiasi piano di comunicazione interna, perché mostra che le risposte arrivano davvero fino in cima.
 
 Un risultato scomodo può diventare il momento più credibile di tutta la survey. Dipende da cosa si decide di farne.
 
