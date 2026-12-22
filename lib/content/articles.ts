@@ -16,6 +16,14 @@ export type ArticleMeta = {
 };
 
 export const ARTICLES: Record<string, ArticleMeta> = {
+  "survey-dopo-i-risultati": {
+    title: "Una risposta scomoda può fermare tutte le altre.",
+    seoTitle: "Survey ai dipendenti: cosa fare dopo i risultati",
+    description: "Dopo una survey interna il rischio più grande è il silenzio. Un caso vero, i dati Gallup e tre scelte da fare prima di raccogliere risposte scomode.",
+    enSlug: "an-uncomfortable-answer",
+    datePublished: "2026-12-22",
+    author: "rosario",
+  },
   "togli-il-titolo": {
     title: "Togli il titolo. Cosa resta?",
     seoTitle: "Carriera senza laurea: competenze, ruolo e identità",
