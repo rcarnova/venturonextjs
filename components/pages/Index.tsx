@@ -12,7 +12,7 @@ const RequestsSection = lazy(() => import("@/components/RequestsSection"));
 const WhyVenturoSection = lazy(() => import("@/components/WhyVenturoSection"));
 const HowWeWorkSection = lazy(() => import("@/components/HowWeWorkSection"));
 const DeliverSection = lazy(() => import("@/components/DeliverSection"));
-const LeversSection = lazy(() => import("@/components/LeversSection"));
+const HomeCaseSection = lazy(() => import("@/components/HomeCaseSection"));
 const AISection = lazy(() => import("@/components/AISection"));
 const ConversationSection = lazy(() => import("@/components/ConversationSection"));
 
@@ -36,13 +36,12 @@ const Index = () => {
       <Header />
       <main>
         {/*
-          Ordine: tesi, prova (loghi), le richieste con cui ci
-          chiamano, la cultura che non si vede, il workshop sull'AI
-          (giallo, in evidenza), poi la scelta della porta
-          con un invito a scriverci, poi il metodo (Lumen dentro, Venturo
-          Conversation fuori), il team e il contatto. Le porte stanno in alto
-          perche chi entra da Comunicazione o Employer branding sceglie prima di
-          leggere il metodo. I casi studio stanno in /casi-studio.
+          Ordine: tesi, loghi, le richieste con cui ci chiamano, la cultura che
+          non si vede, un caso vero (AMC Italia), il metodo (Lumen), cosa
+          realizziamo, il workshop sull'AI (giallo), Venturo Conversation, il
+          team e il contatto. Le tre porte (LeversSection) sono uscite dalla
+          home a dicembre 2026: portavano alle stesse pagine delle richieste e
+          dei servizi. Restano nel menu "Per chi".
         */}
         <HeroSection />
         <Suspense fallback={LazyFallback}>
@@ -53,10 +52,10 @@ const Index = () => {
           <WhyVenturoSection />
         </Suspense>
         <Suspense fallback={LazyFallback}>
-          <AISection />
-          <LeversSection />
+          <HomeCaseSection />
           <HowWeWorkSection />
           <DeliverSection />
+          <AISection />
           <ConversationSection />
           <TeamPreviewSection />
           <ContactSection />

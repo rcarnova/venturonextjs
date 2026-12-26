@@ -65,7 +65,7 @@ const ContactSection = () => {
         <AnimatedSection>
           <div className="text-center max-w-2xl mx-auto mb-12">
             <GlowTitle className="text-3xl md:text-section text-warm-white md:!text-[40px]" variant="light">
-              Volete sapere cosa raccontano le vostre persone quando nessuno chiede un punteggio?
+              E voi, per cosa ci chiamereste?
             </GlowTitle>
             <p className="text-body text-warm-white/70 mt-4">
               Una conversazione di 30 minuti. Nessun impegno. Ci raccontate cosa vedete, noi vi diciamo cosa chiederemmo. Funziona meglio se al tavolo ci sono HR, comunicazione e chi gestisce le persone.

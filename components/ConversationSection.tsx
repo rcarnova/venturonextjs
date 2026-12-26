@@ -3,16 +3,13 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import VenturoConversationLogo from "@/components/VenturoConversationLogo";
-import VideoFacade from "@/components/VideoFacade";
-import { NEXT_EPISODE, REGISTRATION_URL, getBestMoments } from "@/lib/venturo-conversation";
+import { NEXT_EPISODE, REGISTRATION_URL, PAST_EPISODES } from "@/lib/venturo-conversation";
 
 /**
  * Venturo Conversation in home, con la grafica del format (bianco, filetti
  * neri, mono maiuscolo, fucsia). E il punto in cui la home dice in pratica
  * quello che sostiene in teoria: l'engagement nasce dalle conversazioni.
  * Lumen le fa dentro le organizzazioni, Venturo Conversation in pubblico.
- *
- * I clip usano VideoFacade: nessuna richiesta a Google finche non si clicca.
  */
 
 const INK = "#000000";
@@ -22,7 +19,7 @@ const ACCENT = "#EC4899";
 // Su bianco #EC4899 non passa AA per il testo piccolo: per il testo serve piu scuro.
 const ACCENT_ON_LIGHT = "#BE185D";
 
-const MOMENTS = getBestMoments();
+const EPISODES = PAST_EPISODES.slice(0, 4);
 
 /** Vero finche la prossima puntata non e finita: dopo, il blocco sparisce da solo. */
 const useUpcoming = () => {
@@ -118,62 +115,46 @@ const ConversationSection = () => {
           )}
         </div>
 
-        {/* I momenti migliori, selezionati da tutte le puntate (BEST_MOMENTS) */}
-        {MOMENTS.length > 0 && (
-          <div className="mt-16 md:mt-24 pt-10" style={{ borderTop: `1px solid ${INK}` }}>
-            <div className="flex flex-wrap items-baseline justify-between gap-4 mb-8">
-              <div>
-                <p className="font-mono text-eyebrow" style={{ color: ACCENT_ON_LIGHT }}>
-                  I MOMENTI MIGLIORI
-                </p>
-                <h3 className="font-bold mt-2" style={{ color: INK, fontSize: "clamp(20px, 2.2vw, 26px)", lineHeight: 1.25, letterSpacing: "-0.02em" }}>
-                  Un minuto ciascuno, dalle nostre conversazioni.
-                </h3>
-              </div>
-              <Link
-                href="/venturo-conversation"
-                className="inline-block py-3 font-mono text-eyebrow underline underline-offset-4 hover:text-black"
-                style={{ color: ACCENT_ON_LIGHT }}
-              >
-                TUTTI I MOMENTI E LE PUNTATE →
-              </Link>
-            </div>
-
-            <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-8 md:gap-8">
-              {MOMENTS.map(({ clip, episode }, i) => (
-                /* Su telefono solo i primi due: quattro clip erano piu di due schermate. */
-                <div
-                  key={clip.videoId}
-                  id={`vc-clip-${clip.videoId}`}
-                  className={i >= 2 ? "hidden lg:block" : undefined}
-                  style={{ scrollMarginTop: 96 }}
-                >
-                  <VideoFacade
-                    videoId={clip.videoId}
-                    poster={clip.image}
-                    label={clip.title}
-                    aspect={1}
-                    playSize={48}
-                    veil="light"
-                  />
-                  <h4 className="font-semibold mt-4" style={{ color: INK, fontSize: 16, lineHeight: 1.35 }}>
-                    {clip.title}
-                  </h4>
-                  <p className="mt-1" style={{ color: MUTED, fontSize: 14, lineHeight: 1.45 }}>
-                    {episode.guest.name}, {episode.guest.role}
-                  </p>
-                  <Link
-                    href={`/venturo-conversation/${episode.slug}`}
-                    className="inline-block font-mono text-eyebrow mt-1 py-3 underline underline-offset-4 hover:text-black"
-                    style={{ color: MUTED }}
-                  >
-                    LA PUNTATA →
-                  </Link>
-                </div>
-              ))}
-            </div>
+        {/* Le ultime puntate, una per ospite: i clip per ora sono solo della prima. */}
+        <div className="mt-16 md:mt-24 pt-10" style={{ borderTop: `1px solid ${INK}` }}>
+          <div className="flex flex-wrap items-baseline justify-between gap-4 mb-8">
+            <h3 className="font-bold m-0" style={{ color: INK, fontSize: "clamp(20px, 2.2vw, 26px)", lineHeight: 1.25, letterSpacing: "-0.02em" }}>
+              Con chi abbiamo parlato.
+            </h3>
+            <Link
+              href="/venturo-conversation"
+              className="inline-block py-3 font-mono text-eyebrow underline underline-offset-4 hover:text-black"
+              style={{ color: ACCENT_ON_LIGHT }}
+            >
+              TUTTE LE PUNTATE →
+            </Link>
           </div>
-        )}
+
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-8 md:gap-8">
+            {EPISODES.map((episode) => (
+              <Link
+                key={episode.slug}
+                href={`/venturo-conversation/${episode.slug}`}
+                className="group block"
+              >
+                <img
+                  src={episode.image.src}
+                  alt=""
+                  width={episode.image.width}
+                  height={episode.image.height}
+                  loading="lazy"
+                  className="w-full h-auto border border-black transition-opacity group-hover:opacity-85"
+                />
+                <h4 className="font-semibold mt-4 mb-0 group-hover:underline underline-offset-4" style={{ color: INK, fontSize: 16, lineHeight: 1.35 }}>
+                  {episode.guest.name}
+                </h4>
+                <p className="mt-1 mb-0" style={{ color: MUTED, fontSize: 14, lineHeight: 1.45 }}>
+                  {episode.guest.role}
+                </p>
+              </Link>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );

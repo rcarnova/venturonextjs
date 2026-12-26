@@ -36,6 +36,11 @@ const REQUESTS = [
     question: "Cosa vedono succedere le persone ogni giorno?",
     link: { href: "/comunicazione-interna", label: "Comunicazione interna" },
   },
+  {
+    request: "Più candidati, e quelli giusti.",
+    question: "Cosa racconta a un amico chi lavora già da voi?",
+    link: { href: "/employer-branding", label: "Employer branding" },
+  },
 ];
 
 const SERIF_ITALIC: React.CSSProperties = {

@@ -57,9 +57,11 @@ const WhyVenturoSection = () => {
 
           <AnimatedSection delay={200}>
             <p className="text-body text-white mt-10 md:max-w-[62%]">
-              Le survey arrivano al secondo livello. Il distacco nasce nello scarto tra il
-              secondo e il terzo: tra ciò che l&apos;organizzazione promette e ciò che le
-              persone vivono.
+              Il distacco nasce nello scarto tra ciò che l&apos;organizzazione promette e ciò
+              che le persone vivono.
+            </p>
+            <p className="text-xl md:text-2xl font-semibold text-white mt-12 mb-0">
+              L&apos;identità non è un tema soft. È l&apos;unica strategia che regge.
             </p>
           </AnimatedSection>
         </div>
