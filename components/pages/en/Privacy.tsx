@@ -141,7 +141,7 @@ const PrivacyEN = () => {
               This website does not use profiling cookies. Only technical cookies necessary for the operation of the site are used.
             </p>
             <p className="text-foreground leading-relaxed mt-4">
-              To understand which pages are read we use Vercel Web Analytics, which collects aggregated, anonymous statistics (pages visited, referring site, country, device type) without setting cookies and without identifying individual visitors. For this reason no consent is required.
+              To understand which pages are read we use Vercel Web Analytics, which collects aggregated, anonymous statistics (pages visited, referring site, country, device type, items opened in the requests section of the Italian home page) without setting cookies and without identifying individual visitors. For this reason no consent is required.
             </p>
           </section>
 

@@ -141,7 +141,7 @@ const Privacy = () => {
               Questo sito non utilizza cookie di profilazione. Vengono utilizzati esclusivamente cookie tecnici necessari al funzionamento del sito.
             </p>
             <p className="text-foreground leading-relaxed mt-4">
-              Per capire quali pagine vengono lette usiamo Vercel Web Analytics, che raccoglie statistiche aggregate e anonime (pagine visitate, sito di provenienza, paese, tipo di dispositivo) senza installare cookie e senza identificare i singoli visitatori. Per questo non è richiesto un consenso.
+              Per capire quali pagine vengono lette usiamo Vercel Web Analytics, che raccoglie statistiche aggregate e anonime (pagine visitate, sito di provenienza, paese, tipo di dispositivo, voci aperte nella sezione delle richieste in home) senza installare cookie e senza identificare i singoli visitatori. Per questo non è richiesto un consenso.
             </p>
           </section>
 
