@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { UserPlus, Sparkles, Users2, Home, Target, Handshake, LucideIcon } from "lucide-react";
+import { BadgeIcon, BoltIcon, HouseIcon, OverlapIcon, TargetIcon, VoicesIcon, type VenturoIcon } from "@/components/VenturoIcons";
 import Link from "next/link";
 import AnimatedSection from "../AnimatedSection";
 import GlowTitle from "../GlowTitle";
@@ -9,39 +9,39 @@ import GlowTitle from "../GlowTitle";
 interface Lever {
   title: string;
   description: string;
-  icon: LucideIcon;
+  icon: VenturoIcon;
 }
 
 const levers: Lever[] = [
   {
     title: "Talent Attraction",
     description: "Candidates arrive with expectations that don't match reality. Or they don't arrive at all. The problem isn't the salary or the industry: it's that your brand communicates something generic that doesn't tell who you really are. The right people don't recognize themselves, and the wrong ones accept and leave after a year.",
-    icon: UserPlus
+    icon: BadgeIcon
   },
   {
     title: "Internal Communication",
     description: "Seniors defend a way of doing things that has worked. Newcomers bring a different one. Neither is wrong, but they don't talk to each other. We surface the different cultures that coexist within the same organization and build a shared language.",
-    icon: Users2
+    icon: VoicesIcon
   },
   {
     title: "Marketing & External Coherence",
     description: "Marketing tells the story of a company that internal people don't recognize. Clients perceive it. Candidates discover it after the first month. The problem isn't the message: it's that the external identity was built without starting from the internal one. We align who you are inside with what you communicate outside. Starting from the inside, not the outside.",
-    icon: Target
+    icon: TargetIcon
   },
   {
     title: "Delegation Process",
     description: "The sales team sells in a way that doesn't resemble the company. Or the client relationship depends on a single person. In complex B2B contexts, we make the sales model coherent with your real identity.",
-    icon: Handshake
+    icon: OverlapIcon
   },
   {
     title: "Innovation & AI Readiness",
     description: "You've invested in tools, training, hackathons. But ideas always stop at the same point. If the internal culture punishes mistakes, no technology will make you innovative. We work on the invisible assumptions that block change before it starts.",
-    icon: Sparkles
+    icon: BoltIcon
   },
   {
     title: "Hybrid Work Culture",
     description: "Hybrid work exists, but it works more as a compromise than a choice. Trust is fragile, visibility counts more than results. We design accountability and trust systems that work even without physical presence.",
-    icon: Home
+    icon: HouseIcon
   }
 ];
 
@@ -115,7 +115,7 @@ const LeversSectionEN = () => {
               key={activeIndex}
               className="bg-white rounded-xl p-8 md:p-12 border border-black/[0.06] shadow-[0_4px_12px_rgba(0,0,0,0.12)] animate-fade-in"
             >
-              <ActiveIcon className="w-8 h-8 md:w-10 md:h-10 text-foreground mb-6" strokeWidth={1.5} />
+              <ActiveIcon className="w-16 h-16 text-foreground mb-6" />
               <h3 className="text-subtitle text-foreground mb-4">
                 {levers[activeIndex].title}
               </h3>

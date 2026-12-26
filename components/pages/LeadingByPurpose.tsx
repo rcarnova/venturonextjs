@@ -3,22 +3,15 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { SEO } from "@/components/SEO";
-import {
-  Users,
-  Compass,
-  Layers,
-  MessageCircle,
-  CheckCircle2,
-  Mic2,
-  ChevronDown,
-} from "lucide-react";
+import { ChevronDown } from "lucide-react";
+import { CheckIcon, CompassIcon, GroupIcon, LayersIcon, MicIcon, SunriseIcon } from "@/components/VenturoIcons";
 
 const phases = [
   {
     n: "01",
     label: "Kick-off",
     title: "Envisioning",
-    icon: Compass,
+    icon: SunriseIcon,
     desc: "Il gruppo immagina il futuro dell'organizzazione e porta in superficie le sfide reali attraverso storie vere e momenti di ascolto profondo tra pari. Le sfide diventano principi: il gruppo identifica i comportamenti chiave e seleziona (attraverso dot voting) i 4 Principi che diventeranno i capitoli del percorso.",
     days: "2 giornate",
   },
@@ -26,7 +19,7 @@ const phases = [
     n: "02",
     label: "Sessione 2",
     title: "Approfondimento",
-    icon: Layers,
+    icon: LayersIcon,
     desc: "Esercizi in team, storytelling e tecniche maieutiche per dare sostanza e concretezza ai primi due principi. Il gruppo non impara concetti nuovi: rende espliciti e condivisi quelli che già guidano il modo di lavorare.",
     days: "2 giornate",
   },
@@ -34,7 +27,7 @@ const phases = [
     n: "03",
     label: "Sessione 3",
     title: "Implementazione",
-    icon: CheckCircle2,
+    icon: CheckIcon,
     desc: "Il gruppo codifica i principi in comportamenti osservabili e costruisce la strategia per estenderli all'intera organizzazione. Si gettano le basi per un percorso più operativo e diffuso.",
     days: "2 giornate",
   },
@@ -183,12 +176,12 @@ const LeadingByPurposePage = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {[
                 {
-                  Icon: Users,
+                  Icon: GroupIcon,
                   title: "Il gruppo è protagonista",
                   body: "Il valore non sta nell'imparare concetti nuovi. Sta nel trovare come gruppo i principi che già guidano, o dovrebbero guidare, il modo di lavorare, e nel renderli espliciti, condivisi e agiti.",
                 },
                 {
-                  Icon: MessageCircle,
+                  Icon: CompassIcon,
                   title: "Un sistema operativo, non slogan",
                   body: "I valori e i principi diventano strumenti di guida culturale. Non poster da appendere alle pareti, ma un sistema che orienta decisioni, comportamenti e relazioni ogni giorno.",
                 },
@@ -201,7 +194,7 @@ const LeadingByPurposePage = () => {
                     borderTop: `3px solid ${INK}`,
                   }}
                 >
-                  <Icon size={22} style={{ marginBottom: 16, color: INK }} />
+                  <Icon className="w-16 h-16 mb-5" />
                   <strong style={{ fontFamily: "'Space Grotesk', system-ui, sans-serif", fontSize: 16, fontWeight: 700, display: "block", marginBottom: 10 }}>
                     {title}
                   </strong>
@@ -224,7 +217,7 @@ const LeadingByPurposePage = () => {
                 return (
                   <div key={p.n} style={{ backgroundColor: "#fff", padding: "28px 24px", borderTop: `3px solid ${INK}` }}>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 20 }}>
-                      <Icon size={20} style={{ color: INK }} />
+                      <Icon className="w-16 h-16" />
                       <span style={{ ...MONO, fontSize: 9, letterSpacing: "0.1em", textTransform: "uppercase", color: "#aaa" }}>{p.days}</span>
                     </div>
                     <span style={{ ...MONO, fontSize: 10, letterSpacing: "0.1em", color: "#888", display: "block", marginBottom: 8 }}>{p.n} · {p.label}</span>
@@ -240,7 +233,7 @@ const LeadingByPurposePage = () => {
         {/* ── Discovery — scuro ── */}
         <section style={{ padding: "clamp(56px, 9vh, 96px) clamp(24px, 6vw, 80px)", backgroundColor: "#1a1a1a", color: "#fff" }}>
           <div style={{ maxWidth: 720, margin: "0 auto", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 24 }}>
-            <Mic2 size={28} style={{ color: ACCENT }} />
+            <MicIcon className="w-16 h-16 text-white" />
             <span style={{ ...MONO, fontSize: 10, letterSpacing: "0.14em", textTransform: "uppercase", color: "rgba(255,255,255,0.35)" }}>
               Prima del kick-off
             </span>

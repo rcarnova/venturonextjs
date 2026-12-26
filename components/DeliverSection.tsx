@@ -1,6 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import AnimatedSection from "./AnimatedSection";
+import { BadgeIcon, BookIcon, PathIcon, VoicesIcon, type VenturoIcon } from "./VenturoIcons";
 
 /**
  * "Dall'ascolto alle cose": cosa succede dopo Lumen. Le competenze operative
@@ -11,6 +12,7 @@ import AnimatedSection from "./AnimatedSection";
 
 type Item = {
   n: string;
+  Icon: VenturoIcon;
   title: string;
   text: string;
   stays: string;
@@ -20,6 +22,7 @@ type Item = {
 const ITEMS: Item[] = [
   {
     n: "01",
+    Icon: PathIcon,
     title: "Percorsi per manager",
     text: "Leading by Purpose: sei giornate in circa due mesi, due facilitatori. I principi di guida nascono dal gruppo, non da un manuale.",
     stays: "Principi condivisi, rituali di team, un linguaggio comune tra chi guida.",
@@ -27,6 +30,7 @@ const ITEMS: Item[] = [
   },
   {
     n: "02",
+    Icon: VoicesIcon,
     title: "Comunicazione interna",
     text: "Cosa dire e come dirlo, a partire da come le persone raccontano l'organizzazione. Anche per chi lavora su turni, in negozio o in strada.",
     stays: "Glossario condiviso, tone of voice, rituali ridisegnati, oggetti e spazi.",
@@ -34,6 +38,7 @@ const ITEMS: Item[] = [
   },
   {
     n: "03",
+    Icon: BadgeIcon,
     title: "EVP ed employer branding",
     text: "Una proposta di valore costruita con le persone che lavorano da voi, non copiata da un benchmark di settore.",
     stays: "EVP, talent personas, career page, materiali di selezione.",
@@ -41,6 +46,7 @@ const ITEMS: Item[] = [
   },
   {
     n: "04",
+    Icon: BookIcon,
     title: "Artefatti",
     text: "Quello che è emerso prende forma in oggetti che le persone tengono in mano. Li realizziamo con standard da agenzia, insieme a Studio Miller.",
     stays: "Libri aziendali, video, identità visive, campagne di lancio interno.",
@@ -71,7 +77,10 @@ const DeliverSection = () => {
           {ITEMS.map((it, i) => (
             <AnimatedSection key={it.n} delay={i * 80}>
               <article className="h-full flex flex-col border-t-2 border-foreground pt-5">
-                <span className="font-mono text-[11px] tracking-[0.12em] text-primary block mb-3">{it.n}</span>
+                <div className="flex items-start justify-between mb-6">
+                  <it.Icon />
+                  <span className="font-mono text-[11px] tracking-[0.12em] text-primary">{it.n}</span>
+                </div>
                 <h3 className="text-xl font-semibold text-foreground mb-3">{it.title}</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed mb-5">{it.text}</p>
                 <div className="mt-auto">

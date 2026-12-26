@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import AnimatedSection from "@/components/AnimatedSection";
-import { MessageCircle, FileText, Users } from "lucide-react";
+import { GroupIcon, SheetIcon, VoicesIcon } from "@/components/VenturoIcons";
 
 const questions = [
   {
@@ -50,21 +50,21 @@ const questions = [
 const techniques = [
   {
     id: "interviews",
-    icon: MessageCircle,
+    icon: VoicesIcon,
     label: "Narrative interviews",
     when: "When depth matters more than breadth. When themes are sensitive.",
     reveals: "Concrete episodes, authentic emotions, contradictions that wouldn't emerge in a group. Particularly effective at surfacing basic assumptions - beliefs so deep that people don't know they hold them until they tell a story.",
   },
   {
     id: "questionnaire",
-    icon: FileText,
+    icon: SheetIcon,
     label: "Narrative questionnaire",
     when: "When scale matters more than depth. When the organization is large and responses need to be compared across hierarchical levels.",
     reveals: "Less depth than interviews but greater breadth. Above all, it produces comparative tensions - the same questions to board and management reveal gaps that are already a powerful cultural insight.",
   },
   {
     id: "workshop",
-    icon: Users,
+    icon: GroupIcon,
     label: "Team coaching & storytelling workshop",
     when: "When shared awareness and co-construction of meaning are needed.",
     reveals: "Real-time awareness. People listen to each other, recognize patterns, name tensions, discover shared assumptions. The diversity of voices at the same moment reveals multiple cultures coexisting without knowing it.",
@@ -98,7 +98,6 @@ const LumenTechniquesEN = ({ embedded }: { embedded?: boolean }) => {
         <AnimatedSection delay={100}>
           <div className="flex flex-wrap gap-2 mb-8">
             {techniques.map((t) => {
-              const Icon = t.icon;
               return (
                 <button
                   key={t.id}
@@ -109,7 +108,6 @@ const LumenTechniquesEN = ({ embedded }: { embedded?: boolean }) => {
                       : "bg-muted/60 text-muted-foreground hover:bg-muted"
                   }`}
                 >
-                  <Icon className="w-4 h-4" />
                   {t.label}
                 </button>
               );
@@ -120,8 +118,8 @@ const LumenTechniquesEN = ({ embedded }: { embedded?: boolean }) => {
         {/* Active technique detail */}
         <AnimatedSection delay={150}>
           <div className="border border-border rounded-xl p-8 mb-12">
-            <div className="flex items-center gap-3 mb-6">
-              <ActiveIcon className="w-5 h-5 text-primary" />
+            <div className="mb-6">
+              <ActiveIcon className="w-16 h-16 text-foreground mb-5" />
               <h3 className="font-bold text-lg">{active.label}</h3>
             </div>
             <div className="grid md:grid-cols-2 gap-6">

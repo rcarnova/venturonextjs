@@ -4,7 +4,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { SEO } from "@/components/SEO";
-import { User, Crown, Users, Dumbbell } from "lucide-react";
+import { DumbbellIcon, GroupIcon, LensIcon, PersonIcon, SheetIcon, StairsIcon } from "@/components/VenturoIcons";
 
 const ACCENT = "#E6FF3D";
 const INK = "#111";
@@ -37,15 +37,15 @@ const EYEBROW = (color: string): React.CSSProperties => ({
 });
 
 const fronts = [
-  { Icon: User, title: "Verso se stessi", body: "Darsi il permesso di occupare il ruolo." },
-  { Icon: Crown, title: "Verso chi sta sopra", body: "Farsi riconoscere come manager da chi ti ha visto crescere in un altro ruolo." },
-  { Icon: Users, title: "Verso il team", body: "Guadagnarsi autorevolezza, non solo autorità formale." },
+  { Icon: PersonIcon, title: "Verso se stessi", body: "Darsi il permesso di occupare il ruolo." },
+  { Icon: StairsIcon, title: "Verso chi sta sopra", body: "Farsi riconoscere come manager da chi ti ha visto crescere in un altro ruolo." },
+  { Icon: GroupIcon, title: "Verso il team", body: "Guadagnarsi autorevolezza, non solo autorità formale." },
 ];
 
 const tempi = [
-  { n: "Prima", body: "La prepariamo insieme: cosa vuoi ottenere, cosa temi, cosa provi a fare diversamente." },
-  { n: "Durante", body: "Il coach è presente e osserva. La situazione è tua." },
-  { n: "Dopo", body: "La rileggiamo: com'è andata, cosa potevi chiedere in più, cosa hai imparato." },
+  { Icon: SheetIcon, n: "Prima", body: "La prepariamo insieme: cosa vuoi ottenere, cosa temi, cosa provi a fare diversamente." },
+  { Icon: DumbbellIcon, n: "Durante", body: "Il coach è presente e osserva. La situazione è tua." },
+  { Icon: LensIcon, n: "Dopo", body: "La rileggiamo: com'è andata, cosa potevi chiedere in più, cosa hai imparato." },
 ];
 
 const steps = [
@@ -104,7 +104,7 @@ const CoachingManagerPage = () => {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4" style={{ marginBottom: 32 }}>
               {fronts.map(({ Icon, title, body }) => (
                 <div key={title} style={{ padding: "28px 24px", border: "1px solid #E8E8E8", borderTop: `3px solid ${INK}` }}>
-                  <Icon size={22} style={{ marginBottom: 16, color: INK }} />
+                  <Icon className="w-16 h-16 mb-5" />
                   <strong style={{ fontFamily: GROTESK, fontSize: 16, fontWeight: 700, display: "block", marginBottom: 10 }}>{title}</strong>
                   <p style={{ margin: 0, fontSize: 14, lineHeight: 1.75, color: "#555" }}>{body}</p>
                 </div>
@@ -134,7 +134,7 @@ const CoachingManagerPage = () => {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               {tempi.map((t) => (
                 <div key={t.n} style={{ backgroundColor: "#fff", padding: "28px 24px", borderTop: `3px solid ${INK}` }}>
-                  <Dumbbell size={20} style={{ color: INK, marginBottom: 16 }} />
+                  <t.Icon className="w-16 h-16 mb-5" />
                   <strong style={{ fontFamily: GROTESK, fontSize: 18, fontWeight: 700, display: "block", marginBottom: 10 }}>{t.n}</strong>
                   <p style={{ margin: 0, fontSize: 14, lineHeight: 1.75, color: "#555" }}>{t.body}</p>
                 </div>

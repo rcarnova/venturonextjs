@@ -1,6 +1,6 @@
 import AnimatedSection from "@/components/AnimatedSection";
 import type { Sezione } from "@/data/principi";
-import { BookOpen } from "lucide-react";
+import { BookIcon } from "@/components/VenturoIcons";
 import {
   Accordion,
   AccordionContent,
@@ -94,7 +94,7 @@ const PrincipiSection = ({ sezione, index, lang = "it" }: PrincipiSectionProps) 
                 >
                   <AccordionTrigger className="px-8 py-6 hover:no-underline">
                     <div className="flex items-center gap-3 text-left">
-                      <BookOpen className="h-5 w-5 text-primary shrink-0" />
+                      <BookIcon className="h-11 w-11 text-foreground shrink-0" />
                       <div>
                         <h3 className={`font-bold leading-snug ${isAnchor ? "text-xl" : "text-lg"}`}>
                           {libro.titolo}

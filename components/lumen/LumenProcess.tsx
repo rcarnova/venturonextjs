@@ -1,27 +1,27 @@
 import AnimatedSection from "@/components/AnimatedSection";
-import { Eye, Users, MessageCircle, Target } from "lucide-react";
+import { GroupIcon, LensIcon, TargetIcon, VoicesIcon } from "@/components/VenturoIcons";
 
 const steps = [
   {
-    icon: MessageCircle,
+    icon: VoicesIcon,
     num: "01",
     title: "Raccolta",
     desc: "Interviste narrative one-to-one (45min ciascuna) e/o questionario narrativo con le 8 domande, a seconda del formato scelto. In alcuni progetti si usano entrambi - le interviste per profondità, il questionario per ampiezza.",
   },
   {
-    icon: Eye,
+    icon: LensIcon,
     num: "02",
     title: "Analisi",
     desc: "Lettura tematica delle trascrizioni. Emersione dei pattern ricorrenti, delle tensioni, delle metafore spontanee usate dalle persone per descrivere la propria esperienza.",
   },
   {
-    icon: Users,
+    icon: GroupIcon,
     num: "03",
     title: "Workshop",
     desc: "Restituzione al team di leadership attraverso workshop facilitato. Non un report da leggere: una sessione dove l'organizzazione si ascolta attraverso le proprie voci. Le tensioni vengono nominate collettivamente. Poi si passa alla co-progettazione - lavoro in sottogruppi con dot voting per identificare le 2 sfide prioritarie su cui agire.",
   },
   {
-    icon: Target,
+    icon: TargetIcon,
     num: "04",
     title: "Progetto 3 mesi",
     desc: "Le 2 sfide selezionate diventano progetti concreti che operano a livello di artefatti modificabili - riunioni, onboarding, comunicazione, rituali. Piccoli cambiamenti che toccano le assunzioni profonde. Non è la soluzione finale - è la porta di ingresso verso un cambiamento più profondo.",
@@ -46,9 +46,9 @@ const LumenProcess = () => (
           return (
             <AnimatedSection key={step.num} delay={i * 100}>
               <div className="bg-background border border-border rounded-xl p-8 h-full flex flex-col gap-4">
-                <div className="flex items-center gap-3">
+                <div className="flex items-start justify-between">
+                  <Icon />
                   <span className="font-mono text-xs text-primary">{step.num}</span>
-                  <Icon className="w-5 h-5 text-primary" />
                 </div>
                 <h3 className="font-bold text-base">{step.title}</h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">{step.desc}</p>

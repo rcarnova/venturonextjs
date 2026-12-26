@@ -38,6 +38,7 @@ const Footer = () => {
             <Link href="/employer-branding" className="text-[0.85rem] font-mono text-muted-foreground hover:text-foreground transition-colors">Employer branding</Link>
             <Link href="/leading-by-purpose" className="text-[0.85rem] font-mono text-muted-foreground hover:text-foreground transition-colors">Leading by Purpose</Link>
             <Link href="/coaching-manager" className="text-[0.85rem] font-mono text-muted-foreground hover:text-foreground transition-colors">Coaching per manager</Link>
+            <Link href="/nuovo-modo-di-lavorare" className="text-[0.85rem] font-mono text-muted-foreground hover:text-foreground transition-colors">Nuovo modo di lavorare</Link>
             <Link href="/chi-siamo-con-l-ai" className="text-[0.85rem] font-mono text-muted-foreground hover:text-foreground transition-colors">Chi siamo con l&apos;AI</Link>
             <Link href="/le-sfide" className="text-[0.85rem] font-mono text-muted-foreground hover:text-foreground transition-colors">Le sfide</Link>
             <Link href="/lumen" className="text-[0.85rem] font-mono text-muted-foreground hover:text-foreground transition-colors">Lumen</Link>
