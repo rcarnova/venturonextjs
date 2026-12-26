@@ -30,8 +30,8 @@ const REQUESTS = [
     link: { href: "#dopo-lascolto", label: "Cosa realizziamo" },
   },
   {
-    slug: "nuova-sede",
-    request: "Una nuova sede.",
+    slug: "cambio-sede",
+    request: "Un cambio di sede.",
     question: "Quali abitudini porterete con voi nella nuova sede?",
     link: { href: "#un-caso", label: "Un caso vero" },
   },
