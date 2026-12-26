@@ -6,7 +6,7 @@ import { organizationLd, websiteLd, personLd } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Venturo — Cultura organizzativa ed engagement delle persone",
   description:
-    "Prepariamo le aziende al cambiamento, partendo dalla cultura che hanno già. Con Lumen ascoltiamo le persone e diamo forma a ciò che emerge.",
+    "Prepariamo le aziende al cambiamento, partendo dalla cultura che hanno già. Ascoltiamo le persone e, insieme a loro, diamo forma a ciò che emerge.",
   alternates: {
     canonical: "https://venturoconsulting.it/",
     languages: {
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Venturo — Cultura organizzativa ed engagement delle persone",
     description:
-      "Prepariamo le aziende al cambiamento, partendo dalla cultura che hanno già. Con Lumen ascoltiamo le persone e diamo forma a ciò che emerge.",
+      "Prepariamo le aziende al cambiamento, partendo dalla cultura che hanno già. Ascoltiamo le persone e, insieme a loro, diamo forma a ciò che emerge.",
     url: "https://venturoconsulting.it/",
     siteName: "Venturo",
     locale: "it_IT",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Venturo — Cultura organizzativa ed engagement delle persone",
     description:
-      "Prepariamo le aziende al cambiamento, partendo dalla cultura che hanno già. Con Lumen ascoltiamo le persone e diamo forma a ciò che emerge.",
+      "Prepariamo le aziende al cambiamento, partendo dalla cultura che hanno già. Ascoltiamo le persone e, insieme a loro, diamo forma a ciò che emerge.",
     images: ["https://venturoconsulting.it/og-venturo.png"],
   },
 };
