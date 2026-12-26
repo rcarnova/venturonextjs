@@ -43,9 +43,6 @@ const ConversationSection = () => {
               imgClassName="w-full max-w-[300px] h-auto"
               fallbackSize={32}
             />
-            <p className="font-mono text-eyebrow mb-5" style={{ color: ACCENT_ON_LIGHT }}>
-              CONVERSAZIONE = ENGAGEMENT
-            </p>
             <h2
               className="font-bold"
               style={{

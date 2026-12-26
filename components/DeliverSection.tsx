@@ -50,7 +50,7 @@ const ITEMS: Item[] = [
     title: "Artefatti",
     text: "Quello che è emerso prende forma in oggetti che le persone tengono in mano. Li realizziamo con standard da agenzia, insieme a Studio Miller.",
     stays: "Libri aziendali, video, identità visive, campagne di lancio interno.",
-    link: { href: "https://www.studiomiller.it", label: "Il lavoro di Studio Miller", external: true },
+    link: { href: "#contact", label: "Raccontateci cosa vi serve" },
   },
 ];
 

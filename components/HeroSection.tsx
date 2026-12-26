@@ -4,20 +4,14 @@ import Link from "next/link";
 
 const ACCENT = "#E6FF3D";
 const INK = "#111111";
-const SERIF_ITALIC: React.CSSProperties = {
-  fontFamily: "'Instrument Serif', Georgia, serif",
-  fontStyle: "italic",
-  fontWeight: 400,
-};
-
 const LINE: React.CSSProperties = {
   display: "block",
   fontSize: "clamp(44px, 7.6vw, 112px)",
 };
 
 /**
- * Hero della home. Parte dal tema che il cliente sa nominare (l'engagement)
- * e lo sposta sulla causa: un'identita che l'organizzazione non vede.
+ * Hero della home. Il titolo e la tesi (engagement e identita); il testo sotto fa
+ * da ponte verso le richieste con cui i clienti arrivano, poco piu in basso.
  */
 const HeroSection = () => {
   return (
@@ -81,12 +75,9 @@ const HeroSection = () => {
       >
         <div style={{ maxWidth: 480 }}>
           <p style={{ margin: 0, fontSize: 17, lineHeight: 1.6, color: "#3a3a3a" }}>
-            Quando l&apos;engagement cala, il problema raramente è nei benefit o nella
-            comunicazione. È in una cultura che l&apos;organizzazione vive ogni giorno
-            ma non riesce a vedere. Noi la facciamo emergere.
-          </p>
-          <p style={{ ...SERIF_ITALIC, margin: "16px 0 0", fontSize: 20, color: INK }}>
-            L&apos;invisibile diventa strategia.
+            Un corso, un libro, un piano di comunicazione funzionano se partono da come
+            si vive davvero in azienda. Noi ascoltiamo le persone, facciamo emergere
+            quella cultura e le diamo forma.
           </p>
         </div>
 
