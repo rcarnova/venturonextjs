@@ -8,6 +8,7 @@ import HeroSection from "@/components/HeroSection";
 
 const ClientsSection = lazy(() => import("@/components/ClientsSection"));
 
+const RequestsSection = lazy(() => import("@/components/RequestsSection"));
 const WhyVenturoSection = lazy(() => import("@/components/WhyVenturoSection"));
 const HowWeWorkSection = lazy(() => import("@/components/HowWeWorkSection"));
 const DeliverSection = lazy(() => import("@/components/DeliverSection"));
@@ -35,7 +36,8 @@ const Index = () => {
       <Header />
       <main>
         {/*
-          Ordine: tesi, prova (loghi), sintomo e causa, il workshop sull'AI
+          Ordine: tesi, prova (loghi), le richieste con cui ci
+          chiamano, sintomo e causa, il workshop sull'AI
           (giallo, in evidenza), poi la scelta della porta
           con un invito a scriverci, poi il metodo (Lumen dentro, Venturo
           Conversation fuori), il team e il contatto. Le porte stanno in alto
@@ -47,6 +49,7 @@ const Index = () => {
           <ClientsSection />
         </Suspense>
         <Suspense fallback={LazyFallback}>
+          <RequestsSection />
           <WhyVenturoSection />
         </Suspense>
         <Suspense fallback={LazyFallback}>

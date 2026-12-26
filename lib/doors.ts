@@ -102,6 +102,8 @@ export const DOORS: Door[] = [
     ],
     cases: [
       { title: "Lely: strumenti per manager tecnici che guidano persone", href: "/casi-studio/lely" },
+      { title: "AMC Italia: la nuova sede come leva di cambiamento culturale", href: "/casi-studio/amc-italia" },
+      { title: "McCann Health: i valori del nuovo ufficio, ascoltando le persone", href: "/casi-studio/mccann-health" },
     ],
     tool: {
       eyebrow: "Strumento gratuito · EX Assessment",
