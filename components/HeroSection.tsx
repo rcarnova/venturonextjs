@@ -33,7 +33,7 @@ const HeroSection = () => {
               </span>
             </h1>{" "}
             <p className="inline m-0" style={{ color: SOFT }}>
-              Ascoltiamo le persone, facciamo emergere quella cultura e le diamo forma.
+              Ascoltiamo le persone e diamo forma a ciò che emerge.
             </p>
           </div>
         </div>
