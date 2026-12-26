@@ -140,6 +140,7 @@ export const DOORS: Door[] = [
     title: "Le persone credono a ciò che vedono succedere, non a ciò che leggono.",
     intro: [
       "Newsletter, intranet, eventi. I canali ci sono, ma molte persone non li leggono, e chi li legge spesso non ci si riconosce. Non è un problema di canali: manca una storia comune in cui riconoscersi.",
+      "Succede spesso dopo una crescita veloce. In pochi anni le persone diventano centinaia, si investe molto per farsi conoscere fuori e poco per riconoscersi dentro.",
     ],
     bridgeTitle: "Prima cosa vivono le persone. Poi cosa dire.",
     bridge: [

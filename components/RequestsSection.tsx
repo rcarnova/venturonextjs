@@ -24,6 +24,12 @@ const REQUESTS = [
     link: { href: "/leadership", label: "Leadership e manager" },
   },
   {
+    slug: "formazione-ai",
+    request: "Una formazione sull'AI.",
+    question: "Cosa temono di perdere le persone?",
+    link: { href: "/chi-siamo-con-l-ai", label: "Chi siamo con l'AI" },
+  },
+  {
     slug: "libro",
     request: "Un libro sull'azienda.",
     question: "Chi lo aprirà tra un anno, e per farci cosa?",
@@ -33,13 +39,19 @@ const REQUESTS = [
     slug: "cambio-sede",
     request: "Un cambio di sede.",
     question: "Quali abitudini porterete con voi nella nuova sede?",
-    link: { href: "#un-caso", label: "Un caso vero" },
+    link: { href: "/nuovo-modo-di-lavorare", label: "Nuovo modo di lavorare" },
   },
   {
     slug: "comunicazione-interna",
     request: "Un piano di comunicazione interna.",
     question: "Cosa vedono succedere le persone ogni giorno?",
     link: { href: "/comunicazione-interna", label: "Comunicazione interna" },
+  },
+  {
+    slug: "marca",
+    request: "Un nuovo racconto della marca.",
+    question: "Chi ci lavora si riconoscerebbe?",
+    link: { href: "/casi-studio/eupromotions", label: "Un caso vero" },
   },
   {
     slug: "candidati",
@@ -116,7 +128,7 @@ const RequestsSection = () => {
                         }
                       }}
                       onMouseLeave={stop}
-                      className={`block w-full text-left bg-transparent border-0 p-0 cursor-default lg:cursor-pointer lg:py-6 font-bold tracking-[-0.02em] leading-[1.1] text-[28px] md:text-[34px] lg:text-[clamp(30px,2.9vw,42px)] text-foreground transition-[color,transform] duration-300 motion-reduce:transition-none ${
+                      className={`block w-full text-left bg-transparent border-0 p-0 cursor-default lg:cursor-pointer lg:py-5 font-bold tracking-[-0.02em] leading-[1.1] text-[28px] md:text-[34px] lg:text-[clamp(27px,2.5vw,36px)] text-foreground transition-[color,transform] duration-300 motion-reduce:transition-none ${
                         on ? "lg:translate-x-3" : "lg:text-[#767676] lg:hover:text-foreground"
                       }`}
                     >
