@@ -37,7 +37,7 @@ const Index = () => {
       <main>
         {/*
           Ordine: tesi, prova (loghi), le richieste con cui ci
-          chiamano, sintomo e causa, il workshop sull'AI
+          chiamano, la cultura che non si vede, il workshop sull'AI
           (giallo, in evidenza), poi la scelta della porta
           con un invito a scriverci, poi il metodo (Lumen dentro, Venturo
           Conversation fuori), il team e il contatto. Le porte stanno in alto

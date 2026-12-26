@@ -1,17 +1,11 @@
 import AnimatedSection from "@/components/AnimatedSection";
 
 /**
- * Sintomo e causa. Il blocco chiaro accoglie il problema con le parole del
- * cliente (l'engagement e il punteggio della survey); il blocco scuro lo
- * sposta sulla cultura che l'organizzazione non vede.
+ * Perché un progetto cambia, parlandone: segue "Di solito ci chiamano per
+ * questo" e porta dalla richiesta alla cultura che l'organizzazione non vede.
+ * Il blocco "Il sintomo" (la survey di engagement) è stato tolto a dicembre
+ * 2026: parlava solo a chi ha già una survey.
  */
-
-const signals = [
-  { n: "01", text: "Il punteggio medio nasconde due aziende sotto lo stesso nome: chi sta bene e chi no." },
-  { n: "02", text: "Il clima cambia da team a team, e dipende da chi gestisce le persone ogni giorno, non dai canali di comunicazione." },
-  { n: "03", text: "Nei commenti aperti la parola che torna più spesso è rispetto, molto più di motivazione." },
-  { n: "04", text: "Metà delle persone lavora su turni, in strada o in negozio, e nessun canale aziendale le raggiunge davvero." },
-];
 
 /** Gli stessi tre livelli della pagina Lumen (Schein), con le stesse parole. */
 const levels = [
@@ -31,51 +25,10 @@ const levels = [
 
 const WhyVenturoSection = () => {
   return (
-    <>
-      {/* Il sintomo */}
-      <section className="py-16 md:py-24 bg-white">
-        <div className="container-wide px-6 md:px-8">
-          <AnimatedSection>
-            <p className="font-mono text-eyebrow text-[#666] mb-4">Il sintomo</p>
-            <h2 className="text-section font-bold text-foreground mb-6 md:max-w-[75%]">
-              Conoscete il punteggio. Non conoscete la storia.
-            </h2>
-            <p className="text-body text-[#555] mb-4 md:max-w-[60%]">
-              La survey di engagement arriva, i numeri scendono, si lancia un piano
-              d&apos;azione. Più benefit, più comunicazione, un evento. L&apos;anno dopo il
-              punteggio è ancora lì.
-            </p>
-            <p className="text-body text-[#555] mb-12 md:max-w-[60%]">
-              Non perché le azioni fossero sbagliate. Perché partivano dal numero, non da
-              ciò che lo produce.
-            </p>
-          </AnimatedSection>
-
-          <AnimatedSection delay={100}>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {signals.map((s) => (
-                <div key={s.n} className="border border-[#E8E8E8] rounded-lg p-6">
-                  <span className="font-mono text-2xl font-bold text-[#111] block mb-3">{s.n}</span>
-                  <p className="text-foreground font-medium text-base leading-relaxed">{s.text}</p>
-                </div>
-              ))}
-            </div>
-          </AnimatedSection>
-
-          <AnimatedSection delay={200}>
-            <p className="text-body font-medium text-foreground mt-10 md:max-w-[60%]">
-              Se vi riconoscete in uno di questi, il problema sta sotto
-              l&apos;engagement.
-            </p>
-          </AnimatedSection>
-        </div>
-      </section>
-
-      {/* La causa */}
       <section className="py-16 md:py-24 bg-[#111]">
         <div className="container-wide px-6 md:px-8">
           <AnimatedSection>
-            <p className="font-mono text-eyebrow text-[#E6FF3D] mb-4">La causa</p>
+            <p className="font-mono text-eyebrow text-[#E6FF3D] mb-4">Perché cambia</p>
             <h2 className="text-section font-bold text-white mb-6 md:max-w-[80%]">
               Le organizzazioni non possono crescere su ciò che non vedono di sé stesse.
             </h2>
@@ -111,7 +64,6 @@ const WhyVenturoSection = () => {
           </AnimatedSection>
         </div>
       </section>
-    </>
   );
 };
 
