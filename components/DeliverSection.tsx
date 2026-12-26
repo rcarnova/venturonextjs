@@ -50,7 +50,7 @@ const ITEMS: Item[] = [
 
 const DeliverSection = () => {
   return (
-    <section id="dopo-lascolto" className="pt-10 md:pt-16 pb-16 md:pb-24">
+    <section id="dopo-lascolto" className="scroll-mt-16 pt-10 md:pt-16 pb-16 md:pb-24">
       <div className="container-wide">
         <AnimatedSection>
           <div className="max-w-3xl mb-10 md:mb-14">

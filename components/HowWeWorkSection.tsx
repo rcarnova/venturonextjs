@@ -61,9 +61,9 @@ const HowWeWorkSection = () => {
               </div>
             </div>
 
-            <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/[0.08] mt-12 list-none p-0">
+            <ol className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-white/[0.08] mt-12 list-none p-0">
               {steps.map((s) => (
-                <li key={s.n} className="bg-[#0d0d0d] p-6 border-t-2 border-t-white/[0.12]">
+                <li key={s.n} className="bg-[#0d0d0d] p-4 md:p-6 border-t-2 border-t-white/[0.12]">
                   <span className="font-mono text-[11px] tracking-[0.12em] text-[#E6FF3D] block mb-3">
                     {s.n}
                   </span>
