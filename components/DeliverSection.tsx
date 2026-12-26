@@ -1,7 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import AnimatedSection from "./AnimatedSection";
-import { BadgeIcon, BookIcon, PathIcon, VoicesIcon } from "./DeliverIcons";
+import { BadgeIcon, BookIcon, PathIcon, VoicesIcon, type VenturoIcon } from "./VenturoIcons";
 
 /**
  * "Dall'ascolto alle cose": cosa succede dopo Lumen. Le competenze operative
@@ -12,7 +12,7 @@ import { BadgeIcon, BookIcon, PathIcon, VoicesIcon } from "./DeliverIcons";
 
 type Item = {
   n: string;
-  Icon: () => JSX.Element;
+  Icon: VenturoIcon;
   title: string;
   text: string;
   stays: string;

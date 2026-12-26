@@ -4,59 +4,59 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { SEO } from "@/components/SEO";
 import Link from "next/link";
+import { ArrowUpRight, ChevronDown } from "lucide-react";
 import {
-  Users,
-  Fingerprint,
-  BookOpen,
-  Map,
-  Zap,
-  FileText,
-  ChevronDown,
-  Ear,
-  ArrowUpRight,
-} from "lucide-react";
+  BadgeIcon,
+  BoltIcon,
+  BookIcon,
+  ColumnsIcon,
+  EarIcon,
+  GroupIcon,
+  SheetIcon,
+  VoicesIcon,
+} from "@/components/VenturoIcons";
 
 const moments = [
   {
     n: "00",
     session: 0,
     title: "Ascolto",
-    icon: Ear,
+    icon: EarIcon,
     desc: "Nelle due settimane prima dell'aula incontriamo chi promuove il workshop e 4-5 persone del gruppo, in conversazioni individuali di 45 minuti. Ci raccontano come stanno vivendo l'AI nel loro lavoro. Le due sessioni vengono progettate a partire da ciò che emerge da questi incontri.",
   },
   {
     n: "01",
     session: 1,
     title: "Di cosa parliamo",
-    icon: Fingerprint,
+    icon: VoicesIcon,
     desc: "Partiamo da quello che è emerso nelle conversazioni e mettiamo in comune le parole. Davanti all'AI c'è chi è entusiasta, chi è scettico e chi semplicemente non sa: ognuno dice dove si trova, e anche il «non so» ha diritto di parola. Gli agenti AI svolgono sempre più compiti da soli; alle persone resta scegliere, giudicare, prendere iniziativa anche fuori dal proprio ruolo. È l'agenticità, il modo in cui le persone fanno propria l'AI.",
   },
   {
     n: "02",
     session: 1,
     title: "Racconti",
-    icon: BookOpen,
+    icon: BookIcon,
     desc: "Apriamo con alcune storie vere di persone che stanno vivendo il cambiamento, per introdurre e ispirare quelle del gruppo. Poi, in piccoli gruppi eterogenei, ognuno racconta un'attività che lo fa sentire utile, una che non gli mancherebbe se sparisse domani e una che pensava fosse solo sua. Dai racconti si vede quanto il ruolo pesa sull'identità di ciascuno.",
   },
   {
     n: "03",
     session: 1,
     title: "Il mio ruolo ieri, oggi e domani",
-    icon: Map,
+    icon: ColumnsIcon,
     desc: "Il gruppo costruisce una mappa in tre colonne. Ieri: cosa del mio ruolo mi faceva sentire utile e temo di perdere. Oggi: dove sento di valere adesso. Domani: cosa farei se l'AI mi liberasse tempo. Messe una accanto all'altra, le colonne mostrano cosa il cambiamento toglie e cosa rende possibile.",
   },
   {
     n: "04",
     session: 2,
     title: "Dove si accende l'agenticità",
-    icon: Zap,
+    icon: BoltIcon,
     desc: "Riprendiamo le mappe alla luce della settimana passata: dove le persone prendono già iniziativa, cosa la frena e cosa le farebbe sentire più coinvolte. Ne esce una lettura concreta di cosa serve, nel vostro contesto, per fare propria l'AI.",
   },
   {
     n: "05",
     session: 2,
     title: "I principi",
-    icon: FileText,
+    icon: SheetIcon,
     desc: "Il gruppo chiude scrivendo la prima bozza dei principi, come comportamenti in cui riconoscersi: come lavora bene con l'AI una persona della vostra organizzazione, cosa resta alle persone mentre gli agenti AI eseguono, chi risponde delle decisioni prese con l'AI e cosa deve fare l'organizzazione perché l'AI entri nel lavoro di tutti. Gli strumenti cambiano in fretta: i principi si rivedono quando torniamo dopo un mese.",
   },
 ];
@@ -245,17 +245,17 @@ const ChiSiamoConAIPage = () => {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {[
                 {
-                  Icon: Fingerprint,
+                  Icon: BadgeIcon,
                   title: "Il ruolo è un motore di identità",
                   body: "Uno strumento fa in trenta secondi quello che richiedeva tre ore. Passata la curiosità, arriva un'altra domanda: «quanto conto, adesso?». È una domanda di identità, quasi nessuno la fa ad alta voce in riunione, e pesa sulla motivazione di ogni giorno.",
                 },
                 {
-                  Icon: Users,
+                  Icon: BoltIcon,
                   title: "L'agenticità fa la differenza",
                   body: "Scegliere, giudicare, prendere iniziativa anche fuori dal proprio ruolo: la chiamiamo agenticità. Più compiti passano agli strumenti, più pesa questa parte del lavoro, perché le persone sentono di contare soprattutto qui. Lo spazio per esercitarla dipende soprattutto dal contesto.",
                 },
                 {
-                  Icon: Ear,
+                  Icon: GroupIcon,
                   title: "In gruppo ci si ritrova",
                   body: "Da soli, perdere una parte del proprio ruolo resta un pensiero privato. Raccontarlo in un gruppo eterogeneo fa scoprire che altri lo stanno vivendo, e che qualcuno ha già trovato un modo nuovo di sentirsi utile. Il confronto rende più consapevoli di cosa si perde e di come ritrovarsi.",
                 },
@@ -268,7 +268,7 @@ const ChiSiamoConAIPage = () => {
                     borderTop: `3px solid ${INK}`,
                   }}
                 >
-                  <Icon size={22} style={{ marginBottom: 16, color: INK }} />
+                  <Icon className="w-16 h-16 mb-5" />
                   <strong style={{ fontFamily: "'Space Grotesk', system-ui, sans-serif", fontSize: 16, fontWeight: 700, display: "block", marginBottom: 10 }}>
                     {title}
                   </strong>
@@ -340,7 +340,7 @@ const ChiSiamoConAIPage = () => {
                 return (
                   <div key={m.n} style={{ backgroundColor: "#fff", padding: "28px 24px", borderTop: `3px solid ${INK}` }}>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 20 }}>
-                      <Icon size={20} style={{ color: INK }} />
+                      <Icon className="w-16 h-16" />
                       <span style={{ ...MONO, fontSize: 10, letterSpacing: "0.1em", color: "#888" }}>{m.n}</span>
                     </div>
                     <span style={{ ...MONO, fontSize: 9, letterSpacing: "0.12em", textTransform: "uppercase", color: "#888", display: "block", marginBottom: 8 }}>
