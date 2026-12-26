@@ -155,7 +155,7 @@ const RequestsSection = () => {
 
         <AnimatedSection delay={200}>
           <p className="text-lg md:text-xl font-medium text-foreground mt-10 mb-0">
-            A volte il progetto resta quello. A volte, parlandone, cambia.
+            Dalla vostra risposta capiamo insieme quale progetto vi serve.
           </p>
         </AnimatedSection>
       </div>
