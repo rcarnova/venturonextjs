@@ -73,8 +73,22 @@ const HeroSection = () => {
           gap: 32,
         }}
       >
-        <div style={{ maxWidth: 480 }}>
-          <p style={{ margin: 0, fontSize: 17, lineHeight: 1.6, color: "#3a3a3a" }}>
+        <div style={{ maxWidth: 600 }}>
+          {/* La promessa: cosa facciamo per il cliente, in una riga. */}
+          <p
+            style={{
+              margin: "0 0 16px",
+              fontSize: "clamp(22px, 2.1vw, 30px)",
+              lineHeight: 1.25,
+              fontWeight: 600,
+              letterSpacing: "-0.01em",
+              color: INK,
+              textWrap: "balance",
+            }}
+          >
+            Prepariamo le aziende al cambiamento, partendo dalla cultura che hanno già.
+          </p>
+          <p style={{ margin: 0, maxWidth: 520, fontSize: 17, lineHeight: 1.6, color: "#3a3a3a" }}>
             Un corso, un libro, un piano di comunicazione funzionano se partono da come
             si vive davvero in azienda. Noi ascoltiamo le persone, facciamo emergere
             quella cultura e le diamo forma.
