@@ -28,7 +28,7 @@ const Index = () => {
       
       <SEO
         title="Venturo — Cultura organizzativa ed engagement delle persone"
-        description="Quando l'engagement dei dipendenti cala, il problema è in una cultura che l'organizzazione non vede. La facciamo emergere con Lumen: conversazioni, non survey."
+        description="Prepariamo le aziende al cambiamento, partendo dalla cultura che hanno già. Ascoltiamo le persone, la facciamo emergere con Lumen e le diamo forma."
         canonical="https://venturoconsulting.it/"
         lang="it"
         alternateUrls={{ it: "https://venturoconsulting.it/", en: "https://venturoconsulting.it/en" }}
