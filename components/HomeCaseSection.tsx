@@ -4,9 +4,10 @@ import AnimatedSection from "@/components/AnimatedSection";
 
 /**
  * La prova in home: un caso solo, raccontato come la sezione delle richieste
- * (cosa serviva, cosa è emerso, cosa è rimasto). In home il cliente resta
+ * (cosa serviva, cosa è emerso, cosa è cambiato). In home il cliente resta
  * anonimo e senza foto, per scelta di Ros: niente nome e niente link diretto al
- * caso. I fatti vengono tutti da un caso studio già pubblicato in /casi-studio.
+ * caso. I fatti vengono da un caso studio già pubblicato in
+ * /casi-studio; "cosa è cambiato" è il racconto di Ros (dicembre 2026).
  */
 const STEPS = [
   {
@@ -18,8 +19,8 @@ const STEPS = [
     text: "Quattro valori, usciti dai workshop con tutti i dipendenti: leggerezza, comunicazione, innovazione, squadra.",
   },
   {
-    label: "Cosa è rimasto",
-    text: "Un ufficio progettato con le persone. Ogni scelta di spazio, strumento e processo è passata da quei quattro valori.",
+    label: "Cosa è cambiato",
+    text: "Ognuno sapeva perché quello spazio era fatto così. E ogni cosa, lì dentro, ricordava i valori scelti insieme.",
   },
 ];
 
@@ -34,7 +35,7 @@ const HomeCaseSection = () => {
                 Un caso · Azienda di beni di consumo · 12 mesi
               </p>
               <h2 className="text-section text-foreground mt-4 mb-0">
-                Una nuova sede, diventata un progetto di cultura.
+                Un cambio di sede, diventato un progetto di cultura.
               </h2>
             </div>
             <div className="lg:col-span-7">

@@ -42,7 +42,7 @@ const REQUESTS = [
   {
     slug: "comunicazione-interna",
     request: "Un piano di comunicazione interna.",
-    question: "Cosa vedono succedere le persone ogni giorno?",
+    question: "Come si è saputa l'ultima decisione importante?",
     link: { href: "/comunicazione-interna", label: "Comunicazione interna" },
   },
   {
