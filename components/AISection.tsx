@@ -18,7 +18,7 @@ const AISection = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 lg:items-end">
             <div className="lg:col-span-6">
               <span className="inline-block font-mono text-[11px] tracking-[0.14em] uppercase bg-[#0D0D0B] text-[#E1FF04] px-3 py-1.5 mb-8">
-                Nuovo workshop · AI e agenticità
+                Nuovo workshop · Persone e AI
               </span>
               <h2 className="font-semibold tracking-tight leading-[0.95] text-[44px] sm:text-6xl md:text-7xl lg:text-8xl m-0">
                 Chi siamo
