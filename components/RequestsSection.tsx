@@ -103,12 +103,6 @@ const RequestsSection = () => {
             ))}
           </ul>
         </AnimatedSection>
-
-        <AnimatedSection delay={200}>
-          <p className="text-lg md:text-xl font-medium mt-10 mb-0">
-            Dalla vostra risposta capiamo insieme quale progetto vi serve.
-          </p>
-        </AnimatedSection>
       </div>
     </section>
   );
