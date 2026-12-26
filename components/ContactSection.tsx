@@ -68,7 +68,7 @@ const ContactSection = () => {
               E voi, per cosa ci chiamereste?
             </GlowTitle>
             <p className="text-body text-warm-white/70 mt-4">
-              Una conversazione di 30 minuti. Nessun impegno. Ci raccontate cosa vedete, noi vi diciamo cosa chiederemmo. Funziona meglio se al tavolo ci sono HR, comunicazione e chi gestisce le persone.
+              Una conversazione di 30 minuti. Nessun impegno. Ci raccontate cosa vedete, noi vi diciamo cosa chiederemmo.
             </p>
           </div>
         </AnimatedSection>

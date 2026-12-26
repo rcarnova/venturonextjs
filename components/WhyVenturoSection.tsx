@@ -1,7 +1,7 @@
 import AnimatedSection from "@/components/AnimatedSection";
 
 /**
- * Perché partiamo da una domanda: segue "Di solito ci chiamano per
+ * Perché la cultura: segue "Di solito ci chiamano per
  * questo" e porta dalla richiesta alla cultura che l'organizzazione non vede.
  * Il blocco "Il sintomo" (la survey di engagement) è stato tolto a dicembre
  * 2026: parlava solo a chi ha già una survey.
@@ -28,15 +28,15 @@ const WhyVenturoSection = () => {
       <section className="py-16 md:py-24 bg-[#111]">
         <div className="container-wide px-6 md:px-8">
           <AnimatedSection>
-            <p className="font-mono text-eyebrow text-[#E6FF3D] mb-4">Perché partiamo da una domanda</p>
+            <p className="font-mono text-eyebrow text-[#E6FF3D] mb-4">Perché la cultura</p>
             <h2 className="text-section font-bold text-white mb-6 md:max-w-[80%]">
               Le organizzazioni non possono crescere su ciò che non vedono di sé stesse.
             </h2>
             <p className="text-body text-[rgba(255,255,255,0.65)] mb-12 md:max-w-[62%]">
-              Molte organizzazioni investono per raccontarsi fuori mentre dentro mancano
-              chiarezza, visione e trasparenza. Chi ci lavora se ne accorge per primo.
-              L&apos;engagement si gioca nella vita di ogni giorno, a partire dal rapporto
-              con il proprio capo.
+              Una sede nuova, l&apos;AI, un&apos;azienda che cresce: ogni cambiamento mette alla
+              prova la cultura che c&apos;è. Molte aziende investono per raccontarsi fuori
+              mentre dentro mancano chiarezza, visione e trasparenza. Chi ci lavora se ne
+              accorge per primo.
             </p>
           </AnimatedSection>
 

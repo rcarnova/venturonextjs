@@ -3,8 +3,8 @@ import Link from "next/link";
 import AnimatedSection from "./AnimatedSection";
 
 const steps = [
-  { n: "01", title: "Ascolto", desc: "Conversazioni one-to-one e un questionario narrativo." },
-  { n: "02", title: "Lettura", desc: "Pattern, tensioni, metafore che le persone usano." },
+  { n: "01", title: "Ascolto", desc: "Conversazioni individuali e un questionario narrativo." },
+  { n: "02", title: "Lettura", desc: "Cosa torna nei racconti, dove stridono, quali metafore usano le persone." },
   { n: "03", title: "Specchio", desc: "L'organizzazione si ascolta in un workshop e sceglie due sfide." },
   { n: "04", title: "Azione", desc: "Due progetti a tre mesi su riunioni, onboarding, rituali, e cosa raccontare dentro e fuori." },
 ];
@@ -34,7 +34,7 @@ const HowWeWorkSection = () => {
                     Con le organizzazioni grandi
                   </span>
                   <p className="text-body text-white/70 m-0">
-                    Partiamo dai numeri: l&apos;analisi di recensioni e sentiment, o una
+                    Aggiungiamo i numeri: l&apos;analisi di recensioni e sentiment, o una
                     survey costruita su misura per voi. I numeri ci dicono dove
                     ascoltare. Le conversazioni spiegano perché.
                   </p>
@@ -54,8 +54,8 @@ const HowWeWorkSection = () => {
                     Una delle domande che facciamo
                   </span>
                   <p className="text-lg md:text-xl italic leading-relaxed text-white/90">
-                    &ldquo;Immagina di incontrare un amico che non vedi da mesi. Lui ti chiede
-                    com&apos;è lavorare qui. Cosa gli racconti, in due minuti?&rdquo;
+                    &ldquo;Se dovessi spiegare a un nuovo collega le cose non scritte, quelle che
+                    non troverà mai nel manuale, cosa gli diresti?&rdquo;
                   </p>
                 </div>
               </div>

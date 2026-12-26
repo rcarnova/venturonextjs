@@ -57,7 +57,7 @@ const ConversationSection = () => {
             <p className="mt-6 max-w-[620px]" style={{ color: TEXT, fontSize: 17, lineHeight: 1.65 }}>
               Le persone si coinvolgono quando qualcuno fa loro una domanda vera e ascolta
               la risposta. Dentro le organizzazioni lo facciamo con Lumen. Fuori, in
-              pubblico, con Venturo Conversation: ogni due settimane una domanda forte su
+              pubblico, con Venturo Conversation: una domanda forte su
               cultura ed engagement, più punti di vista, nessuna risposta già scritta.
             </p>
           </div>

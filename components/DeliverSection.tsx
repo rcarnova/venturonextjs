@@ -24,7 +24,7 @@ const ITEMS: Item[] = [
     n: "01",
     Icon: PathIcon,
     title: "Percorsi per manager",
-    text: "Leading by Purpose: sei giornate in circa due mesi, due facilitatori. I principi di guida nascono dal gruppo, non da un manuale.",
+    text: "Leading by Purpose: sei giornate in circa due mesi, due facilitatori. I principi di guida nascono dal gruppo.",
     stays: "Principi condivisi, rituali di team, un linguaggio comune tra chi guida.",
     link: { href: "/leading-by-purpose", label: "Il percorso" },
   },
@@ -33,15 +33,15 @@ const ITEMS: Item[] = [
     Icon: VoicesIcon,
     title: "Comunicazione interna",
     text: "Cosa dire e come dirlo, a partire da come le persone raccontano l'organizzazione. Anche per chi lavora su turni, in negozio o in strada.",
-    stays: "Glossario condiviso, tone of voice, rituali ridisegnati, oggetti e spazi.",
+    stays: "Glossario condiviso, tono di voce, rituali ridisegnati, oggetti e spazi.",
     link: { href: "/comunicazione-interna", label: "Comunicazione interna" },
   },
   {
     n: "03",
     Icon: BadgeIcon,
     title: "EVP ed employer branding",
-    text: "Una proposta di valore costruita con le persone che lavorano da voi, non copiata da un benchmark di settore.",
-    stays: "EVP, talent personas, career page, materiali di selezione.",
+    text: "Una proposta di valore costruita con le persone che lavorano da voi.",
+    stays: "EVP, ritratti delle persone che cercate, pagina «lavora con noi», materiali di selezione.",
     link: { href: "/employer-branding", label: "Employer branding" },
   },
   {
@@ -68,7 +68,7 @@ const DeliverSection = () => {
             </h2>
             <p className="text-body text-muted-foreground m-0">
               Lo stesso team che vi ascolta progetta e realizza. Quello che emerge con Lumen
-              diventa percorsi, parole e oggetti, non un piano d&apos;azione da affidare ad altri.
+              diventa percorsi, parole e oggetti.
             </p>
           </div>
         </AnimatedSection>
