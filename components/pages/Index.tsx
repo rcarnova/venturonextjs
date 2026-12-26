@@ -37,7 +37,7 @@ const Index = () => {
       <main>
         {/*
           Ordine: tesi, loghi, le richieste con cui ci chiamano, la cultura che
-          non si vede, un caso vero (AMC Italia), il metodo (Lumen), cosa
+          non si vede, un caso vero (anonimo), il metodo (Lumen), cosa
           realizziamo, il workshop sull'AI (giallo), Venturo Conversation, il
           team e il contatto. Le tre porte (LeversSection) sono uscite dalla
           home a dicembre 2026: portavano alle stesse pagine delle richieste e

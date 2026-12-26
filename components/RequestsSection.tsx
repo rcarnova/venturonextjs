@@ -29,7 +29,7 @@ const REQUESTS = [
   {
     request: "Una nuova sede.",
     question: "Quali abitudini porterete con voi nella nuova sede?",
-    link: { href: "/casi-studio/amc-italia", label: "Il caso AMC Italia" },
+    link: { href: "#un-caso", label: "Un caso vero" },
   },
   {
     request: "Un piano di comunicazione interna.",
