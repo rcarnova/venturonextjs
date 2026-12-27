@@ -257,7 +257,7 @@ const LeadingByPurposeSectionEN = () => {
         {/* CTA */}
         <div style={{ display: "flex", alignItems: "center", gap: 32, flexWrap: "wrap" }}>
           <a
-            href="/en/leading-by-purpose"
+            href="#contact"
             style={{
               display: "inline-flex",
               alignItems: "center",
@@ -272,7 +272,7 @@ const LeadingByPurposeSectionEN = () => {
               textDecoration: "none",
             }}
           >
-            Learn more
+            Let&apos;s talk
             <span style={{ fontSize: 16 }}>→</span>
           </a>
           <span

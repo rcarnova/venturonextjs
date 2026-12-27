@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import HtmlLang from "@/components/HtmlLang";
+import ScrollToHash from "@/components/ScrollToHash";
 import { Analytics } from "@vercel/analytics/next";
 import SourceTracker from "@/components/SourceTracker";
 
@@ -69,6 +70,7 @@ export default function RootLayout({
       </head>
       <body>
         <HtmlLang />
+        <ScrollToHash />
         {children}
         {/* Statistiche aggregate senza cookie (Vercel Web Analytics): nessun banner richiesto */}
         <Analytics />
