@@ -3,6 +3,8 @@
 import { useMemo, useState } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FooterEN from "@/components/en/FooterEN";
+import HeaderEN from "@/components/en/HeaderEN";
 import Link from "next/link";
 import GuideDownload from "@/components/GuideDownload";
 
@@ -257,7 +259,7 @@ export default function SimulatoreTurnover({ lang = "it" }: { lang?: Lang }) {
   return (
     <div className="min-h-screen bg-background">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
-      <Header />
+      {lang === "it" ? <Header /> : <HeaderEN />}
 
       <main className="pt-28 pb-20 px-4">
         <div className="mx-auto max-w-[720px]">
@@ -389,7 +391,7 @@ export default function SimulatoreTurnover({ lang = "it" }: { lang?: Lang }) {
         </div>
       </main>
 
-      <Footer />
+      {lang === "it" ? <Footer /> : <FooterEN />}
     </div>
   );
 }

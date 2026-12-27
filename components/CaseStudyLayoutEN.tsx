@@ -4,7 +4,7 @@ import React from "react";
 import { ArrowLeft, ChevronLeft, ChevronRight } from "lucide-react";
 import Link from "next/link";
 import Header from "./en/HeaderEN";
-import Footer from "./Footer";
+import Footer from "./en/FooterEN";
 import AnimatedSection from "./AnimatedSection";
 import { Button } from "./ui/button";
 import SuggestedCasesEN from "./en/SuggestedCasesEN";

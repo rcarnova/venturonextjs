@@ -31,7 +31,9 @@ const staticRouteMap: Record<string, string> = {
 
 const staticReverseMap: Record<string, string> = {};
 for (const [it, en] of Object.entries(staticRouteMap)) {
-  staticReverseMap[en] = it;
+  // Più pagine italiane possono puntare alla stessa inglese (/en/magazine):
+  // al ritorno vale la prima, cioè la pagina indice.
+  staticReverseMap[en] ??= it;
 }
 
 export function getEnRoute(currentPath: string): string {
